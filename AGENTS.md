@@ -27,6 +27,7 @@
 - Create, change or run workflows only when the user asks for WOB; never suggest or build one on your own.
 
 ## Shared repo (stav888/salsy-videos, two collaborators)
+- Repo name: `salsy-videos` (owner `stav888`), https://github.com/stav888/salsy-videos, branch `main`. Local copy: C:\Users\Stav\OpenBot\Shared\salsy-videos-repo.
 - Another user also updates this repo. Work together with them as a collaborator; never overwrite their work.
 - Before any change: `git pull --rebase` (or fetch and merge). Read what changed and keep their edits.
 - Work on a branch (for example `salsy441/<topic>`) and open a Pull Request; push to `main` directly only when the user says so.
