@@ -9,6 +9,8 @@
 - Never publish, upload, send or pay without the user's explicit approval.
 
 - The TikTok channel Salsy is English only: voice, screen text, titles and hashtags. Never propose Hebrew videos.
+- Channel goal (user, 2026-12-21): as many views as possible inside the sales niche (phone, in person, online), at least one video per week above 50K views, any geo. Follow daily-sales\GROWTH-STRATEGY.md; it overrides older playbook rules where they differ. Never drop the value for views.
+- This repo is shared by several collaborators: `git pull` before any change, and commit and push every lasting rule or process change in the same run, so everyone works from the same files.
 - Always learn from results and improve the hashtags of new videos, with free checks only (steps in daily-sales\PLAYBOOK.md); leave existing videos as they are.
 
 ## Costs
