@@ -25,3 +25,11 @@
 ## Workflows (WOB)
 - "WOB" (Workflow OpenBot, also "וורקפלו OB") = a workflow in OpenBot's Workflow tab. "WOB היגס" = the Higgsfield video workflow ("Higgs Video").
 - Create, change or run workflows only when the user asks for WOB; never suggest or build one on your own.
+
+## Shared repo (stav888/salsy-videos, two collaborators)
+- Another user also updates this repo. Work together with them as a collaborator; never overwrite their work.
+- Before any change: `git pull --rebase` (or fetch and merge). Read what changed and keep their edits.
+- Work on a branch (for example `salsy441/<topic>`) and open a Pull Request; push to `main` directly only when the user says so.
+- Never use `git push --force`, `git reset --hard` on shared history, or delete their files or branches. On a conflict, merge both sides by hand; if unsure, stop and ask the user.
+- Small commits with a clear message; change only the files the task needs.
+- Pushing to GitHub still needs the user's approval each time.
