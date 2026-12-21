@@ -18,7 +18,7 @@ by real TikTok search demand (Creator Search Insights). Source only: no videos, 
 | `daily-sales/runs/<date>-<n>/` | `render.py` + `tts.py` of every past video (examples to copy) |
 | `daily-sales/examples/hook-render-example.py` | newest template with the first-second hook |
 | `sales10x/` | the original template video |
-| `style-sketch/` | voice script of a sketch in a new black "stick figure" style (not rendered yet, not approved) |
+| `style-sketch/` | sketch in a new black "stick figure" style (`tts.py` + standalone `render.py`, 14.6 s). Not approved yet and not used by the channel |
 | `skill-src/` | source of the TikTok scheduling skill |
 
 ## What the new user must set up (about 15 minutes)
