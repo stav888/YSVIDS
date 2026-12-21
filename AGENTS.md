@@ -31,6 +31,6 @@
 - Another user also updates this repo. Work together with them as a collaborator; never overwrite their work.
 - Before any change: `git pull --rebase` (or fetch and merge). Read what changed and keep their edits.
 - The user told me (2026-12-21) to always keep GitHub updated: after every change to the repo files, commit, `git pull --rebase`, then `git push` to `main`, with no further approval needed.
-- Never use `git push --force`, `git reset --hard` on shared history, or delete their files or branches. On a conflict, merge both sides by hand; if unsure, stop and ask the user.
+- Never use `git push --force`, `git reset --hard` on shared history, or delete their files or branches. On a conflict, stop and tell the user first (which file, what each side changed); resolve it only after the user answers.
 - Small commits with a clear message; change only the files the task needs.
-- If the pull shows a conflict or the other user's change touches the same file, do not push; merge by hand or ask the user. Transfer of the repo or changing its settings still needs the user's explicit approval.
+- If the pull shows a conflict or the other user's change touches the same file, do not push and do not resolve it; tell the user first and wait for the answer. Transfer of the repo or changing its settings still needs the user's explicit approval.
