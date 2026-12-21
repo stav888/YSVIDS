@@ -1,0 +1,17 @@
+# generated or private: never commit
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+*.log
+words.json
+words_raw.json
+events.json
+video_only.mp4
+**/Default/
+tools/
+venv/
+.env
+*.key
+*secret*

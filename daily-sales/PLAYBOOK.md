@@ -1,0 +1,86 @@
+# Daily business shorts: playbook
+
+Goal: 3 new 9:16 videos per day, 30-45 s, English, in the style of `C:\Users\Stav\OpenBot\Shared\Videos\sales-10x-rule.mp4`. That means a simple vector character with kinetic word-by-word typography on a light background, a voiceover, pop and chime sound effects, and a "Follow for more" ending. No paid AI generation. Everything is built in code.
+
+## Niche
+- Sales, business and entrepreneurship mindset, inspired by Grant Cardone ideas: the 10X rule, follow-up, objections, obscurity, massive action, commitment, closing, cash flow, mindset.
+- Use the ideas only. No quotes presented as his words, no his name or likeness, no copied branding.
+- More creators may be added later in `creators.txt` in this folder. Rotate niches across them when the file exists.
+- Every topic must be new. Check `topics-log.md` and never repeat a topic or hook. Append each new one.
+- PICK TOPICS BY SEARCH DEMAND (user request 2026-12-19). Free, in the signed-in tab:
+  a. Start from `search-topics.md`. If it is older than 14 days, refresh it: open `https://www.tiktok.com/csi`, read the chip "תוכן מועט" (content gap: searched often, few videos), then 4-6 niche phrases at `https://www.tiktok.com/csi/search?keyword=<encoded>`. Wait about 7 s per page. Only read; never press "העלאה" there.
+  b. All 3 daily videos target one listed phrase each (user decision 2026-12-19). Take the rows of `week-plan.md` for the day; when it has no row for today, first write the next 7 days there the same way (21 new phrases and hooks, checked against topics-log.md). The daily photo uses a listed phrase too when one fits. Choose, content gap or strong growth first. The video must really answer the phrase.
+  c. Put the phrase, worded naturally, in the caption title, in the first two spoken sentences, and once on screen.
+  d. Log it in topics-log.md as `search: <phrase> (<popularity>)`. Popularity is not views; judge by own results.
+  e. If CSI fails or asks for a puzzle, use the saved list and do not delay the videos.
+
+## Hook (first second; rule added 2026-12-19)
+Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01. Old videos opened on an almost empty frame. The best watch time came from a concrete opening (Don't Buy the Car, 9.45 s); among the worst were slow or general ones (Raise Your Prices, 4.42 s). Small sample, so keep measuring.
+- Scene 0 is ONLY the hook: at most 7 words, mostly big styles (b, g, h, B), 2-3 lines. The rest of the sentence goes to scene 1.
+- Call `E.setup(SC, world, pops, big, hook=True)`: the full hook is on screen from frame 0 and each word pulses when spoken.
+- Frame 0 also shows the conflict: an object or bubble already there (`pop(t, -1)`), and something moving within the first second. No motionless character alone.
+- Hook = a concrete action, loss or contradiction aimed at "you". Never open with "Most people/owners/salespeople think...".
+- Look at PREVIEW=0,0.5,1 before every full render. If frame 0 does not make sense without sound, rewrite it.
+- Added 2026-12-21 from the content-principles repo (read only, nothing installed): (a) put a number, name or time in the hook when it fits ("45 days", "$1,000"), not vague words; (b) the first useful or surprising fact comes by second 5-10; (c) open one question in the hook and open a new one around 60-70% of the video, before the viewer feels done; (d) keep average sentence length under about 9 words (still flowing, see voice QA). Measure with retention.csv like the other hook changes.
+
+## Pipeline (template in ..\sales10x)
+1. Copy `..\sales10x\tts.py` into a new folder `daily-sales\YYYY-MM-DD-N\` and write `render.py` there on top of the shared `engine.py` (example with the new hook: `examples\hook-render-example.py`). Do not run build_engine.py: it can overwrite engine.py and drop the hook option.
+2. Write a new script of about 90-110 words: a hook, 3-5 beats, and the line "Follow for more sales rules." Set it in tts.py. VOICE QA (user complaint 2026-12-13, speech sounded choppy): write it to be SPOKEN, in flowing sentences joined with commas, "and", "because", "so". Avoid runs of 1-3 word sentences ("Agree. Redirect. Close." -> "Agree, redirect, and close."); each period is a ~0.5 s stop. Punchy short words belong on screen (SCENES), not as separate sentences in the voice.
+3. Run tts.py with the system Python (C:\Python313). It uses en-US-AndrewMultilingualNeural at +0%, retries if Edge returns no audio, then runs voice_fix.py automatically: long pauses shortened (max ~0.16 s between words, ~0.28 s after a sentence), words.json re-timed (original kept as words_raw.json), lossless 48 kHz voice.wav with highpass, de-esser and loudness -16 LUFS. The duration must be 30-45 s; adjust the text otherwise (not the rate).
+4. Edit render.py: SCENES (start word index and tokens, styled with "word|style") and the character/world actions in char_state for the new metaphor.
+5. Check with the PREVIEW env var (a few seconds, PNG files). Fix overlaps and missing glyphs: Arial lacks ✓✗…, so use words.
+6. Do the full render, then sfx.py (pops are now soft and at most one per 0.6 s so they never chop the speech), then the ffmpeg mix, using voice.wav (never voice.mp3):
+   `ffmpeg -y -i video_only.mp4 -i voice.wav -i sfx.wav -filter_complex "[1:a]aresample=48000,volume=1.0[v];[2:a]aresample=48000,volume=0.5[s];[v][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9,apad[a]" -map 0:v -map "[a]" -shortest -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart OUT.mp4`
+   Audio QA before publishing: `-af volumedetect` max_volume must be -0.5 dB or lower and mean_volume about -16 dB (old videos were -20.6, too quiet on phones), and look at the words list for no gap above 0.35 s.
+7. Write the output to `C:\Users\Stav\OpenBot\Shared\Videos\daily\YYYY-MM-DD\<slug>.mp4`.
+8. Run ffprobe: 1080x1920, 30-45 s, with an audio stream.
+9. Write a caption: an English title plus exactly 5 English hashtags. Choose them from the 2026-12-10 hashtag check (lifetime average views per video, a hint and not proof); relevance to the video comes first:
+    - Sales topics: #salestok (10.6K) #sales (6.8K) #salestips (6.5K) + #entrepreneur (9.3K) + #mindset (9.6K); swap one for #closing (10.6K) only when the video is about closing.
+    - Money topics: #moneytok (12.3K) #money (13.7K) #wealth (11.1K) + #entrepreneur + #mindset.
+    - Weak, avoid: #leads (3.8K), #10xrule (2.9K), #salesmotivation (3.9K). #salesman (18.5K) and #grantcardone (20.6K) look strong but skip #grantcardone (no use of his name) and use #salesman only when the video is about a salesperson.
+    - Log the 5 tags with each topic in topics-log.md so own results can be compared later.
+    - LEARN EVERY RUN (user: always learn and improve the tags of new videos). Free sources only, never TikHub or another paid lookup:
+      a. Before choosing tags, open https://www.tiktok.com/tiktokstudio/content in the signed-in tab and append one row per published post to `tags-results.csv` (date checked, video, tags, hours since publish, views, likes, comments).
+      b. Compare posts of similar age (at least 48 h old). Views also depend on topic, hook and hour, so a tag is better or worse only after at least 5 posts with it and 5 without it. With less data, keep the list above and say that it is too early.
+      c. Keep 4 proven, relevant tags and use the 5th slot to test one new relevant tag per video. Change only that slot, so the result can be read.
+      d. When the data supports a change, edit the tag list above with the date and the numbers. Mention it in the daily report in one line; otherwise say nothing about tags.
+      d2. WATCH TIME: for posts 48 h+ old not yet in `retention.csv`, open `https://www.tiktok.com/tiktokstudio/analytics/<videoId>` and log average watch time, % finished and where most viewers leave. Compare videos with the new hook (from 2026-12-20) with the old ones after at least 10 new posts. This matters more than views, which swing by day.
+      e. If TikTok asks for a sign-in or a puzzle, skip the check, use the list above, and do not let it delay the videos.
+    - Only new videos get improved tags. Never delete or repost an existing or scheduled video for its tags.
+10. Choose a cover frame. Extract 6-8 candidate frames with ffmpeg at moments where a headline line is fully shown: the hook, the strongest beat, and the payoff. Make a contact sheet and look at it with Read. Pick the frame that works best as a thumbnail:
+    - a big, readable, curiosity-making headline (the hook usually wins), fully drawn, not mid-animation;
+    - the character visible, with a clear expression;
+    - nothing cut off and no motion blur, with high contrast;
+    - nothing important in the top ~150 px or the bottom ~350 px, where TikTok overlays its interface.
+    Save it as `<slug>-cover.jpg` next to the video and log the chosen second (cover_ms).
+11. When uploading in TikTok Studio, click "לערוך את הקאבר" and pick the frame at cover_ms on the timeline. Save, check that the cover thumbnail on the upload page changed, and only then schedule. If the editor will not take it, keep the default and mention it in the report.
+
+## Daily photo post + story image (user request 2026-12-13)
+- Every day also make ONE 9:16 photo post (1080x1920) with **Claude Design** (user's choice): https://claude.ai/design in the signed-in openbot_browser tab (standalone Claude Design moves into Claude on 2026-12-14; if the URL changes, find Design inside claude.ai). It is part of the user's Claude plan; if it ever asks for payment or an upgrade, stop and ask.
+  - Content: one new save-worthy sales/money rule that fits the channel (not a repeat of topics-log.md), exact text in the prompt, near-black + Anton + red/gold brand look, badge "SAVE THIS", bottom pill "Follow for daily sales & money rules", SAFE AREA (user feedback 2026-12-14, measured on a phone screenshot: TikTok's search bar covered "SAVE THIS" and the profile picture/like column covered the chart): all text, badges and graphics stay inside x 90-900, y 300-1540. Nothing in the top 300 px (search bar), nothing right of x 900 (profile picture, like, comment, save and share buttons), nothing below y 1540 (caption). Put the Follow pill left-aligned, not centered, and no decoration in the right column. A working layout is a content box at `left:90px;right:180px;top:300px;bottom:400px` with a headline around 128 px. Before posting, check the rendered JPG against this area.
+  - Export: Share > More formats and apps > PNG > click the artboard > Download PNG (lands in C:\Users\Stav\OpenBot\Downloads). Scale to 1080x1920 JPG with ffmpeg into the day folder as `photo-<slug>.jpg`, look at it with Read before posting.
+  - Fallback if Claude Design is unavailable: `still.py` in this folder (code-built, same look as the videos), and say so in the report.
+  - Post: TikTok Studio upload page > tab "תמונות" > upload_files on the FIRST input[type=file] (nth 0). Title field "הוסף/הוסיפי כותרת קליטה" (English, max 90). Description in [contenteditable]: one short line + 5 tags (same rules as step 9). Schedule (radio "תזמון", click the time, Hours/Minutes options) BETWEEN video 1 and video 2 (or 2 and 3), at least 1.5 h from each, non-round minutes, same Israel day. Check it in /tiktokstudio/content. The photo post is user-approved like the videos.
+- Every day also make ONE story image (1080x1920) with Claude Design whose only job is a curiosity HOOK for that day's videos ("You WON the argument. You LOST the sale." style), with a "Watch it on my profile" pill. TikTok Stories cannot be posted from the web (only the phone app), so save it as `story-<slug>.jpg` in the day folder, attach it, and suggest 1-3 non-round Israel times, each about 15-30 min after a video goes live. Never claim the story was posted. Export tip: Claude Design PNG export can pick the wrong element; the reliable free way is Share > Project HTML > "Project archive" (never "Standalone HTML", it uses Claude usage), unzip to its own folder in Downloads, then render with Edge headless: `msedge --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --window-size=1080,1920 --virtual-time-budget=8000 --screenshot=out.png "file:///...story.dc.html"`, convert to JPG with ffmpeg, check 1080x1920 with ffprobe and look at it with Read.
+- Log the photo topic and slot in topics-log.md.
+
+## Publishing (user-approved: schedule all 3 daily, in creation order)
+- The user approved scheduling each day's 3 videos on TikTok account **Salsy** via TikTok Studio, in the order they were made: video 1 gets the earliest slot, then 2, then 3. Only that day's videos, only with their caption. Nothing else.
+- The target audience is English-speaking, mainly the US, but analytics on 2026-12-19 showed 86-98% of viewers in Israel (8 posts checked). The channel is ENGLISH ONLY (user decision 2026-12-19): voice, screen text, titles and hashtags. Do not propose Hebrew again. Pick each slot yourself; there are no fixed hours. Compute US Eastern from Asia/Jerusalem with zoneinfo, because daylight saving time differs.
+  - HARD RULE (user): all 3 videos go live on the SAME Israel calendar day as the run, before 23:59 Asia/Jerusalem. Never let a slot roll past midnight Israel time, even if a later US hour is better. Windows below are for a 7-hour gap; recompute when it differs.
+  - Video 1: 14:00-16:00 Israel (about 07:00-09:00 ET).
+  - Video 2: 18:00-20:30 Israel (about 11:00-13:30 ET).
+  - Video 3: 21:30-23:50 Israel (about 14:30-16:50 ET).
+  - Saturday: video 3 late in its window (15:00-16:50 ET). Sunday: lean late in every window.
+  - If the run starts late, shorten the gaps (minimum 1 hour) so all 3 still fit today. If that is impossible, schedule what fits and report the rest; do not schedule them for tomorrow.
+  - A scheduled post cannot be edited in TikTok Studio (the pencil is disabled; only delete). Check date and time twice before confirming.
+  - Slots must be at least 3 hours apart on a normal run (user wants them well spread), and never on a round time: avoid :00, :15, :30 and :45. If the picker allows any minute, use odd minutes such as :07, :23, :38, :52. If it only allows 5-minute steps, use :05, :10, :20, :25, :35, :40, :50 or :55. Vary the minutes and windows from day to day, and log the slots.
+  - Each slot must be at least 20 min in the future when scheduled, and within TikTok's 10-day limit.
+- How: open https://www.tiktok.com/tiktokstudio/upload in the signed-in openbot_browser tab. Upload with upload_files on input[type=file]. If an auto-check dialog appears, press "הפעלה". Clear the caption editor ([contenteditable=true]) and type the title, then each hashtag followed by a space, then Escape. Under "מתי לפרסם" choose "תזמון", set the date and time (the page shows the user's local time, Israel), keep "כולם", and press the schedule button. If a "publish before checks finish" dialog appears, confirm it. Then check that the post appears scheduled under https://www.tiktok.com/tiktokstudio/content.
+- Composio TikTok direct post fails (unaudited app, public account), so use the browser.
+- If a sign-in is needed or scheduling fails, do not post immediately instead. Report it and leave the files.
+- Append each slot (date, ET time, Israel time, file) to topics-log.md.
+
+## Notes 2026-12-20
+- Claude Design free export: Share > Export > More formats and apps > ZIP. Unzip, then render with Edge headless using its own --user-data-dir.
+- Studio cover editor: drag the frame handle (clicking the strip is unreliable); time is about offset/378 x duration. Check the chosen frame has no half-drawn text.
