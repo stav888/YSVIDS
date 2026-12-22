@@ -15,6 +15,14 @@ TITLE_SIZE = 112
 ACC = None   # accent colour (rgb tuple) for the last title line and tags; None = all white (old look)
 WOB = 0.0    # hand-drawn wobble in px (0 = off); lines re-jitter about 8 times a second
 TQ = 0
+ANIM = False   # True = pop-in titles/tags, draw-on ground, planted-foot walk, jump, camera push + shake
+TCUR = 0.0
+SHAKES = []    # impact times (s): the picture shakes briefly
+PUSH = 0.035   # slow camera push-in per scene (fraction)
+def pop(u):    # ease-out-back: overshoots then settles (0 before start, 1 after)
+    if u <= 0: return 0.0
+    if u >= 1: return 1.0
+    c1 = 1.70158; c3 = c1 + 1; return 1 + c3 * (u - 1) ** 3 + c1 * (u - 1) ** 2
 
 def setup(out, scenes, world, cta="FOLLOW FOR MORE SALES RULES", ffmpeg="ffmpeg"):
     global OUT, FFMPEG, WORDS, SCENES, WORLD, CTA, DUR
@@ -56,7 +64,13 @@ def title_block(d, t):
     spaced(d, 540, 250 + off, top, 34, a(GREY), 7)
     f = font(TITLE_SIZE * S); y = 350 + off
     for n, ln in enumerate(lines):
-        d.text((540 * S, y * S), ln, font=f, fill=a(ACC if (ACC and n == len(lines) - 1) else WHITE), anchor="mm"); y += 125
+        col = ACC if (ACC and n == len(lines) - 1) else WHITE
+        if ANIM and t0 > 0:
+            k = pop((t - t0 - 0.10 * n) / 0.38)
+            if k > 0.02: d.text((540 * S, y * S), ln, font=font(max(8, int(TITLE_SIZE * S * k))), fill=tuple(int(v * min(1, k * 1.6)) for v in col), anchor="mm")
+        else:
+            d.text((540 * S, y * S), ln, font=f, fill=a(col), anchor="mm")
+        y += 125
     if bottom: spaced(d, 540, y + 20 + off, bottom, 30, a(DIM), 7)
 
 def line(d, pts, w=5, col=WHITE):
@@ -76,13 +90,18 @@ def txt(d, x, y, s, size, col=WHITE, anchor="mm"): d.text((x * S, y * S), s, fon
 
 def figure(d, x, g, walk=0.0, hair=False, hold=None, cheer=0.0, k=1.0):
     """Stick figure on ground y=g, centre x. k = scale (1.3 is good for single-figure scenes). hold: 'phone'."""
-    sw = (math.sin(walk) * 26 if walk else 0) * k; hy = g - 125 * k; lw = 5 * k
+    sw = (math.sin(walk) * 26 if walk else 0) * k
+    if ANIM and cheer: g = g - abs(math.sin(TCUR * 8)) * 26 * k * min(1.0, cheer)   # jump for joy
+    if ANIM and walk: g = g - abs(math.sin(walk)) * 5 * k                              # body bob while stepping
+    hy = g - 125 * k; lw = 5 * k
     circ(d, x, hy, 27 * k, lw)
     if hair:
         for n in range(5):
             ang = math.radians(200 + n * 35); circ(d, x + math.cos(ang) * 28 * k, hy + math.sin(ang) * 28 * k, 8 * k, 4)
     line(d, [(x, hy + 27 * k), (x, g - 52 * k)], lw)
-    line(d, [(x, g - 52 * k), (x - sw - 12 * k, g)], lw); line(d, [(x, g - 52 * k), (x + sw + 12 * k, g)], lw)
+    lift = (lambda ph: max(0.0, ph) * 12 * k) if (ANIM and walk) else (lambda ph: 0.0)   # the swinging foot lifts
+    fy = g + (abs(math.sin(walk)) * 5 * k if (ANIM and walk) else 0.0) if not (ANIM and cheer) else g
+    line(d, [(x, g - 52 * k), (x - sw - 12 * k, fy - lift(math.cos(walk)))], lw); line(d, [(x, g - 52 * k), (x + sw + 12 * k, fy - lift(-math.cos(walk)))], lw)
     ay = g - 98 * k
     if cheer:
         line(d, [(x, ay), (x - 28 * k, ay - 34 * k * cheer)], lw); line(d, [(x, ay), (x + 28 * k, ay - 34 * k * cheer)], lw)
@@ -92,21 +111,38 @@ def figure(d, x, g, walk=0.0, hair=False, hold=None, cheer=0.0, k=1.0):
 
 def envelope(d, x, y, col=WHITE):
     rrect(d, x - 24, y - 16, x + 24, y + 16, 4, 4, col); line(d, [(x - 24, y - 16), (x, y + 4), (x + 24, y - 16)], 4, col)
-def tag(d, cx, cy, s, size=34, pad=18):
+def tag(d, cx, cy, s, size=34, pad=18, t0=None):
+    if ANIM and t0 is not None:
+        k = pop((TCUR - t0) / 0.30)
+        if k <= 0.02: return
+        size = size * k; pad = pad * k
     w = d.textlength(s, font=font(size * S)) / S
     c = ACC or WHITE
     rrect(d, cx - w / 2 - pad, cy - size * 0.75, cx + w / 2 + pad, cy + size * 0.75, 10, 4, c, fill=(0, 0, 0)); txt(d, cx, cy, s, size, c)
-def ground(d, g, x0=70, x1=1010): line(d, [(x0, g), (x1, g)])
+def ground(d, g, x0=70, x1=1010, t0=None):
+    if ANIM and t0 is not None: x1 = x0 + (x1 - x0) * ease((TCUR - t0) / 0.7)   # pen draws the ground left to right
+    if x1 > x0 + 2: line(d, [(x0, g), (x1, g)])
 def ticks(d, g, xs, names):
     for x, n in zip(xs, names): line(d, [(x, g), (x, g + 14)], 4, GREY); txt(d, x, g + 38, n, 24, GREY)
 
 def render(t):
-    global TQ
-    TQ = int(t * 8)
+    global TQ, TCUR
+    TQ = int(t * 8); TCUR = t
     im = BG.copy(); d = ImageDraw.Draw(im)
     title_block(d, t); WORLD(d, t)
     if CTA and t > SCENES[-1][0]:
         k = ease((t - SCENES[-1][0]) / 0.3); spaced(d, 540, 1800, CTA, 30, tuple(int(v * k) for v in GREY), 5)
+    if ANIM:
+        i = max(k for k, sc in enumerate(SCENES) if t >= sc[0] - 1e-6)
+        end = SCENES[i + 1][0] if i + 1 < len(SCENES) else DUR
+        z = 1 + PUSH * ease((t - SCENES[i][0]) / max(0.5, end - SCENES[i][0]))
+        dx = dy = 0.0
+        for ts in SHAKES:
+            if 0 <= t - ts < 0.35:
+                a = 14 * (1 - (t - ts) / 0.35); dx += math.sin((t - ts) * 70) * a; dy += math.cos((t - ts) * 55) * a * 0.6
+        w, h = W_ * S / z, H_ * S / z; x0 = (W_ * S - w) / 2 + dx * S; y0 = (H_ * S - h) / 2 + dy * S
+        x0 = max(0.0, min(x0, W_ * S - w)); y0 = max(0.0, min(y0, H_ * S - h))
+        return im.resize((W_, H_), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
     return im.resize((W_, H_), Image.LANCZOS)
 def frame_bytes(i): return render(i / FPS).tobytes()
 

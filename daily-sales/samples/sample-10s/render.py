@@ -1,5 +1,5 @@
-"""10 s sample in stick-v2 style: reply first, then sell."""
-import sys, os
+"""10 s sample, stick-v2 + animation upgrade: reply first, then sell. Env ACCENT=RRGGBB picks the accent colour."""
+import sys, os, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "stick"))
 import stick
 from stick import *
@@ -9,19 +9,34 @@ stick.SCENES = [
  (A, "SALES RULE", ["REPLY FIRST,", "THEN SELL"], ""),
  (B, "SPEED FEELS", ["LIKE CARE"], "THE BUYER NOTICES"),
  (C, "SAME PRICE", ["FASTEST", "WINS"], "")]
-G = 1300; SX, RX, BX = 200, 520, 880
+G = 1300; SX, RX, BX = 430, 150, 890
+SEND = T(4) - 0.05; ARRIVE = SEND + 0.95            # envelope leaves with "Speed", lands 0.95 s later
+WALK0 = T(8); WALK1 = WALK0 + 2.3                    # rival walks in during "so the seller..."
 def world(d, t):
-    ground(d, G)
-    figure(d, SX, G, hair=True, k=1.4, hold="phone" if t > T(1) else None); txt(d, SX, G + 60, "YOU", 26)
-    figure(d, RX, G, k=1.4); txt(d, RX, G + 60, "RIVAL", 26, GREY)
-    figure(d, BX, G, k=1.4, cheer=1.0 if t > T(15) else 0.0); txt(d, BX, G + 60, "BUYER", 26, GREY)
-    if t > T(1):                      # your reply flies fast
-        v = ease((t - T(1)) / 0.8)
-        if v < 1: envelope(d, lerp(SX + 40, BX - 70, v), G - 220 - math.sin(v * math.pi) * 80)
-        else: tag(d, SX + 60, G - 330, "5 MIN", 30)
-    if t > T(10):                     # rival is slow
-        tag(d, RX, G - 330, "2 DAYS", 30, )
-    if t > T(15): tag(d, BX, G - 360, "SOLD", 32)
-stick.ACC = tuple(int(os.environ.get("ACCENT","FFD60A")[i:i+2],16) for i in (0,2,4)); stick.WOB = 1.6
+    ground(d, G, t0=0.0)
+    # YOU: taps the phone just before sending
+    figure(d, SX, G, hair=True, k=1.4, hold="phone"); txt(d, SX, G + 60, "YOU", 26)
+    # RIVAL: walks in with planted steps, stops, shrugs
+    if t < WALK0: rx, walk = -90, 0.0
+    elif t < WALK1: u = ease((t - WALK0) / (WALK1 - WALK0)); rx, walk = lerp(-90, RX, u), t * 10
+    else: rx, walk = RX, 0.0
+    figure(d, rx, G, walk=walk, k=1.4)
+    if t > WALK1: txt(d, RX, G + 60, "RIVAL", 26, GREY)
+    # BUYER: jumps for joy when the reply lands
+    cheer = 1.0 if ARRIVE <= t < ARRIVE + 1.3 else 0.0
+    figure(d, BX, G, k=1.4, cheer=cheer); txt(d, BX, G + 60, "BUYER", 26, GREY)
+    # envelope on an arc, with speed lines
+    if SEND <= t < ARRIVE:
+        v = ease((t - SEND) / (ARRIVE - SEND)); ex = lerp(SX + 50, BX - 60, v); ey = G - 230 - math.sin(v * math.pi) * 170
+        envelope(d, ex, ey)
+        for i in range(3): line(d, [(ex - 40 - i * 18, ey - 12 + i * 12), (ex - 80 - i * 22, ey - 12 + i * 12)], 3, GREY)
+    tag(d, SX + 70, G - 340, "5 MIN", 30, t0=SEND + 0.1)
+    tag(d, BX, G - 380, "SOLD", 32, t0=ARRIVE)
+    tag(d, RX, G - 340, "2 DAYS", 30, t0=WALK1)
+stick.ACC = tuple(int(os.environ.get("ACCENT", "FFD60A")[i:i + 2], 16) for i in (0, 2, 4)); stick.WOB = 1.4
+stick.ANIM = True; stick.SHAKES = [ARRIVE, WALK1]
 stick.WORLD = world
-if __name__ == "__main__": stick.main()
+if __name__ == "__main__":
+    json.dump([[B - 0.02, "swipe"], [SEND, "whoosh"], [SEND + 0.1, "tick"], [ARRIVE, "thud"], [ARRIVE + 0.03, "chime"],
+               [C - 0.02, "swipe"], [WALK1, "thud"], [WALK1 + 0.05, "pop"]], open(os.path.join(sys.argv[1], "sfx.json"), "w"))
+    stick.main()
