@@ -92,6 +92,7 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
 - Claude Design free export: Share > Export > More formats and apps > ZIP. Unzip, then render with Edge headless using its own --user-data-dir.
 - Studio cover editor: drag the frame handle (clicking the strip is unreliable); time is about offset/378 x duration. Check the chosen frame has no half-drawn text.
 
-## A/B accent colour test (style stick-v2, 10 s sample "Reply first, then sell")
-- 23 Dec 15:25 Israel: green #2EE59D. 24 Dec 15:35 Israel: yellow #FFD60A. Same caption, same voice, same animation/SFX. Each takes the video-1 slot, so those two days make only 2 more videos + photo.
-- Log `style: stick-v2` + accent in topics-log.md. After 48 h compare views, likes and retention of the two (Studio content page) and report the winner.
+## A/B accent colour test (style stick-v2, 10 s samples)
+- 23 Dec 15:25 Israel: green #2EE59D, "Ask first, then pitch". 24 Dec 15:35 Israel: yellow #FFD60A, "Show price, then sell". Same style, voice and animation, but DIFFERENT content per video (user rule: two colours, something different each time). Each takes the video-1 slot, so those two days make only 2 more videos + photo.
+- Going forward: alternate green and yellow, always with a new topic. Build with samples\sample-10s\render2.py + tts2.py (cfg_*.json holds scene texts).
+- Log `style: stick-v2` + accent in topics-log.md. After 48 h compare views, likes and retention (Studio content page) and report; topics differ, so treat the result as a hint only.
