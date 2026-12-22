@@ -54,3 +54,8 @@
 - 2026-12-21 | How to make money as a beginner: don't start with a logo | 3-make-money-as-beginner.mp4 | ET 15:55 / Israel 22:55 | cover 0 s (default) | search: how to make money as a beginner (41.4K +340%, gap) | #moneytok #money #wealth #entrepreneur #sidehustle
 - 2026-12-21 | PHOTO: 3 habits that buy your freedom (24h wait, cancel a subscription, +1% savings) | photo-money-habits.jpg | ET 10:10 / Israel 17:10 | #moneytok #money #wealth #entrepreneur #moneyhabits
 - 2026-12-21 | STORY (phone, not posted): Your buyer already decided | story-already-decided.jpg | suggested Israel 15:12 / 19:58 / 23:14
+- 2026-12-22 | Sales psychology that boosts trust: tell your buyer the flaw first | 1-tell-buyer-the-flaw.mp4 | ET 08:05 / Israel 15:05 | cover default (hook frame, ~0-1 s) | search: sales psychology that boosts trust | #salestok #sales #salestips #entrepreneur #buyertrust
+- 2026-12-22 | Business sales strategies and opportunities: you don't need more products | 2-more-products.mp4 | ET 12:40 / Israel 19:40 | cover default | search: business sales strategies and opportunities | #salestok #sales #salestips #entrepreneur #businessstrategy
+- 2026-12-22 | From side hustle to steady income: stop selling one time jobs | 3-side-hustle-repeat-buyers.mp4 | ET 15:50 / Israel 22:50 | cover default | search: from side hustle to steady income | #moneytok #money #wealth #entrepreneur #sidehustle
+- 2026-12-22 | PHOTO (still.py fallback, Claude Design unavailable): know 3 numbers before you quote | photo-3-numbers.jpg | ET 10:25 / Israel 17:25 | #moneytok #money #wealth #entrepreneur #pricing
+- 2026-12-22 | STORY image (phone, not posted): your buyer is hunting for your flaw -> video 1 | story-hunting-flaw.jpg | suggested Israel 15:31 / 19:57 / 23:14
