@@ -5,7 +5,14 @@ import stick
 from stick import *
 stick.setup(sys.argv[1], [], None, "FOLLOW FOR MORE SALES RULES", sys.argv[2] if len(sys.argv) > 2 else "ffmpeg")
 
-A, B, C, D, E, F = 0.0, T(15), T(37), T(60), T(69), T(91)
+import re as _re
+def F(*ws, after=0.0):
+    toks = [_re.sub(r"[^a-z0-9$']", "", x["w"].lower()) for x in stick.WORDS]
+    for i in range(len(toks) - len(ws) + 1):
+        if stick.WORDS[i]["t"] >= after and toks[i:i + len(ws)] == [w.lower() for w in ws]: return stick.WORDS[i]["t"]
+    raise SystemExit("phrase not found: %s" % (ws,))
+
+A, B, C, D, E, F = 0.0, F("start"), F("pick"), F("then","tell"), F("a","shop"), F("follow")
 stick.SCENES = [
  (A, "BUSINESS SALES STRATEGY", ["YOU DON'T NEED", "MORE PRODUCTS"], ""),
  (B, "START WITH WHAT YOU SELL", ["ONE CLEAR OFFER"], "FOR ONE KIND OF BUYER"),
