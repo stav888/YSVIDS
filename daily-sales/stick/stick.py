@@ -12,6 +12,9 @@ WHITE, GREY, DIM = (255, 255, 255), (185, 185, 190), (120, 120, 126)
 OUT = FFMPEG = WORDS = SCENES = WORLD = CTA = DUR = None
 BG = None
 TITLE_SIZE = 112
+ACC = None   # accent colour (rgb tuple) for the last title line and tags; None = all white (old look)
+WOB = 0.0    # hand-drawn wobble in px (0 = off); lines re-jitter about 8 times a second
+TQ = 0
 
 def setup(out, scenes, world, cta="FOLLOW FOR MORE SALES RULES", ffmpeg="ffmpeg"):
     global OUT, FFMPEG, WORDS, SCENES, WORLD, CTA, DUR
@@ -52,10 +55,16 @@ def title_block(d, t):
     off = (1 - u) * 24; a = lambda c: tuple(int(v * u) for v in c)
     spaced(d, 540, 250 + off, top, 34, a(GREY), 7)
     f = font(TITLE_SIZE * S); y = 350 + off
-    for ln in lines: d.text((540 * S, y * S), ln, font=f, fill=a(WHITE), anchor="mm"); y += 125
+    for n, ln in enumerate(lines):
+        d.text((540 * S, y * S), ln, font=f, fill=a(ACC if (ACC and n == len(lines) - 1) else WHITE), anchor="mm"); y += 125
     if bottom: spaced(d, 540, y + 20 + off, bottom, 30, a(DIM), 7)
 
 def line(d, pts, w=5, col=WHITE):
+    if WOB:
+        r = random.Random(hash((TQ, round(pts[0][0]), round(pts[0][1]), round(pts[-1][0]), round(pts[-1][1]))))
+        n = max(2, int(math.dist(pts[0], pts[-1]) / 40)) if len(pts) == 2 else 1
+        if len(pts) == 2: pts = [(pts[0][0] + (pts[1][0] - pts[0][0]) * i / n, pts[0][1] + (pts[1][1] - pts[0][1]) * i / n) for i in range(n + 1)]
+        pts = [(x + r.uniform(-WOB, WOB), y + r.uniform(-WOB, WOB)) for x, y in pts]
     d.line([(x * S, y * S) for x, y in pts], fill=col, width=int(w * S), joint="curve")
     for x, y in (pts[0], pts[-1]):
         r = w * S / 2; d.ellipse([x * S - r, y * S - r, x * S + r, y * S + r], fill=col)
@@ -85,12 +94,15 @@ def envelope(d, x, y, col=WHITE):
     rrect(d, x - 24, y - 16, x + 24, y + 16, 4, 4, col); line(d, [(x - 24, y - 16), (x, y + 4), (x + 24, y - 16)], 4, col)
 def tag(d, cx, cy, s, size=34, pad=18):
     w = d.textlength(s, font=font(size * S)) / S
-    rrect(d, cx - w / 2 - pad, cy - size * 0.75, cx + w / 2 + pad, cy + size * 0.75, 10, 4, WHITE, fill=(0, 0, 0)); txt(d, cx, cy, s, size)
+    c = ACC or WHITE
+    rrect(d, cx - w / 2 - pad, cy - size * 0.75, cx + w / 2 + pad, cy + size * 0.75, 10, 4, c, fill=(0, 0, 0)); txt(d, cx, cy, s, size, c)
 def ground(d, g, x0=70, x1=1010): line(d, [(x0, g), (x1, g)])
 def ticks(d, g, xs, names):
     for x, n in zip(xs, names): line(d, [(x, g), (x, g + 14)], 4, GREY); txt(d, x, g + 38, n, 24, GREY)
 
 def render(t):
+    global TQ
+    TQ = int(t * 8)
     im = BG.copy(); d = ImageDraw.Draw(im)
     title_block(d, t); WORLD(d, t)
     if CTA and t > SCENES[-1][0]:
