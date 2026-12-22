@@ -1,0 +1,112 @@
+"""Stick-figure style library (black starfield, white stick figures, big title, tracked small lines).
+Day script (render.py) does:  import stick; stick.setup(OUT, scenes, world, cta); then stick.main()
+scenes = [(start_sec, small_line_above, [title lines], small_line_below), ...]  (first start must be 0: hook shows at frame 0)
+world(d, t) draws figures/props using helpers below. Usage: python render.py <outdir> [ffmpeg]; PREVIEW=0,3 writes PNGs."""
+import json, math, random, sys, subprocess, os
+from multiprocessing import Pool
+from PIL import Image, ImageDraw, ImageFont
+
+W_, H_, S, FPS = 1080, 1920, 2, 30
+FD = "C:/Windows/Fonts/"
+WHITE, GREY, DIM = (255, 255, 255), (185, 185, 190), (120, 120, 126)
+OUT = FFMPEG = WORDS = SCENES = WORLD = CTA = DUR = None
+BG = None
+TITLE_SIZE = 112
+
+def setup(out, scenes, world, cta="FOLLOW FOR MORE SALES RULES", ffmpeg="ffmpeg"):
+    global OUT, FFMPEG, WORDS, SCENES, WORLD, CTA, DUR
+    OUT, FFMPEG, SCENES, WORLD, CTA = out, ffmpeg, scenes, world, cta
+    WORDS = json.load(open(os.path.join(out, "words.json")))
+    DUR = WORDS[-1]["t"] + WORDS[-1]["d"] + 1.4
+def T(i): return WORDS[i]["t"]
+
+_fc = {}
+def font(size):
+    k = int(size)
+    if k not in _fc: _fc[k] = ImageFont.truetype(FD + "arialbd.ttf", k)
+    return _fc[k]
+def clamp(v, a=0.0, b=1.0): return max(a, min(b, v))
+def ease(u): u = clamp(u); return u * u * (3 - 2 * u)
+def lerp(a, b, u): return a + (b - a) * u
+
+def make_bg():
+    rnd = random.Random(7)
+    im = Image.new("RGB", (W_ * S, H_ * S), (0, 0, 0)); d = ImageDraw.Draw(im)
+    for _ in range(170):
+        x, y, r = rnd.randint(0, W_ * S), rnd.randint(0, H_ * S), rnd.choice([1, 1, 2, 2, 3]); g = rnd.randint(50, 140)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(g, g, g))
+    return im
+def init():
+    global BG
+    BG = make_bg()
+
+def spaced(d, cx, cy, text, size, fill, gap):
+    f = font(size * S); ws = [d.textlength(ch, font=f) for ch in text]
+    x = cx * S - (sum(ws) + gap * S * (len(text) - 1)) / 2
+    for ch, w in zip(text, ws): d.text((x, cy * S), ch, font=f, fill=fill, anchor="lm"); x += w + gap * S
+
+def title_block(d, t):
+    i = max(k for k, s in enumerate(SCENES) if t >= s[0] - 1e-6)
+    t0, top, lines, bottom = SCENES[i]
+    u = ease((t - t0) / 0.18) if t0 > 0 else 1.0
+    off = (1 - u) * 24; a = lambda c: tuple(int(v * u) for v in c)
+    spaced(d, 540, 250 + off, top, 34, a(GREY), 7)
+    f = font(TITLE_SIZE * S); y = 350 + off
+    for ln in lines: d.text((540 * S, y * S), ln, font=f, fill=a(WHITE), anchor="mm"); y += 125
+    if bottom: spaced(d, 540, y + 20 + off, bottom, 30, a(DIM), 7)
+
+def line(d, pts, w=5, col=WHITE):
+    d.line([(x * S, y * S) for x, y in pts], fill=col, width=int(w * S), joint="curve")
+    for x, y in (pts[0], pts[-1]):
+        r = w * S / 2; d.ellipse([x * S - r, y * S - r, x * S + r, y * S + r], fill=col)
+def circ(d, x, y, r, w=5, fill=None, col=WHITE):
+    d.ellipse([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], outline=col, width=int(w * S), fill=fill)
+def rrect(d, x0, y0, x1, y1, r=10, w=4, col=WHITE, fill=None):
+    d.rounded_rectangle([x0 * S, y0 * S, x1 * S, y1 * S], radius=r * S, outline=col, width=int(w * S), fill=fill)
+def txt(d, x, y, s, size, col=WHITE, anchor="mm"): d.text((x * S, y * S), s, font=font(size * S), fill=col, anchor=anchor)
+
+def figure(d, x, g, walk=0.0, hair=False, hold=None, cheer=0.0, k=1.0):
+    """Stick figure on ground y=g, centre x. k = scale (1.3 is good for single-figure scenes). hold: 'phone'."""
+    sw = (math.sin(walk) * 26 if walk else 0) * k; hy = g - 125 * k; lw = 5 * k
+    circ(d, x, hy, 27 * k, lw)
+    if hair:
+        for n in range(5):
+            ang = math.radians(200 + n * 35); circ(d, x + math.cos(ang) * 28 * k, hy + math.sin(ang) * 28 * k, 8 * k, 4)
+    line(d, [(x, hy + 27 * k), (x, g - 52 * k)], lw)
+    line(d, [(x, g - 52 * k), (x - sw - 12 * k, g)], lw); line(d, [(x, g - 52 * k), (x + sw + 12 * k, g)], lw)
+    ay = g - 98 * k
+    if cheer:
+        line(d, [(x, ay), (x - 28 * k, ay - 34 * k * cheer)], lw); line(d, [(x, ay), (x + 28 * k, ay - 34 * k * cheer)], lw)
+    else:
+        line(d, [(x, ay), (x + 30 * k, ay + 20 * k + sw * 0.3)], lw); line(d, [(x, ay), (x - 30 * k, ay + 20 * k - sw * 0.3)], lw)
+    if hold == "phone": rrect(d, x + 22 * k, ay + 2 * k, x + 50 * k, ay + 52 * k, 6, 4)
+
+def envelope(d, x, y, col=WHITE):
+    rrect(d, x - 24, y - 16, x + 24, y + 16, 4, 4, col); line(d, [(x - 24, y - 16), (x, y + 4), (x + 24, y - 16)], 4, col)
+def tag(d, cx, cy, s, size=34, pad=18):
+    w = d.textlength(s, font=font(size * S)) / S
+    rrect(d, cx - w / 2 - pad, cy - size * 0.75, cx + w / 2 + pad, cy + size * 0.75, 10, 4, WHITE, fill=(0, 0, 0)); txt(d, cx, cy, s, size)
+def ground(d, g, x0=70, x1=1010): line(d, [(x0, g), (x1, g)])
+def ticks(d, g, xs, names):
+    for x, n in zip(xs, names): line(d, [(x, g), (x, g + 14)], 4, GREY); txt(d, x, g + 38, n, 24, GREY)
+
+def render(t):
+    im = BG.copy(); d = ImageDraw.Draw(im)
+    title_block(d, t); WORLD(d, t)
+    if CTA and t > SCENES[-1][0]:
+        k = ease((t - SCENES[-1][0]) / 0.3); spaced(d, 540, 1800, CTA, 30, tuple(int(v * k) for v in GREY), 5)
+    return im.resize((W_, H_), Image.LANCZOS)
+def frame_bytes(i): return render(i / FPS).tobytes()
+
+def main():
+    pv = os.environ.get("PREVIEW")
+    if pv:
+        init()
+        for s in pv.split(","): render(float(s)).save(os.path.join(OUT, f"prev_{float(s):05.2f}.png"))
+        return
+    N = int(DUR * FPS)
+    p = subprocess.Popen([FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W_}x{H_}", "-r", str(FPS),
+        "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", os.path.join(OUT, "video_only.mp4")], stdin=subprocess.PIPE)
+    with Pool(int(os.environ.get("RW", max(2, os.cpu_count() - 4))), initializer=init) as pool:
+        for b in pool.imap(frame_bytes, range(N), chunksize=4): p.stdin.write(b)
+    p.stdin.close(); p.wait(); print("done", N)

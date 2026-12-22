@@ -1,0 +1,7 @@
+# Usage: mix.ps1 <dayfolder> <out.mp4>   (folder has video_only.mp4, voice.wav; music.wav is made here)
+param($Dir, $Out)
+$ff = "C:\Users\Stav\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.1-full_build\bin\ffmpeg.exe"
+$dur = [math]::Ceiling([double](& "$($ff -replace 'ffmpeg.exe','ffprobe.exe')" -v error -show_entries format=duration -of csv=p=0 "$Dir\video_only.mp4")) + 1
+$seed = Get-Random -Minimum 1 -Maximum 99
+& C:\Python313\python "$PSScriptRoot\music.py" $Dir $dur $seed
+& $ff -y -v error -i "$Dir\video_only.mp4" -i "$Dir\voice.wav" -i "$Dir\music.wav" -filter_complex "[1:a]aresample=48000,asplit[v1][v2];[2:a]aresample=48000,volume=0.5[m];[m][v2]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[md];[v1][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart $Out

@@ -1,11 +1,15 @@
 # Daily business shorts: playbook
 
-GROWTH GOAL (user, 2026-12-21): max views while staying in the sales niche (phone, in person and online/e-commerce); at least ONE video per week above 50K views; any geo is fine. `GROWTH-STRATEGY.md` in this folder overrides older rules below where they differ (length 20-30 s, loop ending, hook types, formats, colors, tags, weekly review). Read it before every run.
+Goal: 3 new 9:16 videos per day, 30-45 s, English, in the style of `C:\Users\Stav\OpenBot\Shared\Videos\sales-10x-rule.mp4`. That means a simple vector character with kinetic word-by-word typography on a light background, a voiceover, pop and chime sound effects, and a "Follow for more" ending. No paid AI generation. Everything is built in code.
 
-Goal: 3 new 9:16 videos per day, 20-30 s (was 30-45 s), English, in the style of `C:\Users\Stav\OpenBot\Shared\Videos\sales-10x-rule.mp4`. That means a simple vector character with kinetic word-by-word typography on a light background, a voiceover, pop and chime sound effects, and a "Follow for more" ending. No paid AI generation. Everything is built in code.
+## STYLE v2 (user approved 2026-12-21; use from 2026-12-23, replaces the light engine.py look)
+Black starfield background, white stick figures, big white title with a small tracked-caps line above, free generated background music ducked under the voice. Sketch: `Shared\Videos\sketch\salsy-style-sketch-first-to-reply.mp4`.
+- Library `stick\stick.py`, template `stick\example_render.py` (the approved sketch). Per day: folder `daily-sales\YYYY-MM-DD-N\` with `tts.py` (copy from `style-sketch\tts.py`) and `render.py` = copy of the template with new SCENES (start times from word indexes, `T(i)`), and a new `world(d, t)` metaphor. Hook scene at frame 0 as before (rules in the Hook section still apply).
+- Make the metaphor concrete (race, two characters, animal, timeline with day ticks, tag boxes like SOLD / TOO LATE). Single figure scenes: `figure(..., k=1.3)`; avoid big empty gaps between title and figures. End with a CTA (default "FOLLOW FOR MORE SALES RULES"); Nolledge-style option: "SEND THIS TO ..." for a person who needs it.
+- Steps: tts.py (voice rules below) -> `PREVIEW=0,3,6 python render.py <dir> <ffmpeg>` -> full `python render.py <dir> <ffmpeg>` -> `powershell stick\mix.ps1 <dir> <out.mp4>` (makes music.wav with music.py, ducks it with the sidechain, loudness check below still applies: max <= -0.5 dB) -> ffprobe. Steps 5-8 of the Pipeline are unchanged; ignore sfx.py in this style.
+- Length 20-35 s (about 60-90 words). Log `style: stick-v2` in topics-log.md and compare views/retention against old-style videos (retention.csv).
 
 ## Niche
-- Online sales too (user, 2026-12-21): e-commerce, pricing pages, checkout and offer psychology, and real data from known sales companies (Gong, HubSpot, Salesforce, Shopify), always with a real linked fact.
 - Sales, business and entrepreneurship mindset, inspired by Grant Cardone ideas: the 10X rule, follow-up, objections, obscurity, massive action, commitment, closing, cash flow, mindset.
 - Use the ideas only. No quotes presented as his words, no his name or likeness, no copied branding.
 - More creators may be added later in `creators.txt` in this folder. Rotate niches across them when the file exists.
@@ -24,21 +28,20 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
 - Frame 0 also shows the conflict: an object or bubble already there (`pop(t, -1)`), and something moving within the first second. No motionless character alone.
 - Hook = a concrete action, loss or contradiction aimed at "you". Never open with "Most people/owners/salespeople think...".
 - Look at PREVIEW=0,0.5,1 before every full render. If frame 0 does not make sense without sound, rewrite it.
-- Added 2026-12-21 (growth research, GROWTH-STRATEGY.md): the hook is visual AND verbal at the same time, frame 0 is already mid-action, one of the 6 listed hook types (log which), a visual change every 2-4 s, and a company name with a real, linked fact when it fits (Gong and others, section 6 there). Test the dark look (near-black, yellow highlight word, red = wrong, green = right, always with the words) on half the videos for a week.
 - Added 2026-12-21 from the content-principles repo (read only, nothing installed): (a) put a number, name or time in the hook when it fits ("45 days", "$1,000"), not vague words; (b) the first useful or surprising fact comes by second 5-10; (c) open one question in the hook and open a new one around 60-70% of the video, before the viewer feels done; (d) keep average sentence length under about 9 words (still flowing, see voice QA). Measure with retention.csv like the other hook changes.
 
 ## Pipeline (template in ..\sales10x)
 1. Copy `..\sales10x\tts.py` into a new folder `daily-sales\YYYY-MM-DD-N\` and write `render.py` there on top of the shared `engine.py` (example with the new hook: `examples\hook-render-example.py`). Do not run build_engine.py: it can overwrite engine.py and drop the hook option.
-2. Write a new script of about 55-75 words (2026-12-21; was 90-110): a hook of one type from GROWTH-STRATEGY.md section 3, 2-4 beats with the first useful fact by second 5, and a LAST line that loops back into the hook. No spoken "Follow for more" (put a save or comment prompt on screen only in the last 2 s). Set it in tts.py. VOICE QA (user complaint 2026-12-13, speech sounded choppy): write it to be SPOKEN, in flowing sentences joined with commas, "and", "because", "so". Avoid runs of 1-3 word sentences ("Agree. Redirect. Close." -> "Agree, redirect, and close."); each period is a ~0.5 s stop. Punchy short words belong on screen (SCENES), not as separate sentences in the voice.
-3. Run tts.py with the system Python (C:\Python313). It uses en-US-AndrewMultilingualNeural at +0%, retries if Edge returns no audio, then runs voice_fix.py automatically: long pauses shortened (max ~0.16 s between words, ~0.28 s after a sentence), words.json re-timed (original kept as words_raw.json), lossless 48 kHz voice.wav with highpass, de-esser and loudness -16 LUFS. The duration must be 20-30 s; adjust the text otherwise (not the rate).
+2. Write a new script of about 90-110 words: a hook, 3-5 beats, and the line "Follow for more sales rules." Set it in tts.py. VOICE QA (user complaint 2026-12-13, speech sounded choppy): write it to be SPOKEN, in flowing sentences joined with commas, "and", "because", "so". Avoid runs of 1-3 word sentences ("Agree. Redirect. Close." -> "Agree, redirect, and close."); each period is a ~0.5 s stop. Punchy short words belong on screen (SCENES), not as separate sentences in the voice.
+3. Run tts.py with the system Python (C:\Python313). It uses en-US-AndrewMultilingualNeural at +0%, retries if Edge returns no audio, then runs voice_fix.py automatically: long pauses shortened (max ~0.16 s between words, ~0.28 s after a sentence), words.json re-timed (original kept as words_raw.json), lossless 48 kHz voice.wav with highpass, de-esser and loudness -16 LUFS. The duration must be 30-45 s; adjust the text otherwise (not the rate).
 4. Edit render.py: SCENES (start word index and tokens, styled with "word|style") and the character/world actions in char_state for the new metaphor.
 5. Check with the PREVIEW env var (a few seconds, PNG files). Fix overlaps and missing glyphs: Arial lacks ✓✗…, so use words.
 6. Do the full render, then sfx.py (pops are now soft and at most one per 0.6 s so they never chop the speech), then the ffmpeg mix, using voice.wav (never voice.mp3):
    `ffmpeg -y -i video_only.mp4 -i voice.wav -i sfx.wav -filter_complex "[1:a]aresample=48000,volume=1.0[v];[2:a]aresample=48000,volume=0.5[s];[v][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9,apad[a]" -map 0:v -map "[a]" -shortest -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart OUT.mp4`
    Audio QA before publishing: `-af volumedetect` max_volume must be -0.5 dB or lower and mean_volume about -16 dB (old videos were -20.6, too quiet on phones), and look at the words list for no gap above 0.35 s.
 7. Write the output to `C:\Users\Stav\OpenBot\Shared\Videos\daily\YYYY-MM-DD\<slug>.mp4`.
-8. Run ffprobe: 1080x1920, 20-30 s, with an audio stream.
-9. Write a caption: an English title written as a sentence people would type into TikTok search, plus exactly 5 English hashtags (mix per GROWTH-STRATEGY.md section 5: 1 broad niche, 2 topic-exact, 1 brand/name only when used, 1 test slot). Choose them from the 2026-12-10 hashtag check (lifetime average views per video, a hint and not proof); relevance to the video comes first:
+8. Run ffprobe: 1080x1920, 30-45 s, with an audio stream.
+9. Write a caption: an English title plus exactly 5 English hashtags. Choose them from the 2026-12-10 hashtag check (lifetime average views per video, a hint and not proof); relevance to the video comes first:
     - Sales topics: #salestok (10.6K) #sales (6.8K) #salestips (6.5K) + #entrepreneur (9.3K) + #mindset (9.6K); swap one for #closing (10.6K) only when the video is about closing.
     - Money topics: #moneytok (12.3K) #money (13.7K) #wealth (11.1K) + #entrepreneur + #mindset.
     - Weak, avoid: #leads (3.8K), #10xrule (2.9K), #salesmotivation (3.9K). #salesman (18.5K) and #grantcardone (20.6K) look strong but skip #grantcardone (no use of his name) and use #salesman only when the video is about a salesperson.
@@ -84,9 +87,6 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
 - Composio TikTok direct post fails (unaudited app, public account), so use the browser.
 - If a sign-in is needed or scheduling fails, do not post immediately instead. Report it and leave the files.
 - Append each slot (date, ET time, Israel time, file) to topics-log.md.
-
-## Weekly review (every Sunday run, from 2026-12-27)
-- Follow GROWTH-STRATEGY.md section 7: rank the week's videos by average watch %, make 2 more in the top format and hook type, drop the bottom one, turn any video at 2x the channel median into a numbered series, and report how many videos passed 50K in the last 7 days.
 
 ## Notes 2026-12-20
 - Claude Design free export: Share > Export > More formats and apps > ZIP. Unzip, then render with Edge headless using its own --user-data-dir.
