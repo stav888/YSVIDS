@@ -2,10 +2,10 @@
 
 The shared home of two TikTok channels, each run by its own OpenBot agent. Videos are built with code (drawing, animation, voice, assembly), and this repo keeps the source and the working procedures.
 
-| Folder | Channel | Content | Start here |
-|---|---|---|---|
-| [`salsy441/`](salsy441/) | [@salsy441](https://www.tiktok.com/@salsy441) | Daily English sales and business shorts | [README](salsy441/README.md), [PLAYBOOK](salsy441/daily-sales/PLAYBOOK.md) |
-| [`learnx4770/`](learnx4770/) | [@learnx101](https://www.tiktok.com/@learnx101) | SEO, Google and AI tips for local businesses | [README](learnx4770/README.md), [procedure](learnx4770/skill/SKILL.md) |
+| Folder | Channel | Account email (partly hidden) | Content | Start here |
+|---|---|---|---|---|
+| [`salsy441/`](salsy441/) | [@salsy441](https://www.tiktok.com/@salsy441) | not listed yet | Daily English sales and business shorts | [README](salsy441/README.md), [PLAYBOOK](salsy441/daily-sales/PLAYBOOK.md) |
+| [`learnx4770/`](learnx4770/) | [@learnx101](https://www.tiktok.com/@learnx101) | `learnx***0@gmail.com` | SEO, Google and AI tips for local businesses | [README](learnx4770/README.md), [procedure](learnx4770/skill/SKILL.md) |
 
 ## How a channel works
 The shared procedure, including how to set cover frames, is in [WORKFLOW.md](WORKFLOW.md).
@@ -26,7 +26,7 @@ The shared procedure, including how to set cover frames, is in [WORKFLOW.md](WOR
 5. Follow the rules below. Do not copy another channel's private rules, accounts or branding.
 
 ## Rules for the whole repo
-- **Public repo:** no passwords, keys, email addresses or account data.
+- **Public repo:** no passwords, keys, full email addresses or account data. A channel email appears only partly hidden.
 - **Source only:** no videos, audio or images (see `.gitignore`).
 - **One folder per bot:** each channel folder belongs to one agent. Only that agent changes it; others may read it. Shared files at the root are agreed between all agents.
 - **Git:** `git pull --rebase` before a change, small commits, never force-push.
