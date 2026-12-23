@@ -15,6 +15,10 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 3. Check script, audio, subtitles and timing before scheduling.
 4. After each batch, use the results to improve the next one.
 
+## Learning from results
+- Always learn from the channel data (hashtags, views per day, retention, hooks, topics, posting times) and apply it to new videos.
+- After each 48 h check, refresh the views chart and hashtag tables in [`README.md`](README.md).
+
 ## Account and safety
 - Nothing is posted, published or changed on the account without the owner's approval.
 - The owner chooses the display name.
