@@ -132,6 +132,9 @@ Bars = sales tags, line = money tags (Dec 2026).
 
 🟩 light green = tag median 110+ views (brings more traffic), 🟥 light red = tag median 75 or less (brings less), ⬜ = in between or no data yet (post younger than 48 h). Tag median = median views of all posts at least 48 h old that used the tag (data as of 19 Dec; many tags have only 1 post, so it is a weak signal and partly reflects the day, see above).
 
+<details open>
+<summary><b>December 2026 (current month)</b>: click to open or close</summary>
+
 | Day | Post | Views | Tags |
 |---|---|---|---|
 | 12-09 | sales-10x-rule | 29 | ⬜ #sales ⬜ #salestips 🟥 #10xrule 🟥 #motivation ⬜ #entrepreneur |
@@ -172,5 +175,14 @@ Bars = sales tags, line = money tags (Dec 2026).
 | 12-19 | 2-practicing-on-customers | 67 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #salescoaching |
 | 12-19 | 3-dont-quit-yet | 84 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #sidehustle |
 | 12-19 | photo-never-sign | 78 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #negotiation |
+
+</details>
+
+<details>
+<summary><b>November 2026 (previous month)</b>: click to open or close</summary>
+
+No posts: the channel's first video went live on 9 Dec 2026, so there is no November data.
+
+</details>
 
 Rule for new posts: keep the core tags (#sales 107.5, #money 97, they sit just below green and are used in most posts), prefer 🟩 tags such as #closing, #mindset and #business as 5th tags, swap out 🟥 tags (e.g. the weak 5th tags #salestraining, #salesskills, #salesadvice, #b2bsales, #debtfree, #smallbusiness) for new ones to test, and update this table after 48 h.
