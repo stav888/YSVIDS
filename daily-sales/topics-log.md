@@ -59,3 +59,8 @@
 - 2026-12-22 | From side hustle to steady income: stop selling one time jobs | 3-side-hustle-repeat-buyers.mp4 | ET 15:50 / Israel 22:50 | cover default | search: from side hustle to steady income | #moneytok #money #wealth #entrepreneur #sidehustle
 - 2026-12-22 | PHOTO (still.py fallback, Claude Design unavailable): know 3 numbers before you quote | photo-3-numbers.jpg | ET 10:25 / Israel 17:25 | #moneytok #money #wealth #entrepreneur #pricing
 - 2026-12-22 | STORY image (phone, not posted): your buyer is hunting for your flaw -> video 1 | story-hunting-flaw.jpg | suggested Israel 15:31 / 19:57 / 23:14
+- 2026-12-23 | Cold calling script: throw it away, use a 3 step map | 1-cold-calling-script.mp4 | style: stick-v3 green | ET 12:40 / Israel 19:40 | cover default | search: cold calling script (68.9K +1000%) | #salestok #sales #salestips #entrepreneur #coldcalling
+- 2026-12-23 | Small business tips that attract buyers: clear sign, who it is for, next step | 2-confusing-your-buyers.mp4 | style: stick-v3 green | ET 15:50 / Israel 22:50 | cover default | search: small business tips that attract buyers (503K) | #salestok #sales #salestips #entrepreneur #smallbusiness
+- 2026-12-23 | PHOTO (still.py fallback, Claude Design redirects to library): most sales are won after the 5th follow-up, 3 rules | photo-follow-up.jpg | ET 10:40 / Israel 17:40 | #moneytok #money #wealth #entrepreneur #followup
+- 2026-12-23 | STORY image (phone, not posted): your shop is confusing your buyers -> video 2 | story-confusing-shop.jpg | suggested Israel 15:48 / 20:03 / 23:14
+- 2026-12-23 | note: only 2 new videos, the 15:25 Israel green 10 s sample "Ask first, then pitch" holds the video-1 slot (A/B). Row 3 (repay debt faster) not made.
