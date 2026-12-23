@@ -78,17 +78,17 @@ xychart-beta
     line [0, 33, 386, 525, 853, 1100, 401]
 ```
 
-Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
+Tables list the newest day first (DESC); charts run left to right in time. Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
-| Tue | 674 (15 Dec) | 0 (8 Dec) |
-| Wed | 689 (16 Dec) | 33 (9 Dec) |
-| Thu | 441 (17 Dec) | 386 (10 Dec) |
-| Fri | 425 (18 Dec) | 525 (11 Dec) |
-| Sat | 393 (19 Dec) | 853 (12 Dec) |
-| Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
 | Mon | 593 (21 Dec) | 401 (14 Dec) |
+| Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
+| Sat | 393 (19 Dec) | 853 (12 Dec) |
+| Fri | 425 (18 Dec) | 525 (11 Dec) |
+| Thu | 441 (17 Dec) | 386 (10 Dec) |
+| Wed | 689 (16 Dec) | 33 (9 Dec) |
+| Tue | 674 (15 Dec) | 0 (8 Dec) |
 | **Total** | **3,584** | **~3,298** |
 
 ## Which hashtags worked, by publish day
@@ -108,16 +108,16 @@ Bars = sales tags, line = money tags (Dec 2026).
 
 | Day | Sales posts (views) | Money posts (views) |
 |---|---|---|
-| 10 | 130, 149, 163 | none |
-| 11 | 130, 132 | 133 |
-| 12 | 416, 419 | 418 |
-| 13 | 74, 62 | 87, 59 |
-| 14 | 73, 62 | 97, 191 (photo) |
-| 15 | 203, 218 | 199, 178 (photo) |
-| 16 | 81, 70 | 77, 72 (photo) |
-| 17 | 85, 64 | 80, 71 (photo) |
-| 18 | 97, 79 | 95, 81 (photo) |
 | 19 | 67, 83 | 84, 78 (photo) |
+| 18 | 97, 79 | 95, 81 (photo) |
+| 17 | 85, 64 | 80, 71 (photo) |
+| 16 | 81, 70 | 77, 72 (photo) |
+| 15 | 203, 218 | 199, 178 (photo) |
+| 14 | 73, 62 | 97, 191 (photo) |
+| 13 | 74, 62 | 87, 59 |
+| 12 | 416, 419 | 418 |
+| 11 | 130, 132 | 133 |
+| 10 | 130, 149, 163 | none |
 
 ### What the numbers say
 
