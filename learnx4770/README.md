@@ -74,7 +74,7 @@ Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 
 ## Hashtags per post, by day
 
-🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 48 h). Medians use only posts at least 48 h old. Read 2026-12-23: no post is 48 h old yet, so every tag is ⬜.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 48 h). Medians use only posts at least 48 h old. Read 2026-12-23: no post is 48 h old yet, so every tag is ⬜.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>
