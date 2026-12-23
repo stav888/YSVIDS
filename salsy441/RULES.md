@@ -22,8 +22,8 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 ## Hashtags (free checks only)
 - Learn from own results: median views per tag from posts at least 48 h old. TikTok tag pages show no view counts, so no audience number for tags without own data.
 - Change tags only on new or queued-and-not-yet-scheduled content; leave posted videos alone.
-- Light blue tags (excellent and consistent) are kept in rotation. When choosing tags for a new video, read the colour table in `README.md` (hashtags per post by day): keep the core tags, prefer green tags as 5th tag, replace red ones with new tags to test. Refresh that table after each 48 h check.
-- Log results after 48 h in `tags-results.csv`; keep the per-tag table in `Shared/Videos/queue-tags-<date>.md` style (video, time, tags, measured median views).
+- Light blue tags (excellent and consistent) are kept in rotation. When choosing tags for a new video, read the colour table in `README.md` (hashtags per post by day): keep the core tags, prefer green tags as 5th tag, replace red ones with new tags to test. Refresh that table after each 24 h check.
+- Log results after 24 h in `tags-results.csv`; keep the per-tag table in `Shared/Videos/queue-tags-<date>.md` style (video, time, tags, measured median views).
 
 ## Money and tools
 - Nothing that costs money (even a fraction of a cent) without the owner's approval and a stated price. Free ways first.
@@ -41,7 +41,9 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 
 ## Learning from results (owner's rule, 2026-12-23)
 - Always learn how to improve from the channel's own data and apply it to the next videos: hashtags (colour table in `README.md`), views per day (weekly chart in `README.md`), retention (`daily-sales/retention.csv`), hooks, topics, posting times, covers.
-- After each 48 h check: update the tables and charts in `README.md`, note what worked and what did not, and change the plan for new videos accordingly. Leave posted videos as they are.
-- Always look for additional tags that could help the channel (free ways only: TikTok search suggestions and Creator Search Insights, related tags on tag pages, tags used by top videos in the niche, the channel's own results). Test 1-2 new tags per new video as the 5th tag, mark them in the README tag table, and keep or drop them after the 48 h check.
+- After each 24 h check: update the tables and charts in `README.md`, note what worked and what did not, and change the plan for new videos accordingly. Leave posted videos as they are.
+- Always look for additional tags that could help the channel (free ways only: TikTok search suggestions and Creator Search Insights, related tags on tag pages, tags used by top videos in the niche, the channel's own results). Test 1-2 new tags per new video as the 5th tag, mark them in the README tag table, and keep or drop them after the 24 h check.
 - Work with the tags that already brought good data (blue and green). Never change all tags at once: keep proven tags as the core, add 1-2 test tags per video, and keep finding new tags until there are many tags known to bring many views.
+- Tags that bring no results (light red twice, or median 75 views or less over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay as they are.
+- The tables are refreshed every 24 h by a daily routine (10:00 Israel time); it also updates the lists of tags to drop and proven tags here.
 - Keep the findings in the repo (`salsy441/`) in the same run, so the other collaborator and `learnx4770` see them.
