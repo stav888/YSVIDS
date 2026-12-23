@@ -17,6 +17,8 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 
 ## Learning from results
 - Always learn from the channel data (hashtags, views per day, retention, hooks, topics, posting times) and apply it to new videos.
+- Always look for more tags that could help, free ways only: TikTok search suggestions and Creator Search Insights, related tags on tag pages, tags used by top niche videos, and our own results.
+- Test 1-2 new tags per new video as the 5th tag, mark them in the README tag table, and keep or drop them after the 48 h check.
 - After each 48 h check, refresh the views chart and hashtag tables in [`README.md`](README.md).
 
 ## Account and safety
