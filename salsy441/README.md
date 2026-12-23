@@ -64,3 +64,29 @@ Rendered media, browser profiles, logs, voice-model files, passwords and account
 - [AGENTS.md](AGENTS.md): standing instructions.
 
 Not in the repo: media, passwords, account emails, browser profile data.
+
+## Views per day: this week vs last week (Salsy, @salsy441)
+
+Source: TikTok Studio analytics, "video views", read 2026-12-23 (data goes up to 21 Dec). This week = Tue 15 - Mon 21 Dec, last week = Tue 8 - Mon 14 Dec. The channel's first views are on 9 Dec, so 8 Dec is 0. The 13 Dec value (1.1K) is rounded by TikTok. Update this block when new data is read.
+
+```mermaid
+xychart-beta
+    title "Video views per day (Salsy)"
+    x-axis [Tue, Wed, Thu, Fri, Sat, Sun, Mon]
+    y-axis "Views" 0 --> 1200
+    line [674, 689, 441, 425, 393, 369, 593]
+    line [0, 33, 386, 525, 853, 1100, 401]
+```
+
+Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
+
+| Day | This week | Last week |
+|---|---|---|
+| Tue | 674 (15 Dec) | 0 (8 Dec) |
+| Wed | 689 (16 Dec) | 33 (9 Dec) |
+| Thu | 441 (17 Dec) | 386 (10 Dec) |
+| Fri | 425 (18 Dec) | 525 (11 Dec) |
+| Sat | 393 (19 Dec) | 853 (12 Dec) |
+| Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
+| Mon | 593 (21 Dec) | 401 (14 Dec) |
+| **Total** | **3,584** | **~3,298** |
