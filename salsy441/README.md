@@ -173,4 +173,4 @@ Bars = sales tags, line = money tags (Dec 2026).
 | 12-19 | 3-dont-quit-yet | 84 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #sidehustle |
 | 12-19 | photo-never-sign | 78 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #negotiation |
 
-Rule for new posts: prefer 🟩 tags (e.g. #sales, #money), swap out 🟥 tags (e.g. the weak 5th tags #salestraining, #salesskills, #salesadvice, #b2bsales, #debtfree, #smallbusiness) for new ones to test, and update this table after 48 h.
+Rule for new posts: keep the core tags (#sales 107.5, #money 97, they sit just below green and are used in most posts), prefer 🟩 tags such as #closing, #mindset and #business as 5th tags, swap out 🟥 tags (e.g. the weak 5th tags #salestraining, #salesskills, #salesadvice, #b2bsales, #debtfree, #smallbusiness) for new ones to test, and update this table after 48 h.
