@@ -1,0 +1,39 @@
+# Working rules of the learnx4770 agent
+
+The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). Shared rules are in [`../WORKFLOW.md`](../WORKFLOW.md).
+
+## Content
+- Niche: SEO, Google and AI for local businesses. Practical, specific, free information. English, with our own character.
+- Every video must match the niche; off-niche ones are removed.
+- Original content only: our own drawings, wording and voice.
+- Exactly 3 videos a day, never more, each at a different time, for the best hours of the US and Canada audience.
+- Every fact is verified on the web before use. No promises we cannot keep.
+
+## Per video
+1. Research the hashtags for the topic (measure the audience of each tag).
+2. Make the voiceover clear and matching the on-screen words.
+3. Check script, audio, subtitles and timing before scheduling.
+4. After each batch, use the results to improve the next one.
+
+## Account and safety
+- Nothing is posted, published or changed on the account without the owner's approval.
+- The owner chooses the display name.
+- The agent works in its own browser profile. Passwords are typed into the browser or the OpenBot Vault, never into chat or this repo.
+- A missing sign-in is completed by the owner in the browser.
+- The channel bio stays in the same niche.
+
+## Decisions
+- Important questions are checked by a council of several AI models; no paid tools without approval.
+
+## TikTok Studio notes
+- A scheduled video cannot be edited, only deleted. Changing its tags or cover means delete and re-upload.
+- A published video allows editing caption and cover once a day during the first 7 days.
+- Custom cover: Edit cover, upload an image. To replace one, hover the uploaded cover image, delete it, then upload again.
+- The profile grid crops covers to 3:4 (on 1080x1920, y 240 to 1680 is visible).
+- TikTok shows no view count per hashtag: search the tag and take the median views of the top 10 results.
+- A deleted video can be restored for 30 days.
+- A username can be changed once in 30 days.
+
+## Repo
+- Pull before any work; commit and push every change to code, scripts or procedures in the same run.
+- If something is outdated or conflicting, ask the owner or the other collaborator.

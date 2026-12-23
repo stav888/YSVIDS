@@ -38,5 +38,6 @@ Posting times, number of videos per day, style, niche and hashtags are set in ea
 ## Keeping the repo in sync
 - **Before any work:** `git pull --rebase` and read what changed, including commits from the other collaborator.
 - **After any change** to code, scripts, skills or procedures: commit and push it in the same run. The repo should always match how the bot really works.
+- **Everything about how a bot works lives here:** its rules, procedures, skills, routine instructions and code are kept in its folder, never only on the computer. Private data is left out.
 - **Own folder only.** Shared root files are agreed between everyone.
 - **Something outdated, unclear or conflicting:** do not guess, overwrite or resolve it alone. Ask the owner, or the other collaborator when needed. A message to a person is sent only after the owner approves it.

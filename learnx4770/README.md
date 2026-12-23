@@ -4,8 +4,9 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 
 ## Start here
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
-2. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
-3. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
+2. [`RULES.md`](RULES.md): the agent's standing rules and TikTok Studio notes.
+3. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
+4. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
@@ -29,6 +30,7 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 | `engine/sketch.py`, `mock.py`, `ga.py` | builders of later style tests |
 | `engine/old.html` | earlier animation, not used |
 | `scripts.json` | first batch: topic, hook, script and tags |
+| `skill/PROFILE-IMAGE.md` | how profile-picture prompts are written (in Hebrew) |
 | `early-drafts/` | first test videos, kept for reference |
 
 ## Make a video
