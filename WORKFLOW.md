@@ -1,0 +1,36 @@
+# Shared workflow
+
+How every channel in this repo works. Channel-specific details stay in that channel's folder.
+
+## Cover frame
+1. **Design frame 0 as the cover.** The full title is on screen from the first frame, inside the centre 3:4 crop (on 1080x1920: y 240 to 1680).
+2. **If frame 0 is good, keep the default cover.** Nothing else to set.
+3. **If not, choose a frame.** Extract 6-8 candidates (hook, strongest beat, payoff), put them on one contact sheet and look at it. Pick the frame where:
+   - the whole headline is visible, with no half-drawn text;
+   - the character (and demo screen, if any) is clear and nothing is cut;
+   - text stays away from the top and bottom app bars;
+   - no production labels are shown.
+4. **Set it in TikTok Studio before scheduling**, one of two ways:
+
+   | Way | How | Notes |
+   |---|---|---|
+   | Upload an image (preferred) | Edit cover, upload the chosen frame | Exact frame. Used successfully by learnx4770 |
+   | Timeline | Drag the frame handle | Clicking the strip is unreliable. Time is about offset / 378 x duration |
+
+5. **Verify** that the thumbnail changed, then schedule. If the editor fails, keep the default and say so in the report.
+6. **Already scheduled:** it cannot be edited. Changing the cover means delete and re-upload, only with the owner's approval. Delete the old post only after the new one is verified, and tell them apart by video ID.
+7. **Log** the chosen second, or that the default was used.
+
+## Scheduling
+- Nothing is published, replaced or deleted without the owner's approval.
+- Never press "Post now" in a "Continue to post?" dialog. Either wait for the content check to finish (learnx4770) or turn the quick check off (salsy441).
+- After scheduling, check every post in the content list: time, visibility, full caption, tags and cover.
+
+## Quality and learning
+- Check the queue before making new videos.
+- Verify facts, review sample frames, audio and timing.
+- Use only free checks and tools unless the owner approves a cost.
+- Log hashtags and results; compare tags only with at least 5 posts per side.
+
+## Per channel
+Posting times, number of videos per day, style, niche and hashtags are set in each channel's folder.

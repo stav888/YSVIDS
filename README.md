@@ -8,11 +8,13 @@ The shared home of two TikTok channels, each run by its own OpenBot agent. Video
 | [`learnx4770/`](learnx4770/) | [@learnx101](https://www.tiktok.com/@learnx101) | SEO, Google and AI tips for local businesses | [README](learnx4770/README.md), [procedure](learnx4770/skill/SKILL.md) |
 
 ## How a channel works
+The shared procedure, including how to set cover frames, is in [WORKFLOW.md](WORKFLOW.md).
+
 1. **Plan:** check the posting queue, then pick topics from real search demand and past results.
 2. **Verify:** check every fact against an official or primary source.
 3. **Build:** script, voice and animation in code. A new visual style starts as a short sketch for approval.
 4. **Check:** review a sheet of sample frames, the audio and the timing.
-5. **Cover:** choose a clear frame with a readable title (each folder has its own procedure).
+5. **Cover:** choose a clear frame with a readable title (see [WORKFLOW.md](WORKFLOW.md#cover-frame)).
 6. **Approve and schedule:** the owner approves, then the agent schedules and verifies the result.
 7. **Learn:** measure views, watch time and hashtags, and record what to change.
 
