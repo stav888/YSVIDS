@@ -9,6 +9,11 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Exactly 3 videos a day, never more, each at a different time, for the best hours of the US and Canada audience.
 - Every fact is verified on the web before use. No promises we cannot keep.
 
+## Cover titles
+- For new videos and editable drafts, aim for 3–5 English words and at most two lines. Name the tool and a specific problem or action. Keep the explanation for the video.
+- Put the title in the first spoken phrase and set `lines[0].card.cover` to `true`. Check frame 0 at profile-grid size with sound off. The topic must be clear at a glance. See [Batch 02](titles-batch-02.md).
+- Leave published and scheduled videos unchanged.
+
 ## Per video
 1. Research the hashtags for the topic (measure the audience of each tag).
 2. Make the voiceover clear and matching the on-screen words.

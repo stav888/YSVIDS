@@ -3,7 +3,7 @@ const {chromium}=require('playwright-core'),fs=require('fs'),path=require('path'
 const root=path.join(process.env.LOCALAPPDATA,'ms-playwright','chromium_headless_shell-1243','chrome-headless-shell-win64','chrome-headless-shell.exe');
 const ID=process.argv[4]||process.argv[3],B=path.join(__dirname,'build',ID);const T=JSON.parse(fs.readFileSync(path.join(B,'timing.json'))),FPS=30,mode=process.argv[2]||'sheet';
 (async()=>{const t0=Date.now(),dir=path.join(B,mode);fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
- const jobs=mode=='full'?[...Array(Math.ceil(T.dur*FPS)).keys()].map(i=>[i,i/FPS]):(false?0:[...Array(24).keys()].map(i=>.6+i*(T.dur-1)/24)).map((t,i)=>[i,t]);
+ const jobs=mode=='full'?[...Array(Math.ceil(T.dur*FPS)).keys()].map(i=>[i,i/FPS]):Array.from({length:24},(_,i)=>[i,i===0?0:.6+i*(T.dur-1)/24]);
  const W=mode=='full'?6:3;let next=0,errs=[];
  const b=await chromium.launch({executablePath:root});
  await Promise.all([...Array(W)].map(async()=>{const p=await b.newPage({viewport:{width:540,height:960},deviceScaleFactor:mode=='full'?2:.5});p.on('pageerror',e=>errs.push(e.message));

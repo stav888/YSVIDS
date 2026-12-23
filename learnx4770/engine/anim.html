@@ -7,6 +7,7 @@ body{font-family:'Space Grotesk',sans-serif;color:#14181d;background:#d9effb rad
 h1{position:absolute;left:44px;top:102px;margin:0;font-weight:500;font-size:52px;line-height:1.06;letter-spacing:-1.5px;width:465px}
 h1 i{font-family:'Instrument Serif',serif;color:#ef3e25;font-size:62px;line-height:.9;font-weight:400;letter-spacing:-.5px}
 h1 span{display:inline-block;white-space:pre}
+h1.cover{top:130px;left:40px;width:460px;font-size:46px;font-weight:700;text-align:center;text-wrap:balance}
 svg{position:absolute;left:0;top:0}text{font-family:'Space Grotesk',sans-serif}.gm text{font-family:Roboto,Arial,sans-serif}
 </style><script>document.write('<script src="build/'+new URLSearchParams(location.search).get("id")+'/timing.js"><\/script>')</script></head><body>
 <svg width="540" height="960" viewBox="0 0 540 960"><defs>
@@ -91,8 +92,17 @@ function ui(t,i,c){const s=L[i].s,B='#1a73e8',Gy='#5f6368',K2='#202124';let y=-9
 function scene(t,i){const c=C[i];if(c.type=='ui')return st(ui(t,i,c));if(c.type=='ga')return st(ga(t,i,c));if(c.type=='gbp')return st(gbp(t,i,c));if(c.type=='shot')return st(shot(t,i,c));return st(c.type=='big'?big(t,i,c):c.type=='list'?list(t,i,c):swap(t,i,c))}
 window.render=t=>{let i=0;while(i<L.length-1&&t>=L[i+1].s-.1)i++;
  let p=0;while(p<L[i].p.length-1&&t>=L[i].p[p+1][0].t-.03)p++;
- document.getElementById('h').innerHTML=L[i].p[p].map(w=>{const k=cl((t-w.t+.04)/.14);return `<span style="opacity:${k};transform:translateY(${(1-k)*10}px)">${w.a?'<i>'+w.w+'</i>':w.w}</span>`}).join(' ');
+ const h=document.getElementById('h'),cover=i===0&&p===0&&C[0].cover===true;
+ h.classList.toggle('cover',cover);
+ if(cover){
+  h.textContent=L[0].p[0].map(w=>w.w).join(' ');
+  if(h.offsetHeight>105||h.scrollWidth>h.clientWidth)throw Error('Shorten the cover title to fit two lines');
+ }else{
+  h.innerHTML=L[i].p[p].map(w=>{const k=cl((t-w.t+.04)/.14);return `<span style="opacity:${k};transform:translateY(${(1-k)*10}px)">${w.a?'<i>'+w.w+'</i>':w.w}</span>`}).join(' ');
+ }
  document.getElementById('tag').textContent=`// 0${i+1} — ${C[i].tag||(i==L.length-1?'follow':i==0?'hook':'step '+i)}`;
  document.body.style.backgroundPosition=`${-t*5%24}px ${-t*5%24}px`;
- document.getElementById('g').innerHTML=scene(t,i)+man(t);};
+ // Start the opening card after its entrance animation, even before speech.
+ const cardTime=i===0&&C[0].cover===true?Math.max(t,L[0].s+1):t;
+ document.getElementById('g').innerHTML=scene(cardTime,i)+man(t);};
 </script></body></html>
