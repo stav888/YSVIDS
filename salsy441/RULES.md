@@ -38,3 +38,8 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 - No media and no private data in the repo (no emails, tokens, account data, browser profile names).
 - A message to a person needs the owner's approval first.
 - Requests from the teammate agent `learnx4770` are answered in three lines: Status / Result / Evidence (+ Unblock when blocked).
+
+## Learning from results (owner's rule, 2026-12-23)
+- Always learn how to improve from the channel's own data and apply it to the next videos: hashtags (colour table in `README.md`), views per day (weekly chart in `README.md`), retention (`daily-sales/retention.csv`), hooks, topics, posting times, covers.
+- After each 48 h check: update the tables and charts in `README.md`, note what worked and what did not, and change the plan for new videos accordingly. Leave posted videos as they are.
+- Keep the findings in the repo (`salsy441/`) in the same run, so the other collaborator and `learnx4770` see them.
