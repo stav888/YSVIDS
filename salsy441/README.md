@@ -90,3 +90,40 @@ Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 | Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
 | Mon | 593 (21 Dec) | 401 (14 Dec) |
 | **Total** | **3,584** | **~3,298** |
+
+## Which hashtags worked, by publish day
+
+Source: `daily-sales/tags-results.csv`, last check per post (latest check 19 Dec). Average views per post, by the day the post went live. "Sales" posts use #salestok/#sales/#salestips, "money" posts use #moneytok/#money/#wealth. Caution: older posts have had more time to collect views, so the last days (16-19 Dec) look lower only because they are younger. On 10 Dec no money post existed (shown as 0).
+
+```mermaid
+xychart-beta
+    title "Avg views per post by publish day"
+    x-axis ["10", "11", "12", "13", "14", "15", "16", "17", "18", "19"]
+    y-axis "Views" 0 --> 450
+    bar [147, 131, 418, 68, 68, 211, 76, 75, 88, 75]
+    line [0, 133, 418, 73, 144, 189, 75, 76, 88, 81]
+```
+
+Bars = sales tags, line = money tags (Dec 2026).
+
+| Day | Sales posts (views) | Money posts (views) |
+|---|---|---|
+| 10 | 130, 149, 163 | none |
+| 11 | 130, 132 | 133 |
+| 12 | 416, 419 | 418 |
+| 13 | 74, 62 | 87, 59 |
+| 14 | 73, 62 | 97, 191 (photo) |
+| 15 | 203, 218 | 199, 178 (photo) |
+| 16 | 81, 70 | 77, 72 (photo) |
+| 17 | 85, 64 | 80, 71 (photo) |
+| 18 | 97, 79 | 95, 81 (photo) |
+| 19 | 67, 83 | 84, 78 (photo) |
+
+### What the numbers say
+
+- The day matters more than the tag. On 12 Dec and 15 Dec all posts of the day did well (about 420 and about 200 views), with sales and money tags alike. On 13 Dec all did badly. The 5th tag changed nothing visible.
+- Median views per tag, posts at least 48 h old (many tags have only 1 post, so treat as weak evidence): #sales 107.5 (18 posts), #money 97 (13), #moneytok 92 (12), #wealth 92 (12), #entrepreneur 87 (29), #salestips 83 (16), #salestok 83 (14), #smallbusiness 74.5 (2).
+- Top 5th tags (1 post each, same days as the 12 and 15 Dec spikes, so likely the day, not the tag): #salescoach 419, #passiveincome 418, #referrals 416, #salesmindset 218, #salesprocess 203, #personalfinance 199, #cashflow 178.
+- Weakest (1 post each): #salestraining 62, #salesskills 62, #salesadvice 64, #b2bsales 70, #debtfree 71.
+- Weak signal: #closing 163 (3 posts) and #mindset 140 (4 posts) are above the average of about 90.
+- Next step: log #sidehustle, #smallbusiness and #buyerpsychology after 48 h and refresh this block.
