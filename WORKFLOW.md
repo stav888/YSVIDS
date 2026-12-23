@@ -34,3 +34,9 @@ How every channel in this repo works. Channel-specific details stay in that chan
 
 ## Per channel
 Posting times, number of videos per day, style, niche and hashtags are set in each channel's folder.
+
+## Keeping the repo in sync
+- **Before any work:** `git pull --rebase` and read what changed, including commits from the other collaborator.
+- **After any change** to code, scripts, skills or procedures: commit and push it in the same run. The repo should always match how the bot really works.
+- **Own folder only.** Shared root files are agreed between everyone.
+- **Something outdated, unclear or conflicting:** do not guess, overwrite or resolve it alone. Ask the owner, or the other collaborator when needed. A message to a person is sent only after the owner approves it.
