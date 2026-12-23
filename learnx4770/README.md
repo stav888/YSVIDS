@@ -5,8 +5,9 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 ## Start here
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
 2. [`RULES.md`](RULES.md): the agent's standing rules and TikTok Studio notes.
-3. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
-4. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
+3. [`ROUTINE.md`](ROUTINE.md): the daily stats refresh.
+4. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
+5. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
@@ -74,7 +75,7 @@ Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 
 ## Hashtags per post, by day
 
-🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 48 h). Medians use only posts at least 48 h old. Read 2026-12-23: no post is 48 h old yet, so every tag is ⬜.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-23: no post was 24 h old yet, so every tag is ⬜.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>

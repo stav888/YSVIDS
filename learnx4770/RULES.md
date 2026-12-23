@@ -18,10 +18,16 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 ## Learning from results
 - Always learn from the channel data (hashtags, views per day, retention, hooks, topics, posting times) and apply it to new videos.
 - Always look for more tags that could help, free ways only: TikTok search suggestions and Creator Search Insights, related tags on tag pages, tags used by top niche videos, and our own results.
-- Test 1-2 new tags per new video as the 5th tag, mark them in the README tag table, and keep or drop them after the 48 h check.
+- Test 1-2 new tags per new video as the 5th tag, mark them in the README tag table, and keep or drop them after the 24 h check.
 - Tag colours: 🟦 excellent and consistent (2+ posts, median at least 25% above the channel median, no post below the channel median), 🟩 good, 🟥 weak, ⬜ in between or no data. Keep 🟦 tags in rotation.
 - Do not change all tags at once: keep the proven tags as the core, add 1-2 test tags per video, and keep looking until there is a good set of tags known to bring views.
-- After each 48 h check, refresh the views chart and hashtag tables in [`README.md`](README.md).
+- Every 24 h, refresh the views chart and hashtag tables in [`README.md`](README.md) and the tag lists below (see [`ROUTINE.md`](ROUTINE.md)).
+
+- Tags that bring no results (light red twice, or median below the floor over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay unchanged.
+
+### Tag lists
+- **Proven tags:** none yet (not enough data).
+- **Tags to drop:** none yet.
 
 ## Account and safety
 - Nothing is posted, published or changed on the account without the owner's approval.
