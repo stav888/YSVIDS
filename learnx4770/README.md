@@ -64,13 +64,13 @@ Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
-| Tue | 0 (15 Dec) | 0 (8 Dec) |
-| Wed | 0 (16 Dec) | 0 (9 Dec) |
-| Thu | 0 (17 Dec) | 0 (10 Dec) |
-| Fri | 0 (18 Dec) | 0 (11 Dec) |
-| Sat | 0 (19 Dec) | 0 (12 Dec) |
-| Sun | 0 (20 Dec) | 0 (13 Dec) |
 | Mon | 1 (21 Dec) | 0 (14 Dec) |
+| Sun | 0 (20 Dec) | 0 (13 Dec) |
+| Sat | 0 (19 Dec) | 0 (12 Dec) |
+| Fri | 0 (18 Dec) | 0 (11 Dec) |
+| Thu | 0 (17 Dec) | 0 (10 Dec) |
+| Wed | 0 (16 Dec) | 0 (9 Dec) |
+| Tue | 0 (15 Dec) | 0 (8 Dec) |
 | **Total** | **1** | **0** |
 
 ## Hashtags per post, by day
@@ -82,9 +82,9 @@ Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12-22 | Your Google listing might be hiding you | 0 | ⬜ #googlebusinessprofile ⬜ #googlemaps ⬜ #smallbusinesstips ⬜ #localseo |
-| 12-22 | Stop asking customers to leave a review | 0 | ⬜ #googlereviews ⬜ #smallbusinesstips ⬜ #marketingtips ⬜ #googlemaps |
 | 12-23 | Google will tell you what customers ask | 0 | ⬜ #searchconsole ⬜ #seotips ⬜ #smallbusinesstips ⬜ #websitetips |
+| 12-22 | Stop asking customers to leave a review | 0 | ⬜ #googlereviews ⬜ #smallbusinesstips ⬜ #marketingtips ⬜ #googlemaps |
+| 12-22 | Your Google listing might be hiding you | 0 | ⬜ #googlebusinessprofile ⬜ #googlemaps ⬜ #smallbusinesstips ⬜ #localseo |
 
 </details>
 

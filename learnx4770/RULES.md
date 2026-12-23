@@ -29,6 +29,9 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - **Proven tags:** none yet (not enough data).
 - **Tags to drop:** none yet.
 
+## Tables
+- Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
+
 ## Account and safety
 - Nothing is posted, published or changed on the account without the owner's approval.
 - The owner chooses the display name.
