@@ -1,0 +1,113 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Instrument+Serif:ital@1&family=Space+Mono&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:540px;height:960px;overflow:hidden}
+body{font-family:'Space Grotesk',sans-serif;color:#14181d;background:#d9effb radial-gradient(#a9d3ea 1.7px,transparent 2px) 0 0/24px 24px}
+#tag{position:absolute;left:44px;top:78px;font:15px 'Space Mono',monospace;color:#5d879e}
+h1{position:absolute;left:44px;top:102px;margin:0;font-weight:500;font-size:48px;line-height:1.06;letter-spacing:-1.4px;width:465px}
+h1 i{font-family:'Instrument Serif',serif;color:#ef3e25;font-size:58px;line-height:.9;font-weight:400;letter-spacing:-.5px}
+h1 span{display:inline-block;white-space:pre}
+svg{position:absolute;left:0;top:0}text{font-family:'Space Grotesk',sans-serif}
+</style><script src="build/timing.js"></script></head><body>
+<svg width="540" height="960" viewBox="0 0 540 960"><defs>
+<filter id="st" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="6" dy="7" stdDeviation="0" flood-color="#5d93b0" flood-opacity=".55"/></filter>
+</defs><g id="g"></g></svg>
+<div id="tag"></div><h1 id="h"></h1>
+<script>
+const K='#14181d',R='#ef3e25',G='#1f9d55',L=T.lines;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ez=x=>{x=cl(x);return x*x*(3-2*x)}, ramp=(t,a,d)=>ez((t-a)/d), mix=(a,b,k)=>a+(b-a)*k;
+const spring=(t,a)=>{const x=t-a;return x<=0?0:x>.9?1:1-Math.exp(-11*x)*Math.cos(12*x)};
+const ph=(l,p,w=0)=>L[l].p[p][w].t;
+const at=(x,y,s,b,r=0)=>s<=0.01?'':`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${b}</g>`;
+const st=b=>`<g filter="url(#st)">${b}</g>`;
+const tx=(x,y,s,t,o='')=>`<text x="${x}" y="${y}" font-size="${s}" ${o}>${t}</text>`;
+const pill=(cx,cy,t,c,sc=1,r=0,fs=25)=>{const w=t.length*fs*.6+34;return at(cx,cy,sc,`<rect x="${-w/2}" y="${-fs*.92}" width="${w}" height="${fs*1.84}" rx="${fs*.56}" fill="${c}"/>`+tx(0,fs*.34,fs,t,'text-anchor="middle" font-weight="700" fill="#fff"'),r)};
+const box=(w,h,b)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="16" fill="#fff" stroke="${K}" stroke-width="3"/>${b}`;
+const tick=(x,y,s)=>at(x,y,s,`<circle r="18" fill="${G}" stroke="${K}" stroke-width="3"/><path d="M-8 0l6 7l11 -13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
+
+function gmap(t){const a=ph(0,1);
+ return at(270,400,spring(t,a-.05),box(420,250,
+  `<rect x="-180" y="-90" width="360" height="48" rx="10" fill="#eaf4fa"/>`+tx(-160,-58,22,'Google Business Profile','font-weight="700"')+
+  `<circle cx="-150" cy="20" r="28" fill="#4285F4"/><circle cx="-150" cy="20" r="12" fill="#fff"/>`+
+  tx(-100,10,20,'Open · Verified','font-weight="700"')+tx(-100,38,16,'Hours · Photos · Reviews','fill="#5f6d77"')+
+  pill(140,-70,'Step 1',R,spring(t,a+.1),-4,22)
+ ),-2)}
+
+function nap(t){const a=ph(2,0);
+ const items=[['Name','Acme Coffee'],['Address','12 Main St'],['Phone','555-0142']];
+ return at(270,405,spring(t,a-.05),box(440,260,
+  tx(-198,-95,22,'Keep these identical','font-weight="700"')+
+  items.map((it,i)=>{const k=spring(t,a+i*.12);return `<rect x="-198" y="${-55+i*58}" width="396" height="50" rx="12" fill="#eaf4fa" opacity="${k}"/>`+
+   tx(-180,-25+i*58,16,it[0],`fill="#5f6d77" opacity="${k}"`)+tx(-180,-2+i*58,22,it[1],`font-weight="700" opacity="${k}"`)}).join('')
+ ),1)}
+
+function placeCard(t,i,name,color,icon){
+ const a=L[i].s;
+ return at(270,400,spring(t,a-.05),box(420,230,
+  `<circle cx="-140" cy="-10" r="46" fill="${color}" stroke="${K}" stroke-width="3"/>`+tx(-140,8,36,icon,'text-anchor="middle"')+
+  tx(-70,-20,28,name,'font-weight="700"')+tx(-70,18,18,'Listing live','fill="#5f6d77"')+
+  tick(150,-40,spring(t,a+.2))+pill(120,70,(i-2)+'/4',i===6?G:K,spring(t,a+.15),4,24)
+ ),-1.5)}
+
+function tree(t,deep){
+ const d=deep?1:0;
+ const rootLen=mix(40,120,d)+Math.sin(t*3)*3;
+ let roots='';
+ for(let i=0;i<5;i++){const ang=-70+i*35;roots+=`<path d="M0 40Q${Math.sin(ang*Math.PI/180)*rootLen*.6} ${40+rootLen*.5} ${Math.sin(ang*Math.PI/180)*rootLen} ${40+rootLen}" stroke="#8B5A2B" stroke-width="8" fill="none" stroke-linecap="round"/>`}
+ const leaf=`<ellipse rx="70" ry="55" fill="${d?G:'#9ccc65'}" stroke="${K}" stroke-width="3"/>`;
+ return st(`<g transform="translate(270 430)">
+  <ellipse cy="55" rx="160" ry="28" fill="#c4a574" opacity=".45"/>
+  ${roots}
+  <rect x="-14" y="-90" width="28" height="130" rx="8" fill="#8B5A2B" stroke="${K}" stroke-width="3"/>
+  <g transform="translate(0 -120)">${leaf}<g transform="translate(-40 -30) scale(.7)">${leaf}</g><g transform="translate(45 -25) scale(.65)">${leaf}</g></g>
+  ${pill(0,100,d?'Deep roots':'Shallow roots',d?G:R,1,0,22)}
+ </g>`)}
+
+function cta(t){const a=L[8].s,ty=ph(8,0,1),n=Math.floor(cl((t-ty)/.45)*5),d=ph(8,1,4);
+ return at(270,350,spring(t,a),box(444,96,`<circle cx="-178" r="25" fill="#f4b62c"/>`+tx(-138,9,27,n?'ROOTS'.slice(0,n):'Add a comment...',n?'font-weight="700"':'fill="#7d8b95"')+tx(150,9,22,'Post',`font-weight="700" fill="${n==5?R:'#b9c8d1'}"`)))
+ +at(0,0,1,pill(330,448,'ROOTS',R,spring(t,ty+.55),-4,40))
+ +at(140,510,spring(t,d),`<rect x="-100" y="-70" width="200" height="160" rx="12" fill="#fff" stroke="${K}" stroke-width="3"/>`+tx(0,-40,20,'Full list','text-anchor="middle" font-weight="700"')+[0,1,2,3,4].map(i=>`<circle cx="-70" cy="${-10+i*22}" r="6" fill="${G}"/><rect x="-55" y="${-15+i*22}" width="${[120,100,130,90,110][i]}" height="10" rx="5" fill="#cfdde5"/>`).join(''),-3)}
+
+function confetti(t,a){const x=t-a;if(x<0||x>2)return'';let s='';for(let i=0;i<28;i++){const an=i*2.4,v=140+(i*47%160),X=255+Math.cos(an)*v*x*1.1,Y=380+Math.sin(an)*v*x-120*x+230*x*x;s+=`<rect x="${X}" y="${Y}" width="10" height="14" rx="2" fill="${[R,'#f4b62c',G,'#3b7dd8'][i%4]}" opacity="${cl(2-x)}" transform="rotate(${i*40+t*300} ${X} ${Y})"/>`}return s}
+
+const SK='#f2c49b',DK='#d99f74';
+function hand(k){const f=(d,w=15)=>`<path d="${d}" stroke="${SK}" stroke-linecap="round" stroke-width="${w}" fill="none"/>`;
+ return (k=='point'?f('M-8 -16L-10 -64')+f('M6 -14L10 -26')+f('M17 -8L20 -18')+f('M-18 4L4 -6',13):f('M-14 -14L-22 -50')+f('M-1 -18L-3 -60')+f('M12 -15L16 -54')+f('M19 -2L38 -28'))+`<rect x="-24" y="-24" width="48" height="50" rx="20" fill="${SK}"/><path d="M-10 6q10 8 20 0" stroke="${DK}" stroke-width="3" fill="none" stroke-linecap="round"/>`}
+const P={wave:[-216,72,-14,'open'],point:[-176,48,-6,'point'],low:[-232,128,-52,'open'],up:[-200,28,4,'open']};
+const seq=[];L.forEach((l,i)=>l.p.forEach((p,j)=>seq.push([p[0].t,i==0&&j==0?'wave':i==8?(j?'low':'point'):i==7?(j?'up':'point'):['point','low','wave','low','point'][(i*2+j)%5]])));
+const curls=[[-78,-62,25],[-66,-92,29],[-36,-114,31],[0,-120,32],[36,-114,31],[66,-92,29],[78,-62,25],[-20,-92,26],[20,-92,26],[-48,-82,22],[48,-82,22]].map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="#2b2230"/>`).join('');
+function man(t){let i=0;while(i<seq.length-1&&seq[i+1][0]-.1<=t)i++;
+ const a=P[seq[Math.max(0,i-1)][1]],b=P[seq[i][1]],k=i?ramp(t,seq[i][0]-.1,.28):1,wob=Math.sin(t*5)*4;
+ const X=mix(a[0],b[0],k),Y=mix(a[1],b[1],k)+wob,r=mix(a[2],b[2],k)+(seq[i][1]=='wave'?Math.sin(t*9)*9:Math.sin(t*4)*3),kind=k<.5?a[3]:b[3];
+ const e=T.env[Math.min(T.env.length-1,Math.floor(t*100))]||0,e2=T.env[Math.max(0,Math.floor(t*100)-4)]||0,m=Math.max(0,(e+e2)/2);
+ const br=Math.sin(t*2)*2,tilt=Math.sin(t*1.7)*2.2+Math.sin(t*3.1)*1.1,bl=(t%3.1)<.12?.1:1,lift=-5*ramp(m,.5,.4),look=seq[i][1]=='point'?-3:0;
+ const cx=-170+(X+216)*.3,o=9+m*23,w=25-m*4,enter=(1-spring(t+.35,0))*200;
+ const ang=Math.atan2(Y-190,X-cx)*180/Math.PI+90;
+ return st(`<g transform="translate(385 ${735+enter})"><path d="M-95 ${190+br}Q${cx} 196 ${X} ${Y}" fill="none" stroke="#f4b62c" stroke-width="54" stroke-linecap="round"/>
+ <g transform="translate(${X} ${Y}) rotate(${mix(ang,0,.35)})"><rect x="-28" y="-22" width="56" height="34" rx="6" fill="#d99714"/></g><g transform="translate(${X-4} ${Y-38}) rotate(${r})">${hand(kind)}</g>
+ <path d="M-135 260Q-130 ${132+br} -48 ${116+br}H48Q130 ${132+br} 140 260Z" fill="#f4b62c"/><path d="M-32 70H32V122Q0 152 -32 122Z" fill="${DK}"/>
+ <g transform="translate(0 ${br})"><path d="M-58 118Q0 196 58 118L44 108Q0 150 -44 108Z" fill="#d99714"/><path d="M-22 156V206M22 156V200" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+ <g transform="translate(0 ${br*1.4-m*2}) rotate(${tilt} 0 90)"><ellipse cx="-84" cy="10" rx="15" ry="22" fill="${DK}"/><ellipse cx="84" cy="10" rx="15" ry="22" fill="${SK}"/>
+ <path d="M-82 -50Q-82 -108 0 -108Q82 -108 82 -50V22Q80 98 0 102Q-80 98 -82 22Z" fill="${SK}"/>
+ ${[-35,35].map(x=>`<g transform="translate(${x} 2) scale(1 ${bl})"><ellipse rx="14" ry="15" fill="#fff"/><circle cx="${-2+look}" cy="${look}" r="7.5" fill="${K}"/><circle cx="${look}" cy="${look-3}" r="2.3" fill="#fff"/></g>`).join('')}
+ <g transform="translate(0 ${lift})"><path d="M-54 -33Q-36 -45 -18 -35M18 -38Q36 -49 54 -36" fill="none" stroke="#2b2230" stroke-width="8" stroke-linecap="round"/></g>
+ <path d="M-2 8Q-15 34 3 35" fill="none" stroke="${DK}" stroke-width="6" stroke-linecap="round"/>
+ ${m<.08?`<path d="M-22 58Q0 72 23 56" fill="none" stroke="#6b1f1d" stroke-width="6" stroke-linecap="round"/>`:`<path d="M${-w} 54Q0 ${60-m*2} ${w} 53Q${w-4} ${54+o} 0 ${55+o}Q${4-w} ${54+o} ${-w} 54Z" fill="#6b1f1d"/><path d="M${4-w} 56Q0 61 ${w-4} 55L${w-6} 60Q0 65 ${6-w} 60Z" fill="#fff"/>`}
+ ${curls}<g fill="none" stroke="${K}" stroke-width="6"><circle cx="-35" cy="2" r="27"/><circle cx="35" cy="2" r="27"/><path d="M-8 0Q0 -6 8 0M-62 -2L-82 -6M62 -2L82 -6"/></g></g></g>`)}
+
+const TAG=['the problem','the trust','the rule','place 1','place 2','place 3','place 4','the result','your turn'];
+const PLACES=[[3,'Apple','#555555','A'],[4,'Bing','#00809D','B'],[5,'Yelp','#D32323','Y'],[6,'BBB','#005A9C','+']];
+function scene(t,i){
+ if(i==0)return gmap(t);
+ if(i==1)return tree(t,false)+confetti(t,ph(1,2));
+ if(i==2)return nap(t);
+ if(i>=3&&i<=6){const [li,name,col,ic]=PLACES[i-3];return placeCard(t,li,name,col,ic)}
+ if(i==7)return tree(t,true)+confetti(t,ph(7,1));
+ return st(cta(t))}
+window.render=t=>{let i=0;while(i<8&&t>=L[i+1].s-.1)i++;
+ let p=0;while(p<L[i].p.length-1&&t>=L[i].p[p+1][0].t-.03)p++;
+ document.getElementById('h').innerHTML=L[i].p[p].map(w=>{const k=cl((t-w.t+.04)/.14);return `<span style="opacity:${k};transform:translateY(${(1-k)*10}px)">${w.a?'<i>'+w.w+'</i>':w.w}</span>`}).join(' ');
+ document.getElementById('tag').textContent=`// 0${i+1} — ${TAG[i]}`;
+ document.body.style.backgroundPosition=`${-t*5%24}px ${-t*5%24}px`;
+ document.getElementById('g').innerHTML=scene(t,i)+man(t);};
+</script></body></html>

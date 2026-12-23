@@ -1,0 +1,567 @@
+[
+ {
+  "id": "04-category",
+  "topic": "Google Business Profile",
+  "tags": [
+   "#googlebusinessprofile",
+   "#googlemaps",
+   "#smallbusinesstips",
+   "#localseo"
+  ],
+  "lines": [
+   {
+    "t": "Your Google listing|might be *hiding* you|from customers.",
+    "card": {
+     "type": "big",
+     "a": "Hidden?",
+     "b": "your Google listing"
+    }
+   },
+   {
+    "t": "Open your *Google Business Profile.*|Look at the *primary category.*",
+    "card": {
+     "type": "list",
+     "title": "Business Profile",
+     "items": [
+      "Open your profile",
+      "Find the category"
+     ]
+    }
+   },
+   {
+    "t": "If it says something broad,|like *Store* or *Service,*|change it to the most *specific* one.",
+    "card": {
+     "type": "swap",
+     "a": "Store",
+     "b": "Emergency Plumber"
+    }
+   },
+   {
+    "t": "Then add up to *nine more*|that really *fit.*",
+    "card": {
+     "type": "list",
+     "title": "Extra categories",
+     "items": [
+      "Drain cleaning",
+      "Water heater repair",
+      "Pipe repair"
+     ]
+    }
+   },
+   {
+    "t": "Google uses this to decide|which *searches*|you appear in.",
+    "card": {
+     "type": "big",
+     "a": "Searches",
+     "b": "you can show up in"
+    }
+   },
+   {
+    "t": "It takes *two minutes.*|And it's *free.*",
+    "card": {
+     "type": "big",
+     "a": "2 min",
+     "b": "and it's free"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "05-reviews",
+  "topic": "Google reviews",
+  "tags": [
+   "#googlereviews",
+   "#smallbusinesstips",
+   "#marketingtips",
+   "#googlemaps"
+  ],
+  "lines": [
+   {
+    "t": "Stop asking customers|to leave a *review.*|Do this *instead.*",
+    "card": {
+     "type": "big",
+     "a": "Reviews",
+     "b": "do this instead"
+    }
+   },
+   {
+    "t": "Open your *Business Profile*|and copy your *review link.*",
+    "card": {
+     "type": "list",
+     "title": "Get more reviews",
+     "items": [
+      "Open your profile",
+      "Tap share review form",
+      "Copy the link"
+     ]
+    }
+   },
+   {
+    "t": "Text it to the customer|right after the *job* is done.",
+    "card": {
+     "type": "swap",
+     "a": "Job done",
+     "b": "Text the link"
+    }
+   },
+   {
+    "t": "One *tap,*|and they're on the|*review* page.",
+    "card": {
+     "type": "big",
+     "a": "1 tap",
+     "b": "to the review page"
+    }
+   },
+   {
+    "t": "Then *reply* to every review,|good or bad,|within a *day.*",
+    "card": {
+     "type": "list",
+     "title": "Reply to every review",
+     "items": [
+      "Good: say thanks",
+      "Mixed: fix it",
+      "Bad: stay calm"
+     ]
+    }
+   },
+   {
+    "t": "Customers *read* the replies|before they *call* you.",
+    "card": {
+     "type": "big",
+     "a": "Replies",
+     "b": "get read"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "06-queries",
+  "topic": "Search Console",
+  "tags": [
+   "#searchconsole",
+   "#seotips",
+   "#smallbusinesstips",
+   "#websitetips"
+  ],
+  "lines": [
+   {
+    "t": "Google will tell you|exactly what your|*customers ask.* For *free.*",
+    "card": {
+     "type": "big",
+     "a": "Free",
+     "b": "straight from Google"
+    }
+   },
+   {
+    "t": "Open *Google Search Console.*|Go to *Performance,*|then *Queries.*",
+    "card": {
+     "type": "list",
+     "title": "Search Console",
+     "items": [
+      "Open Search Console",
+      "Performance",
+      "Queries"
+     ]
+    }
+   },
+   {
+    "t": "Filter for searches|with *five* or more words.",
+    "card": {
+     "type": "swap",
+     "a": "2 words",
+     "b": "5+ words"
+    }
+   },
+   {
+    "t": "These are *real questions*|people typed before|they *found* you.",
+    "card": {
+     "type": "big",
+     "a": "Real questions",
+     "b": "from real people"
+    }
+   },
+   {
+    "t": "Pick *one.*|Write a page that|answers it *clearly.*",
+    "card": {
+     "type": "list",
+     "title": "This week",
+     "items": [
+      "Pick one question",
+      "Write the answer",
+      "Link it from home"
+     ]
+    }
+   },
+   {
+    "t": "Do that *once* a *week.*",
+    "card": {
+     "type": "big",
+     "a": "Weekly",
+     "b": "small steps win"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "07-titles",
+  "topic": "Website titles",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#smallbusinessowner",
+   "#localseo"
+  ],
+  "lines": [
+   {
+    "t": "Your homepage title|is probably a *wasted* line.",
+    "card": {
+     "type": "big",
+     "a": "Home",
+     "b": "is not a title"
+    }
+   },
+   {
+    "t": "Search your *own business*|on Google.|Look at the *blue* title.",
+    "card": {
+     "type": "list",
+     "title": "Quick check",
+     "items": [
+      "Google your business",
+      "Read the blue title"
+     ]
+    }
+   },
+   {
+    "t": "If it only says *Home,*|or just your *name,*|you're missing easy *traffic.*",
+    "card": {
+     "type": "swap",
+     "a": "Home",
+     "b": "Your Name"
+    }
+   },
+   {
+    "t": "Rewrite it with *what you do*|and *where,*|like *Roof Repair in Denver.*|Then your name.",
+    "card": {
+     "type": "swap",
+     "a": "Home",
+     "b": "Roof Repair in Denver"
+    }
+   },
+   {
+    "t": "Keep it *short,*|about *sixty* characters,|so it isn't *cut off.*",
+    "card": {
+     "type": "big",
+     "a": "~60",
+     "b": "characters"
+    }
+   },
+   {
+    "t": "Do the same for *every*|service page.",
+    "card": {
+     "type": "list",
+     "title": "Every page",
+     "items": [
+      "Roof Repair in Denver",
+      "Roof Replacement in Denver",
+      "Gutters in Denver"
+     ]
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "08-ai-search",
+  "topic": "AI search",
+  "tags": [
+   "#aiseo",
+   "#chatgpt",
+   "#localseo",
+   "#smallbusinesstips"
+  ],
+  "lines": [
+   {
+    "t": "Customers now ask *AI*|who to hire.|Will it *name* you?",
+    "card": {
+     "type": "big",
+     "a": "Who's best?",
+     "b": "customers ask AI"
+    }
+   },
+   {
+    "t": "People ask *ChatGPT* and *Gemini*|for the best business|near them.",
+    "card": {
+     "type": "swap",
+     "a": "Customer",
+     "b": "Best plumber near me?"
+    }
+   },
+   {
+    "t": "Those tools often *draw on*|public *listings,* reviews,|and clear *website pages.*",
+    "card": {
+     "type": "list",
+     "title": "Where AI looks",
+     "items": [
+      "Listings",
+      "Reviews",
+      "Website pages"
+     ]
+    }
+   },
+   {
+    "t": "So make sure your *name,*|*address* and *phone*|match *everywhere.*",
+    "card": {
+     "type": "list",
+     "title": "Match everywhere",
+     "items": [
+      "Name",
+      "Address",
+      "Phone"
+     ]
+    }
+   },
+   {
+    "t": "Say plainly *what you do*|and *where* on your site.",
+    "card": {
+     "type": "swap",
+     "a": "We deliver excellence",
+     "b": "Roof repair in Denver"
+    }
+   },
+   {
+    "t": "*Clear* beats *clever.*",
+    "card": {
+     "type": "big",
+     "a": "Clear",
+     "b": "beats clever"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "09-faq",
+  "topic": "FAQ page",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#smallbusinesstips",
+   "#contentmarketing"
+  ],
+  "lines": [
+   {
+    "t": "One page can answer|every *call* you get|all day.",
+    "card": {
+     "type": "big",
+     "a": "1 page",
+     "b": "answers every call"
+    }
+   },
+   {
+    "t": "List the *five questions*|customers ask you *most.*|Prices, timing, service area,|payment, *guarantees.*",
+    "card": {
+     "type": "list",
+     "title": "Top 5 questions",
+     "items": [
+      "Prices",
+      "Timing",
+      "Service area",
+      "Payment",
+      "Guarantees"
+     ]
+    }
+   },
+   {
+    "t": "Put each one on a *single FAQ page,*|with a *short,* honest answer.",
+    "card": {
+     "type": "swap",
+     "a": "5 questions",
+     "b": "1 FAQ page"
+    }
+   },
+   {
+    "t": "It saves you *repeat calls,*|and customers get *answers*|before they *contact* you.",
+    "card": {
+     "type": "big",
+     "a": "Fewer calls",
+     "b": "better customers"
+    }
+   },
+   {
+    "t": "Update it whenever you hear|a *new* question.",
+    "card": {
+     "type": "big",
+     "a": "New question?",
+     "b": "add it"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *marketing* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "10-sketch",
+  "topic": "sketch",
+  "tags": [],
+  "lines": [
+   {
+    "t": "Your Google listing|might be *hiding* you.",
+    "card": {
+     "type": "shot",
+     "src": "shots/maps-category.png",
+     "tag": "hook",
+     "zoom": 1.0
+    }
+   },
+   {
+    "t": "Check the *category*|under your *business name.*",
+    "card": {
+     "type": "shot",
+     "src": "shots/maps-category.png",
+     "tag": "step 1",
+     "zoom": 1.5
+    }
+   },
+   {
+    "t": "Make it *specific* to|what you *do.*",
+    "card": {
+     "type": "shot",
+     "src": "shots/maps-category.png",
+     "tag": "step 2",
+     "zoom": 1.5
+    }
+   },
+   {
+    "t": "Follow for *more* free|Google tips.",
+    "card": {
+     "type": "shot",
+     "src": "shots/maps-category.png",
+     "tag": "follow",
+     "zoom": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "id": "11-mock",
+  "topic": "sketch",
+  "tags": [],
+  "lines": [
+   {
+    "t": "Your Google listing|might be *hiding* you.",
+    "card": {
+     "type": "gbp",
+     "state": 0,
+     "tag": "hook"
+    }
+   },
+   {
+    "t": "Open *Business category*|in your profile.",
+    "card": {
+     "type": "gbp",
+     "state": 1,
+     "tag": "step 1"
+    }
+   },
+   {
+    "t": "Pick the *specific* one,|then hit *Save.*",
+    "card": {
+     "type": "gbp",
+     "state": 2,
+     "tag": "step 2"
+    }
+   },
+   {
+    "t": "Follow for *more* free|Google tips.",
+    "card": {
+     "type": "gbp",
+     "state": 3,
+     "tag": "follow"
+    }
+   }
+  ]
+ },
+ {
+  "id": "12-analytics",
+  "topic": "sketch",
+  "tags": [],
+  "lines": [
+   {
+    "t": "How many people|find you on *Google?*",
+    "card": {
+     "type": "ga",
+     "state": 0,
+     "tag": "hook"
+    }
+   },
+   {
+    "t": "Open *Traffic acquisition*|in Google Analytics.",
+    "card": {
+     "type": "ga",
+     "state": 1,
+     "tag": "step 1"
+    }
+   },
+   {
+    "t": "Check *Organic Search:*|your *unpaid* search visits.",
+    "card": {
+     "type": "ga",
+     "state": 2,
+     "tag": "step 2"
+    }
+   },
+   {
+    "t": "Follow for *more* free|Google tips.",
+    "card": {
+     "type": "ga",
+     "state": 3,
+     "tag": "follow"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,31 @@
+# Batch 01: hashtags and QA (2026-12-21)
+
+## Hashtag research (sources: Buffer 9.5M-post study, Metricool, Sprout, US Chamber; vendor blogs, so test on our own account)
+- 3-5 tags per post; mix broad + medium + specific. Hashtags are a minor signal; caption, on-screen text and audio matter more.
+- Verify each tag's view count in TikTok search before posting; rotate sets every few weeks.
+
+| Level | Tags |
+|---|---|
+| Broad | #smallbusinesstips #smallbusiness #marketingtips |
+| Medium | #localseo #seotips #websitetips #smallbusinessowner |
+| Specific | #googlebusinessprofile #googlereviews #searchconsole #aiseo #googlemaps |
+
+Per video: see scripts.json (tags field).
+
+## Posting times (US + other English markets; sources disagree, start as a test)
+- Common advice: weekdays ~10-11 AM ET and 6-9 PM ET. Proposed 3 slots (Israel time): 15:00 / 20:00 / 01:00 (= 8 AM / 1 PM / 6 PM New York). Adjust with TikTok Studio follower-activity data.
+
+## QA results (automatic checks)
+All 6 scripts: 58-68 words (~22-26 s), hook 8-11 words, 4 tags, no mention of the inspiration channel, no comment-keyword promises, no invented statistics.
+
+## Still to do before scheduling
+- Voice: build audio + word-synced captions per script (audio.py/anim.html style), then listen-free checks: audio length vs captions, silence gaps, loudness.
+- Fact check wording: "up to nine more" categories (Google allows secondary categories; confirm current limit in GBP UI), "under sixty characters" title guidance.
+- Nothing is published or scheduled until the user approves the batch.
+
+## Google Trends check (US, web search, past 12 months, relative interest 0-100, 2026-12-21)
+Average interest: google reviews 31 | ai search 13 | google business profile 5 | search console 3 | local seo 2.
+- "google reviews" is by far the biggest audience (peak mid-June); "ai search" is second; "local seo" is tiny as a search term (it is a pro term, owners search plain words).
+- All five terms fell since June and are flat now (Dec). No seasonal boost to rely on.
+- Action: lead with plain-language hooks and tags (#googlereviews, #googlemaps, #aisearch, "near me" style words) rather than jargon (#localseo only as a secondary tag). Prefer topics business owners say out loud: reviews, Google Maps listing, being found by AI.
+- Trends shows interest, not hashtag views. Next check: TikTok Creative Center (Trends > Hashtags, region US, industry Business Services) and the TikTok search bar view counts for each final tag.

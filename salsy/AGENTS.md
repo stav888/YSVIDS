@@ -26,8 +26,8 @@
 - "WOB" (Workflow OpenBot, also "וורקפלו OB") = a workflow in OpenBot's Workflow tab. "WOB היגס" = the Higgsfield video workflow ("Higgs Video").
 - Create, change or run workflows only when the user asks for WOB; never suggest or build one on your own.
 
-## Shared repo (stav888/salsy-videos, two collaborators)
-- Repo name: `salsy-videos` (owner `stav888`), https://github.com/stav888/salsy-videos, branch `main`. Local copy: C:\Users\Stav\OpenBot\Shared\salsy-videos-repo.
+## Shared repo (stav888/YSVIDS, two collaborators)
+- Repo name: `YSVIDS` (owner `stav888`), https://github.com/stav888/YSVIDS, Salsy files live in the `salsy/` folder, branch `main`. Local copy: C:\Users\Stav\OpenBot\Shared\salsy-videos-repo.
 - Another user also updates this repo. Work together with them as a collaborator; never overwrite their work.
 - Before any change: `git pull --rebase` (or fetch and merge). Read what changed and keep their edits.
 - The user told me (2026-12-21) to always keep GitHub updated: after every change to the repo files, commit, `git pull --rebase`, then `git push` to `main`, with no further approval needed.
