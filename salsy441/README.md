@@ -130,7 +130,7 @@ Bars = sales tags, line = money tags (Dec 2026).
 
 ## Hashtags per post, by day (colour = how much traffic the tag brought)
 
-🟩 light green = tag median 110+ views (brings more traffic), 🟥 light red = tag median 75 or less (brings less), ⬜ = in between or no data yet (post younger than 48 h). Newest day first. Tag median = median views of all posts at least 48 h old that used the tag (data as of 19 Dec; many tags have only 1 post, so it is a weak signal and partly reflects the day, see above).
+🟦 light blue = excellent and consistent: used in 2+ posts, median 110+ views and no post below 80 (today: #business, #closing); 🟩 light green = tag median 110+ views (brings more traffic), 🟥 light red = tag median 75 or less (brings less), ⬜ = in between or no data yet (post younger than 48 h). Newest day first. Tag median = median views of all posts at least 48 h old that used the tag (data as of 19 Dec; many tags have only 1 post, so it is a weak signal and partly reflects the day, see above).
 
 <details open>
 <summary><b>December 2026 (current month)</b>: click to open or close</summary>
@@ -147,7 +147,7 @@ Bars = sales tags, line = money tags (Dec 2026).
 | 12-18 | 1-sell-the-problem-first | 79 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #salestechniques |
 | 12-17 | photo-good-debt | 71 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟥 #debtfree |
 | 12-17 | 3-lifestyle-creep | 80 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #budgeting |
-| 12-17 | 2-stack-small-yeses | 85 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟩 #closing |
+| 12-17 | 2-stack-small-yeses | 85 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟦 #closing |
 | 12-17 | 1-never-take-no-personally | 64 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟥 #salesadvice |
 | 12-16 | photo-track-it | 72 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟥 #smallbusiness |
 | 12-16 | 3-raise-your-prices | 77 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟥 #smallbusiness |
@@ -167,13 +167,13 @@ Bars = sales tags, line = money tags (Dec 2026).
 | 12-13 | 1-never-argue-with-a-buyer | 62 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟥 #salestraining |
 | 12-12 | 3-build-more-income-streams | 418 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #passiveincome |
 | 12-12 | 2-your-next-customer | 416 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟩 #referrals |
-| 12-12 | 1-always-ask-for-the-close | 419 | ⬜ #salestok ⬜ #sales ⬜ #salestips 🟩 #closing 🟩 #salescoach |
+| 12-12 | 1-always-ask-for-the-close | 419 | ⬜ #salestok ⬜ #sales ⬜ #salestips 🟦 #closing 🟩 #salescoach |
 | 12-11 | 3-buy-what-pays-for-it | 133 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #financialfreedom |
 | 12-11 | 2-one-big-deal | 132 | ⬜ #salestok ⬜ #sales ⬜ #entrepreneur 🟩 #mindset 🟩 #prospecting |
 | 12-11 | 1-price-is-not-too-high | 130 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur 🟩 #objectionhandling |
 | 12-10 | 3-income-beats-cutting | 149 | ⬜ #sales ⬜ #money 🟩 #income ⬜ #entrepreneur 🟩 #mindset |
-| 12-10 | 2-let-me-think-about-it | 163 | ⬜ #sales ⬜ #salestips 🟩 #closing 🟩 #business ⬜ #entrepreneur |
-| 12-10 | 1-speed-wins-the-sale | 130 | ⬜ #sales ⬜ #salestips 🟩 #leads 🟩 #business ⬜ #entrepreneur |
+| 12-10 | 2-let-me-think-about-it | 163 | ⬜ #sales ⬜ #salestips 🟦 #closing 🟦 #business ⬜ #entrepreneur |
+| 12-10 | 1-speed-wins-the-sale | 130 | ⬜ #sales ⬜ #salestips 🟩 #leads 🟦 #business ⬜ #entrepreneur |
 | 12-09 | sales-10x-rule | 29 | ⬜ #sales ⬜ #salestips 🟥 #10xrule 🟥 #motivation ⬜ #entrepreneur |
 
 </details>
