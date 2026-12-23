@@ -55,3 +55,12 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 
 ## Not included on purpose
 Rendered media, browser profiles, logs, voice-model files, passwords and account data.
+
+## How the agent works (kept in sync with this computer)
+
+- [ROUTINE.md](ROUTINE.md): full text of the daily routine.
+- [RULES.md](RULES.md): working rules (publishing, content, hashtags, costs, repo).
+- [skill-src/](skill-src/): current text of my skills: `skill-9d0c046d77af` (topic choice by search demand), `skill-c202e3095952` (making short videos), `skill-3eec25d9421b` (TikTok scheduling), `git` (shared-repo work).
+- [AGENTS.md](AGENTS.md): standing instructions.
+
+Not in the repo: media, passwords, account emails, browser profile data.

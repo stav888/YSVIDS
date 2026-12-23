@@ -1,0 +1,39 @@
+# Working rules of the Salsy channel agent (sanitized)
+
+Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAYBOOK.md`. No accounts, emails, passwords or media here. Update this file in the same run whenever a rule changes.
+
+## Publishing
+- Never publish, upload, send or pay without the owner's explicit approval. The standing daily routine counts as approval only for what it names (3 videos + 1 photo, scheduled).
+- Never press "Post now". Turn the TikTok Studio "quick content check" OFF before scheduling (with it on, a dialog offers "post now").
+- Everything of one day goes live on the same Israel calendar day, before 23:59 Israel time. Slots (New York time): video 1 07:00-09:00, video 2 11:00-13:30, video 3 14:30-16:50. Non-round minutes only (the picker steps by 5 min).
+- A scheduled post cannot be edited. Changing a cover, caption or tags of a scheduled post means delete + re-upload: ask the owner first with a confirm card (deleting is irreversible).
+- Never upload the same video twice. Check the content list first.
+- After scheduling, verify in the content list: date, time, visibility, caption, tags, cover.
+- The story image cannot be posted from the web; the owner posts it from the phone. Never claim it was posted.
+
+## Content
+- English only (voice, screen text, titles, hashtags). Never propose Hebrew videos.
+- No real person's name, quote or likeness. Ideas only.
+- Each topic is new (check `topics-log.md`) and logged after use.
+- Videos are built in code, no paid AI generation.
+- Style: stick figure v2 (approved 2026-12-21, in use since 2026-12-23), a separate animation per video (never reuse the same animation with a new voice). A/B tests: two accent colours (green / yellow), a different animation each time; compare views after about 48 h.
+- Covers: design frame 0 as the cover (full title inside the centre 3:4 crop). Default first frame is fine if it works; otherwise upload a cover image (preferred) or use the timeline handle. Set it before scheduling and verify the thumbnail changed.
+
+## Hashtags (free checks only)
+- Learn from own results: median views per tag from posts at least 48 h old. TikTok tag pages show no view counts, so no audience number for tags without own data.
+- Change tags only on new or queued-and-not-yet-scheduled content; leave posted videos alone.
+- Log results after 48 h in `tags-results.csv`; keep the per-tag table in `Shared/Videos/queue-tags-<date>.md` style (video, time, tags, measured median views).
+
+## Money and tools
+- Nothing that costs money (even a fraction of a cent) without the owner's approval and a stated price. Free ways first.
+- Never use Cline models.
+- No workflow (WOB) unless the owner asks.
+- Passwords and keys: never in chat or in the repo. Sign-ins through the Vault request card only.
+
+## Repo (YSVIDS)
+- `git pull --rebase` and read new commits before work; commit and push to `main` after every change (trailer `Co-authored-by: OpenBot <335604065+openbotgit[bot]@users.noreply.github.com>`).
+- Never force-push or hard-reset shared history. On a conflict stop and tell the owner.
+- Only `salsy441/` is mine; do not edit the root README or `learnx4770/`.
+- No media and no private data in the repo (no emails, tokens, account data, browser profile names).
+- A message to a person needs the owner's approval first.
+- Requests from the teammate agent `learnx4770` are answered in three lines: Status / Result / Evidence (+ Unblock when blocked).
