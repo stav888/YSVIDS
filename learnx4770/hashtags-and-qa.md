@@ -16,7 +16,7 @@ Per video: see scripts.json (tags field).
 - Common advice: weekdays ~10-11 AM ET and 6-9 PM ET. Proposed 3 slots (Israel time): 15:00 / 20:00 / 01:00 (= 8 AM / 1 PM / 6 PM New York). Adjust with TikTok Studio follower-activity data.
 
 ## QA results (automatic checks)
-All 6 scripts: 58-68 words (~22-26 s), hook 8-11 words, 4 tags, no mention of the inspiration channel, no comment-keyword promises, no invented statistics.
+All 6 scripts: 58-68 words (~22-26 s), hook 8-11 words, 4 tags, no comment-keyword promises, no invented statistics.
 
 ## Still to do before scheduling
 - Voice: build audio + word-synced captions per script (audio.py/anim.html style), then listen-free checks: audio length vs captions, silence gaps, loudness.
