@@ -1,38 +1,57 @@
-# Salsy videos: daily English business shorts for TikTok
+# salsy441: daily English business shorts for the TikTok channel Salsy (@salsy441)
 
-Everything an OpenBot agent needs to continue the work of the "Salsy" TikTok channel (@salsy441):
-3 code-built 9:16 business shorts + 1 photo + 1 story image per day, English only, topics chosen
-by real TikTok search demand (Creator Search Insights). Source only: no videos, audio or images are stored here.
+Everything an OpenBot agent needs to continue the Salsy channel. Each day: 3 short videos (9:16, built in code, no paid tools) + 1 photo post, scheduled in TikTok Studio, + 1 story image that a person posts from the phone. English only. Source only: no videos, audio, images or account data are stored here.
+Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, scheduling, quality). Repo overview: [`../README.md`](../README.md).
 
 ## Start here
-1. `daily-sales/PLAYBOOK.md`: the full daily procedure (topic, hook, script, render, QA, caption, scheduling).
-2. `AGENTS.md`: the rules the agent follows (English only, no paid tools without approval, never publish without approval).
+1. [`daily-sales/PLAYBOOK.md`](daily-sales/PLAYBOOK.md): the full daily procedure (topic, hook, script, render, QA, caption, cover, scheduling). It is the source of truth.
+2. [`AGENTS.md`](AGENTS.md): rules the agent follows (English only, free tools only, never publish, upload or pay without approval).
 3. `daily-sales/week-plan.md`, `search-topics.md`, `topics-log.md`: what to make next and what was already made.
-4. `daily-sales/tags-results.csv`, `retention.csv`: hashtag and watch-time results used to improve each new video.
+4. `daily-sales/tags-results.csv`, `retention.csv`, `GROWTH-STRATEGY.md`: results and the plan to grow views.
+
+## Current style (stick v2, approved 2026-12-21, used since 2026-12-23)
+- Black background, white stick figures, big white title, free generated background music ducked under the voice, soft sound effects.
+- Videos are about 20-40 s. Frame 0 shows the whole title, so the default TikTok cover is usually enough (see WORKFLOW.md for the cover steps).
+- Every video gets its own animation (scenes, props, motion, sound effects), not only new text. Add a new "world" function per topic (example: `daily-sales/samples/sample-10s/render3.py`).
+- Colour A/B test since 2026-12-22: accent green (#2EE59D) or yellow (#FFD60A) alternates by video. Log `style: stick-v2` and the accent in `topics-log.md`; compare views and retention after 48 h, as a hint only.
+- The older light vector style (`engine.py`) is no longer the default.
+
+## Daily routine
+- Topics come from real TikTok search demand (Creator Search Insights), each video targets one phrase.
+- 3 videos in the windows 07:00-09:00, 11:00-13:30 and 14:30-16:50 New York time, at non-round minutes, same Israel calendar day. Quick content check OFF. 1 photo post between video 1 and 2 (or 2 and 3).
+- The story image is prepared by the agent; a person posts it from a phone (stories cannot be posted from a computer).
+- Captions: English title + exactly 5 English hashtags, chosen and learned from `tags-results.csv`.
 
 ## Layout
 | Path | What it is |
 |---|---|
-| `daily-sales/engine.py` | shared renderer (vector character, word-by-word text, `hook=True` option) |
+| `daily-sales/PLAYBOOK.md` | daily procedure |
+| `daily-sales/stick/` | the stick-style library: `stick.py`, `props.py`, `sfx.py`, `music.py`, `mix.ps1`, template `example_render.py` |
+| `daily-sales/engine.py` | older light-style renderer (kept for reference) |
 | `daily-sales/voice_fix.py`, `qa_tts.py` | voice clean-up and audio checks |
-| `daily-sales/runs/<date>-<n>/` | `render.py` + `tts.py` of every past video (examples to copy) |
-| `daily-sales/examples/hook-render-example.py` | newest template with the first-second hook |
+| `daily-sales/runs/<date>-<n>/` | `render.py` + `tts.py` of past videos (examples to copy) |
+| `daily-sales/scripts/` | per-day build and make scripts, photo and story JSON (history of how each day was produced) |
+| `daily-sales/specs/` | photo and story specs of a day |
+| `daily-sales/samples/sample-10s/` | 10 s A/B samples and the per-topic animation builder `render3.py` |
+| `daily-sales/examples/` | older templates (first-second hook) |
+| `daily-sales/still.py` | free code fallback for photo and story images |
 | `sales10x/` | the original template video |
-| `style-sketch/` | sketch in a new black "stick figure" style (`tts.py` + standalone `render.py`, 14.6 s, with background music). Not approved yet and not used by the channel |
-| `daily-sales/stick/music.py` | free background music generator (made from scratch, no downloads, no cost) |
+| `style-sketch/` | the first stick-style sketch (approved, now part of `stick/`) |
 | `skill-src/` | source of the TikTok scheduling skill |
 
-## What the new user must set up (about 15 minutes)
-- **Tools:** Python 3.13 with `pillow`, `edge-tts`; `ffmpeg` and `ffprobe` on PATH.
-- **Paths:** the scripts contain the original author's Windows paths (`C:\Users\Stav\...`). Search for `Stav` and replace with your own workspace and output folders (about 16 places).
-- **TikTok:** sign in to the channel in the OpenBot browser yourself (password, 2FA, captcha). No password is stored in this repo. Scheduling is done in TikTok Studio by the agent only after you approve.
-- **Free voice:** Edge TTS needs no key. No paid service is required or used.
-- **Search insights:** https://www.tiktok.com/csi works in the signed-in browser. Refresh `search-topics.md` every 14 days.
+## How to make a video (short)
+1. Pick the next topic from `week-plan.md`; check it is not in `topics-log.md`.
+2. Write 60-90 words with a hook of at most 7 words; run `tts.py` (free Edge voice).
+3. Copy `stick/example_render.py`, set scenes and the topic animation; preview PNGs with `PREVIEW=0,3,6`.
+4. Render, then `powershell stick\mix.ps1 <dir> <out.mp4>` (music + effects).
+5. Check with ffprobe: 1080x1920, audio present. Look at a contact sheet of frames.
+6. Caption, cover check, schedule, verify in the TikTok Studio content list, log in `topics-log.md`. Commit and push.
 
-## Rules worth keeping
-- English only. Never publish, upload or pay without explicit approval.
-- Free checks first. Leave posted videos as they are.
-- Stories cannot be posted from a computer: the agent prepares the image, a person posts it from a phone.
+## Setup for a new user (about 15 minutes)
+- Python 3.13 with `pillow`, `numpy`, `scipy`, `edge-tts`; `ffmpeg` and `ffprobe` on PATH.
+- Paths: some scripts contain the original author's Windows paths (`C:\Users\...`). Search for `Users\` and replace with your own folders.
+- TikTok: sign in to the channel yourself in the OpenBot browser. No password is stored here.
+- No paid service is needed. Refresh `search-topics.md` every 14 days at https://www.tiktok.com/csi.
 
 ## Not included on purpose
-Rendered media, browser profiles, logs, voice-model files and any account data.
+Rendered media, browser profiles, logs, voice-model files, passwords and account data.
