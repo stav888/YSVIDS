@@ -22,6 +22,7 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 ## Hashtags (free checks only)
 - Learn from own results: median views per tag from posts at least 48 h old. TikTok tag pages show no view counts, so no audience number for tags without own data.
 - Change tags only on new or queued-and-not-yet-scheduled content; leave posted videos alone.
+- When choosing tags for a new video, read the colour table in `README.md` (hashtags per post by day): keep the core tags, prefer green tags as 5th tag, replace red ones with new tags to test. Refresh that table after each 48 h check.
 - Log results after 48 h in `tags-results.csv`; keep the per-tag table in `Shared/Videos/queue-tags-<date>.md` style (video, time, tags, measured median views).
 
 ## Money and tools
