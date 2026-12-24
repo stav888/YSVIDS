@@ -54,13 +54,13 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
       d2. WATCH TIME: for posts 48 h+ old not yet in `retention.csv`, open `https://www.tiktok.com/tiktokstudio/analytics/<videoId>` and log average watch time, % finished and where most viewers leave. Compare videos with the new hook (from 2026-12-20) with the old ones after at least 10 new posts. This matters more than views, which swing by day.
       e. If TikTok asks for a sign-in or a puzzle, skip the check, use the list above, and do not let it delay the videos.
     - Only new videos get improved tags. Never delete or repost an existing or scheduled video for its tags.
-10. Choose a cover frame. Extract 6-8 candidate frames with ffmpeg at moments where a headline line is fully shown: the hook, the strongest beat, and the payoff. Make a contact sheet and look at it with Read. Pick the frame that works best as a thumbnail:
-    - a big, readable, curiosity-making headline (the hook usually wins), fully drawn, not mid-animation;
-    - the character visible, with a clear expression;
-    - nothing cut off and no motion blur, with high contrast;
-    - nothing important in the top ~150 px or the bottom ~350 px, where TikTok overlays its interface.
-    Save it as `<slug>-cover.jpg` next to the video and log the chosen second (cover_ms).
-11. When uploading in TikTok Studio, click "לערוך את הקאבר" and pick the frame at cover_ms on the timeline. Save, check that the cover thumbnail on the upload page changed, and only then schedule. If the editor will not take it, keep the default and mention it in the report.
+10. Choose a cover frame by the HOOK, not by a fixed second. Extract 6-8 candidate frames with ffmpeg across the opening hook (frame 0, 0.333 s, the strongest hook beats, and the payoff), at moments where a headline line is fully shown. Put them on one contact sheet and look at it with Read at profile-grid 3:4 size with sound off (on 1080x1920 the centre crop is y 240 to 1680). Pick the frame that stops the scroll best:
+    - the whole short headline is visible, big, readable and fully drawn, not mid-animation;
+    - the character is visible with eyes open and a clear expression, and the demo screen, if any, is clear;
+    - nothing is cut off or motion-blurred, with high contrast, and text stays away from the top and bottom app bars;
+    - the example label is visible and no production labels are shown. Approved reference look (owner, 2026-12-24): the 3 learnx4770 Batch 02 covers, where title, character and demo screen read together instantly.
+    Frame 0 and 0.333 s are candidates only, never a standing rule. Save the chosen frame as `<slug>-cover.jpg` (1080x1920) next to the video and log the chosen second and why that HOOK frame won (or that the default was used) in `topics-log.md`.
+11. When uploading in TikTok Studio, click "לערוך את הקאבר" and upload the chosen cover image (preferred, exact frame). If image upload is not available, drag the frame handle on the timeline to cover_ms (clicking the strip is unreliable; time is about offset/378 x duration). Save, check that the cover thumbnail on the upload page and the profile 3:4 preview changed, and only then schedule. If frame 0 won the HOOK comparison, keep the default and say so in the report. If the editor will not take it, keep the default and mention it in the report.
 
 ## Daily photo post + story image (user request 2026-12-13)
 - Every day also make ONE 9:16 photo post (1080x1920) with **Claude Design** (user's choice): https://claude.ai/design in the signed-in openbot_browser tab (standalone Claude Design moves into Claude on 2026-12-14; if the URL changes, find Design inside claude.ai). It is part of the user's Claude plan; if it ever asks for payment or an upgrade, stop and ask.
@@ -90,7 +90,7 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
 
 ## Notes 2026-12-20
 - Claude Design free export: Share > Export > More formats and apps > ZIP. Unzip, then render with Edge headless using its own --user-data-dir.
-- Studio cover editor: drag the frame handle (clicking the strip is unreliable); time is about offset/378 x duration. Check the chosen frame has no half-drawn text.
+- Studio cover editor: upload the chosen HOOK frame as an image (preferred, exact frame); if using the timeline, drag the frame handle (clicking the strip is unreliable), time is about offset/378 x duration. Check the chosen frame has no half-drawn text and that the thumbnail changed before scheduling.
 
 ## A/B accent colour test (style stick-v2, 10 s samples)
 - 23 Dec 15:25 Israel: green #2EE59D, "Ask first, then pitch". 24 Dec 15:35 Israel: yellow #FFD60A, "Show price, then sell". Same style, voice and animation, but DIFFERENT content per video (user rule: two colours, something different each time). Each takes the video-1 slot, so those two days make only 2 more videos + photo.

@@ -11,7 +11,7 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 
 ## Current style (stick v2, approved 2026-12-21, used since 2026-12-23)
 - Black background, white stick figures, big white title, free generated background music ducked under the voice, soft sound effects.
-- Videos are about 20-40 s. Frame 0 shows the whole title, so the default TikTok cover is usually enough (see WORKFLOW.md for the cover steps).
+- Videos are about 20-40 s. Frame 0 shows the whole title, but the cover frame is picked by the strongest HOOK beat from a 6-8 frame contact sheet, not by a fixed second; if frame 0 wins, keep the default (see [WORKFLOW.md](../WORKFLOW.md#cover-frame) and [RULES.md](RULES.md#cover-frame-hook)).
 - Every video gets its own animation (scenes, props, motion, sound effects), not only new text. Add a new "world" function per topic (example: `daily-sales/samples/sample-10s/render3.py`).
 - Colour A/B test since 2026-12-22: accent green (#2EE59D) or yellow (#FFD60A) alternates by video. Log `style: stick-v2` and the accent in `topics-log.md`; compare views and retention after 48 h, as a hint only.
 - The older light vector style (`engine.py`) is no longer the default.

@@ -1,4 +1,6 @@
 # Used topics (do not repeat)
+
+From 2026-12-24: for each new video log the chosen cover second and why that HOOK frame won (or that the default was used). Cover frame is chosen by the strongest HOOK beat, not by a fixed second (see `../RULES.md#cover-frame-hook`).
 - 2026-12-09 | 10X rule: set targets 10x bigger, 10x action, follow-up to the 5th-10th call, obscurity, "average is a failing formula" | sales-10x-rule.mp4
 - 2026-12-10 | speed to lead: call back fast, the first to respond wins | 1-speed-wins-the-sale.mp4 | scheduled 2026-12-10 08:35 ET / 15:35 Israel
 - 2026-12-10 | handling the "let me think about it" objection | 2-let-me-think-about-it.mp4 | scheduled 2026-12-10 15:50 ET / 22:50 Israel

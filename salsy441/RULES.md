@@ -17,7 +17,13 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 - Each topic is new (check `topics-log.md`) and logged after use.
 - Videos are built in code, no paid AI generation.
 - Style: stick figure v2 (approved 2026-12-21, in use since 2026-12-23), a separate animation per video (never reuse the same animation with a new voice). A/B tests: two accent colours (green / yellow), a different animation each time; compare views after about 48 h.
-- Covers: design frame 0 as the cover (full title inside the centre 3:4 crop). Default first frame is fine if it works; otherwise upload a cover image (preferred) or use the timeline handle. Set it before scheduling and verify the thumbnail changed.
+
+## Cover frame (HOOK, owner rule 2026-12-24)
+- Design frame 0 as the cover (full short title inside the centre 3:4 crop; on 1080x1920, y 240 to 1680).
+- **Choose the cover frame by the HOOK, not by a fixed second.** Frame 0 and 0.333 s are candidates only, never a standing rule. Reference look (owner-approved): the 3 learnx4770 Batch 02 covers, where the full title, the character with eyes open and the demo screen read together instantly at profile-grid size with sound off.
+- Extract 6-8 candidate frames across the opening hook (frame 0, 0.333 s, strongest hook beats, payoff), put them on one contact sheet and compare at profile-grid 3:4 size with sound off. Pick the frame that stops the scroll best while the whole headline is clear (no half-drawn text), the character (eyes open) and demo screen are clear and nothing is cut, text stays away from the top and bottom app bars, the example label is visible and no production labels are shown.
+- If frame 0 is the best HOOK frame, keep the default cover. Otherwise upload the chosen frame as a 1080x1920 image in `Edit cover` in TikTok Studio before scheduling (preferred over dragging the timeline handle), and verify the thumbnail changed.
+- Log the chosen second and why that HOOK frame won (or that the default was used) in `daily-sales/topics-log.md` and in the report. Already scheduled or published posts stay unchanged.
 
 ## Hashtags (free checks only)
 - Learn from own results: median views per tag from posts at least 48 h old. TikTok tag pages show no view counts, so no audience number for tags without own data.
