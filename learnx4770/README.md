@@ -49,42 +49,45 @@ The browser path and version are set at the top of `render.js`; change them to m
 
 ## Views per day: this week vs last week
 
-Source: TikTok Studio analytics, "video views", read 2026-12-23 (data goes up to 21 Dec). This week = Tue 15 - Mon 21 Dec, last week = Tue 8 - Mon 14 Dec. The account opened on 17 Dec, so earlier days are 0, and the first posts in the table below went live on 22 Dec, after this data ends. Update this block when new data is read.
+Source: TikTok Studio analytics, "video views", read 2026-12-24 (data goes up to 22 Dec; 23-24 Dec not yet in the chart). This week = Tue 16 - Mon 22 Dec, last week = Tue 9 - Mon 15 Dec. The account opened on 17 Dec, so earlier days are 0.
 
 ```mermaid
 xychart-beta
     title "Video views per day (learnx4770)"
     x-axis [Tue, Wed, Thu, Fri, Sat, Sun, Mon]
-    y-axis "Views" 0 --> 10
-    line [0, 0, 0, 0, 0, 0, 1]
+    y-axis "Views" 0 --> 8
+    line [0, 0, 0, 0, 0, 1, 7]
     line [0, 0, 0, 0, 0, 0, 0]
 ```
 
-Line 1 = this week (15-21 Dec), line 2 = last week (8-14 Dec).
+Line 1 = this week (16-22 Dec), line 2 = last week (9-15 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
-| Mon | 1 (21 Dec) | 0 (14 Dec) |
-| Sun | 0 (20 Dec) | 0 (13 Dec) |
-| Sat | 0 (19 Dec) | 0 (12 Dec) |
-| Fri | 0 (18 Dec) | 0 (11 Dec) |
-| Thu | 0 (17 Dec) | 0 (10 Dec) |
-| Wed | 0 (16 Dec) | 0 (9 Dec) |
-| Tue | 0 (15 Dec) | 0 (8 Dec) |
-| **Total** | **1** | **0** |
+| Mon | 7 (22 Dec) | 0 (15 Dec) |
+| Sun | 1 (21 Dec) | 0 (14 Dec) |
+| Sat | 0 (20 Dec) | 0 (13 Dec) |
+| Fri | 0 (19 Dec) | 0 (12 Dec) |
+| Thu | 0 (18 Dec) | 0 (11 Dec) |
+| Wed | 0 (17 Dec) | 0 (10 Dec) |
+| Tue | 0 (16 Dec) | 0 (9 Dec) |
+| **Total** | **8** | **0** |
 
 ## Hashtags per post, by day
 
-🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-23: no post was 24 h old yet, so every tag is ⬜.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-24: 5 posts qualified, channel median = 2 views, floor = 2 views. The 24 Dec post is younger than 24 h, so its tags are ⬜ in that row.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12-23 | Google will tell you what customers ask | 0 | ⬜ #searchconsole ⬜ #seotips ⬜ #smallbusinesstips ⬜ #websitetips |
-| 12-22 | Stop asking customers to leave a review | 0 | ⬜ #googlereviews ⬜ #smallbusinesstips ⬜ #marketingtips ⬜ #googlemaps |
-| 12-22 | Your Google listing might be hiding you | 0 | ⬜ #googlebusinessprofile ⬜ #googlemaps ⬜ #smallbusinesstips ⬜ #localseo |
+| 12-24 | One page can answer every call you get all day. | 97 | ⬜ #seotips ⬜ #websitetips ⬜ #smallbusinesstips ⬜ #marketingtips |
+| 12-23 | Customers now ask AI who to hire. Will it name you? | 84 | 🟩 #aiseo 🟩 #chatgpt 🟦 #seotips 🟥 #smallbusinesstips |
+| 12-23 | Your homepage title is probably a wasted line. | 80 | 🟦 #seotips 🟦 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
+| 12-23 | Google will tell you exactly what your customers ask. For free. | 2 | ⬜ #searchconsole 🟦 #seotips 🟥 #smallbusinesstips 🟦 #websitetips |
+| 12-22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips 🟩 #marketingtips 🟥 #googlemaps |
+| 12-22 | Your Google listing might be hiding you from customers. | 0 | 🟥 #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
 
 </details>
 

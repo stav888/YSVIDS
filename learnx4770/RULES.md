@@ -31,8 +31,15 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Tags that bring no results (light red twice, or median below the floor over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay unchanged.
 
 ### Tag lists
-- **Proven tags:** none yet (not enough data).
-- **Tags to drop:** none yet.
+Updated 2026-12-24 (5 posts at least 24 h old, channel median = 2 views, floor = 2 views).
+- **Proven tags (🟦, keep in rotation):** #seotips (median 80, 3 posts), #websitetips (median 41, 2 posts).
+- **Good tags (🟩):** #aiseo, #chatgpt, #smallbusinessowner, #marketingtips.
+- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 1, 4 posts), #googlemaps (median 0, 2 posts). Recent single-post red tags to watch: #googlereviews, #googlebusinessprofile, #localseo (#searchconsole and #smallbusinessowner are ⬜ or 🟩 respectively; do not drop on one post alone).
+
+## Notes from the 2026-12-24 check
+- What worked: the 3 posts with custom cover titles (80, 84, 97 views) far outperformed the 3 earlier posts without them (0, 0, 2). Keep short cover titles that name a specific problem or tool.
+- What did not: #smallbusinesstips appeared in 4 posts, including both 0-view posts, and #googlemaps in both 0-view posts. Remove both from future videos; posted and scheduled videos stay unchanged.
+- Analytics lag: the Overview chart goes up to 22 Dec, while the Posts list already shows 23-24 Dec, so the chart and the post table cover slightly different windows.
 
 ## Tables
 - Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
