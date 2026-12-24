@@ -6,8 +6,10 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
 2. [`RULES.md`](RULES.md): the agent's standing rules and TikTok Studio notes.
 3. [`ROUTINE.md`](ROUTINE.md): the daily stats refresh.
-4. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
-5. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
+4. [`ROUTINE-PRODUCTION.md`](ROUTINE-PRODUCTION.md): the daily video production and scheduling routine (full instruction text).
+5. [`../WORKFLOW.md`](../WORKFLOW.md): rules shared by all channels, including cover frames.
+6. [`hashtags-and-qa.md`](hashtags-and-qa.md): hashtag research and checks of the first batch.
+7. [`batch-02.json`](batch-02.json): captions, tags and Google Help sources of Batch 02.
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
@@ -82,12 +84,12 @@ Line 1 = this week (16-22 Dec), line 2 = last week (9-15 Dec).
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12-24 | One page can answer every call you get all day. | 97 | ⬜ #seotips ⬜ #websitetips ⬜ #smallbusinesstips ⬜ #marketingtips |
-| 12-23 | Customers now ask AI who to hire. Will it name you? | 84 | 🟩 #aiseo 🟩 #chatgpt 🟦 #seotips 🟥 #smallbusinesstips |
-| 12-23 | Your homepage title is probably a wasted line. | 80 | 🟦 #seotips 🟦 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
-| 12-23 | Google will tell you exactly what your customers ask. For free. | 2 | ⬜ #searchconsole 🟦 #seotips 🟥 #smallbusinesstips 🟦 #websitetips |
-| 12-22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips 🟩 #marketingtips 🟥 #googlemaps |
-| 12-22 | Your Google listing might be hiding you from customers. | 0 | 🟥 #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
+| 12‑24 | One page can answer every call you get all day. | 97 | ⬜ #seotips ⬜ #websitetips ⬜ #smallbusinesstips ⬜ #marketingtips |
+| 12‑23 | Customers now ask AI who to hire. Will it name you? | 84 | 🟩 #aiseo 🟩 #chatgpt 🟦 #seotips 🟥 #smallbusinesstips |
+| 12‑23 | Your homepage title is probably a wasted line. | 80 | 🟦 #seotips 🟦 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
+| 12‑23 | Google will tell you exactly what your customers ask. For free. | 2 | ⬜ #searchconsole 🟦 #seotips 🟥 #smallbusinesstips 🟦 #websitetips |
+| 12‑22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips 🟩 #marketingtips 🟥 #googlemaps |
+| 12‑22 | Your Google listing might be hiding you from customers. | 0 | 🟥 #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
 
 </details>
 

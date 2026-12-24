@@ -1,6 +1,6 @@
 # Daily routine: channel stats refresh
 
-Runs every day at 10:15 Israel time. Free checks only: nothing is posted, edited or deleted on TikTok.
+Runs every day at 10:15 Israel time. Free checks only: nothing is posted, edited or deleted on TikTok. The separate production routine is in [`ROUTINE-PRODUCTION.md`](ROUTINE-PRODUCTION.md).
 
 1. In the repo: `git pull --rebase` and read what changed.
 2. In the agent's own browser profile, open TikTok Studio for @learnx101: the Posts list (views and tags per post) and Analytics > Overview (video views per day). If signed out, use a saved login; if that is not possible, report it and stop. Note up to which date the analytics data goes.

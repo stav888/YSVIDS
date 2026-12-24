@@ -563,5 +563,566 @@
     }
    }
   ]
+ },
+ {
+  "id": "13-missing",
+  "topic": "Missing from Google Maps",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googlebusinessprofile"
+  ],
+  "lines": [
+   {
+    "t": "Missing from Google Maps?",
+    "card": {
+     "type": "ui",
+     "app": "Google Search",
+     "title": "plumber near me",
+     "cover": true,
+     "items": [
+      [
+       "result",
+       "Maple Street Plumbing",
+       "★★★★★  4.8 (64)",
+       "Denver · not showing",
+       "bad"
+      ],
+      [
+       "text",
+       "Why isn't my shop here?",
+       "big"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Open your *Business Profile*|and check your *address.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Business information",
+     "items": [
+      [
+       "field",
+       "Address",
+       "124 Maple St, Denver",
+       "hi"
+      ],
+      [
+       "field",
+       "Verification",
+       "Not verified",
+       "bad"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "If the address is *wrong,*|fix it and *save.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit address",
+     "items": [
+      [
+       "field",
+       "Address",
+       "124 Maple St",
+       "bad"
+      ],
+      [
+       "field",
+       "Correct address",
+       "124 Maple Ave",
+       "good"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Google says *verification*|shows you're authorized|to represent the *business.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Verify your business",
+     "items": [
+      [
+       "text",
+       "Why verify?",
+       "blue"
+      ],
+      [
+       "row",
+       "What it proves",
+       "You represent the shop",
+       "hi"
+      ],
+      [
+       "row",
+       "Why it matters",
+       "More likely to show in results",
+       "ok"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "A verified, *complete* profile|gives Google *clear* details|to match with *nearby* searches.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Profile checklist",
+     "items": [
+      [
+       "row",
+       "Full address",
+       "✓",
+       "ok"
+      ],
+      [
+       "row",
+       "Verification",
+       "✓",
+       "ok"
+      ],
+      [
+       "row",
+       "Hours & category",
+       "✓",
+       "ok"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Check those *two* things first.|It's *free.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Quick check",
+     "items": [
+      [
+       "row",
+       "1. Address",
+       "Correct?",
+       ""
+      ],
+      [
+       "row",
+       "2. Verification",
+       "Done?",
+       "hi"
+      ],
+      [
+       "text",
+       "Free on Google",
+       "ok"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "14-hours",
+  "topic": "Special hours on Google",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#localbusiness"
+  ],
+  "lines": [
+   {
+    "t": "Wrong Hours on Google?",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Business information · Hours",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Monday",
+       "9:00 AM - 5:00 PM",
+       ""
+      ],
+      [
+       "row",
+       "Tuesday",
+       "9:00 AM - 5:00 PM",
+       ""
+      ],
+      [
+       "text",
+       "Holiday: closed",
+       "bad"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Open your *Business Profile.*|Go to *Edit,*|then *Business information,*|then *Hours.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit · Business information",
+     "items": [
+      [
+       "text",
+       "Edit  ›  Business information",
+       "blue"
+      ],
+      [
+       "row",
+       "Hours",
+       "Edit",
+       "hi"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Next to *Special hours,*|tap *Edit.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Business hours",
+     "items": [
+      [
+       "row",
+       "Regular hours",
+       "Mon - Fri 9-5",
+       ""
+      ],
+      [
+       "row",
+       "Special hours",
+       "Edit",
+       "hi"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Choose the *date,*|check *Closed,*|or set that day's *hours,*|then *Save.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Special hours · Dec 25",
+     "items": [
+      [
+       "field",
+       "Date",
+       "Dec 25",
+       "hi"
+      ],
+      [
+       "field",
+       "Closed",
+       "✓ checked",
+       "hi"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Your *regular* week|stays the *same.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Hours",
+     "items": [
+      [
+       "row",
+       "Regular",
+       "Mon - Fri 9-5",
+       "ok"
+      ],
+      [
+       "row",
+       "Dec 25",
+       "Closed",
+       "hi"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Google says *confirm* holidays|even when hours are *unchanged.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Holiday check",
+     "items": [
+      [
+       "text",
+       "Confirm official holidays",
+       "blue"
+      ],
+      [
+       "row",
+       "Same hours?",
+       "Confirm anyway",
+       "ok"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "15-photos",
+  "topic": "Business Profile photos",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#aiseo",
+   "#marketingtips",
+   "#googlemybusiness"
+  ],
+  "lines": [
+   {
+    "t": "3 Google Maps Photo Ideas",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Photos · Maple Street Cafe",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Start with three types",
+       "blue"
+      ],
+      [
+       "row",
+       "1. Outside",
+       "Storefront",
+       ""
+      ],
+      [
+       "row",
+       "2. Inside",
+       "Atmosphere",
+       ""
+      ],
+      [
+       "row",
+       "3. Product",
+       "What you sell",
+       "hi"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Google's photo tips name|three types to *start* with.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Photo ideas",
+     "items": [
+      [
+       "row",
+       "Exterior",
+       "At least 3",
+       "hi"
+      ],
+      [
+       "row",
+       "Interior",
+       "At least 3",
+       ""
+      ],
+      [
+       "row",
+       "Product",
+       "At least 3",
+       ""
+      ]
+     ],
+     "foot": "Example data · from Google Help"
+    }
+   },
+   {
+    "t": "First: a clear *outside* shot,|so people *recognize* the place.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Exterior photos",
+     "items": [
+      [
+       "text",
+       "From each approach",
+       "blue"
+      ],
+      [
+       "row",
+       "Storefront",
+       "Front",
+       ""
+      ],
+      [
+       "row",
+       "Side entrance",
+       "Side",
+       ""
+      ],
+      [
+       "btn",
+       "Add photos"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Second: *inside,*|so they see the *atmosphere.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Interior photos",
+     "items": [
+      [
+       "text",
+       "Show the real space",
+       "blue"
+      ],
+      [
+       "row",
+       "Seating",
+       "✓",
+       ""
+      ],
+      [
+       "row",
+       "Counter",
+       "✓",
+       ""
+      ],
+      [
+       "btn",
+       "Add photos"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Third: a *product*|or the *work* you do.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Product photos",
+     "items": [
+      [
+       "text",
+       "Popular items",
+       "blue"
+      ],
+      [
+       "row",
+       "Signature item",
+       "✓",
+       ""
+      ],
+      [
+       "row",
+       "Best seller",
+       "✓",
+       ""
+      ],
+      [
+       "btn",
+       "Add photos"
+      ]
+     ],
+     "foot": "Example screen · not a real business"
+    }
+   },
+   {
+    "t": "Your business must be *verified*|for photos to *show* on Google.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Photo checklist",
+     "items": [
+      [
+       "row",
+       "Verified business",
+       "Required",
+       "hi"
+      ],
+      [
+       "row",
+       "JPG or PNG",
+       "10 KB - 5 MB",
+       ""
+      ],
+      [
+       "row",
+       "Sharp & lit",
+       "No heavy filters",
+       ""
+      ]
+     ],
+     "foot": "Example data · from Google Help"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]

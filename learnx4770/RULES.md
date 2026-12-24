@@ -43,6 +43,7 @@ Updated 2026-12-24 (5 posts at least 24 h old, channel median = 2 views, floor =
 
 ## Tables
 - Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
+- In Day date cells (for example `12‑24`), use a non-breaking hyphen U+2011 so GitHub does not wrap the date onto two lines.
 
 ## Account and safety
 - Nothing is posted, published or changed on the account without the owner's approval.
