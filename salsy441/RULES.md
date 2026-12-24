@@ -48,3 +48,6 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 - The tables are refreshed every 24 h by a daily routine (10:00 Israel time); it also updates the lists of tags to drop and proven tags here.
 - Keep the findings in the repo (`salsy441/`) in the same run, so the other collaborator and `learnx4770` see them.
 - All tables in the repo are sorted newest first (DESC), not oldest first. Charts keep time left to right.
+- Tags to drop from future videos (red twice, or median 75 or less over 2+ posts, 24 Dec check): #10xrule, #b2bsales, #debtfree, #motivation, #salesadvice, #salesgoals, #salesman, #salesskills, #salestraining, #smallbusiness. New red tags to watch once: #coldcall, #financialindependence, #salescoaching.
+- Proven tags (blue, keep in rotation): #business, #closing, #salespsychology, #sidehustle.
+- Proven tags (green, prefer as 5th tag): #businessstrategy, #buyertrust, #cashflow, #customerservice, #financialfreedom, #income, #leads, #mindset, #moneyhabits, #objectionhandling, #passiveincome, #personalfinance, #pricing, #prospecting, #referrals, #salescoach, #salesmindset, #salesprocess.
