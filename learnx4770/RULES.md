@@ -14,6 +14,12 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Put the title in the first spoken phrase and set `lines[0].card.cover` to `true`. Check frame 0 at profile-grid size with sound off. The topic must be clear at a glance. See [Batch 02](titles-batch-02.md).
 - Leave published and scheduled videos unchanged.
 
+## Cover frame (HOOK)
+- Pick the cover frame by the **HOOK**, not by a fixed second. The reference look is the 3 Batch 02 covers (`13-missing`, `14-hours`, `15-photos`): the full short title, the character with eyes open and the demo screen together read instantly with sound off.
+- Extract a 6-8 frame contact sheet across the opening hook (frame 0, 0.333 s, and the strongest hook beats), view it at profile-grid 3:4 size, and choose the frame that stops the scroll best while keeping the whole headline, character and demo screen inside the centre 3:4 crop (y 240-1680 on 1080x1920), with readable text, the example label visible and no production labels.
+- Frame 0 and 0.333 s are candidates only, never a fixed rule. If a later hook frame has a stronger, clearer cover, choose it and upload that frame as a 1080x1920 PNG in `Edit cover` before scheduling.
+- Log the chosen second and why that hook frame won in `batch-02.json` and in the report.
+
 ## Per video
 1. Research the hashtags for the topic (measure the audience of each tag).
 2. Make the voiceover clear and matching the on-screen words.
@@ -37,7 +43,7 @@ Updated 2026-12-24 (5 posts at least 24 h old, channel median = 2 views, floor =
 - **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 1, 4 posts), #googlemaps (median 0, 2 posts). Recent single-post red tags to watch: #googlereviews, #googlebusinessprofile, #localseo (#searchconsole and #smallbusinessowner are ⬜ or 🟩 respectively; do not drop on one post alone).
 
 ## Notes from the 2026-12-24 check
-- What worked: the 3 posts with custom cover titles (80, 84, 97 views) far outperformed the 3 earlier posts without them (0, 0, 2). Keep short cover titles that name a specific problem or tool.
+- What worked: the 3 posts with custom cover titles (80, 84, 97 views) far outperformed the 3 earlier posts without them (0, 0, 2). Keep short cover titles that name a specific problem or tool, and choose the cover frame by the strongest HOOK beat (see [Cover frame (HOOK)](#cover-frame-hook)).
 - What did not: #smallbusinesstips appeared in 4 posts, including both 0-view posts, and #googlemaps in both 0-view posts. Remove both from future videos; posted and scheduled videos stay unchanged.
 - Analytics lag: the Overview chart goes up to 22 Dec, while the Posts list already shows 23-24 Dec, so the chart and the post table cover slightly different windows.
 

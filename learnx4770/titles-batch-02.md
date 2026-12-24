@@ -2,7 +2,7 @@
 
 **Drafts for review.** These are proposed covers for new videos.
 
-Use the title as the complete first phrase. Show it in full on [frame 0](../WORKFLOW.md#cover-frame). Keep the explanation in the next phrase.
+Use the title as the complete first phrase. Show it in full from the opening hook, and pick the cover frame by the strongest HOOK beat at grid size (see [Cover frame (HOOK)](RULES.md#cover-frame-hook) and [shared cover frame](../WORKFLOW.md#cover-frame)). Keep the explanation in the next phrase.
 
 | # | Cover title | What the viewer will see | Google Help |
 |---|---|---|---|

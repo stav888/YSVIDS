@@ -14,7 +14,8 @@
   "source": "https://support.google.com/business/answer/7091?hl=en",
   "coverSecond": 0.333,
   "scheduled": "2026-12-24 15:00 Asia/Jerusalem",
-  "testTag": "#googlebusinessprofile"
+  "testTag": "#googlebusinessprofile",
+  "coverReason": "Opening HOOK frame 00010.jpg at 0.333 s: full title, demo screen and character with eyes open inside the 3:4 crop; approved reference look for HOOK covers"
  },
  {
   "id": "14-hours",
@@ -31,7 +32,8 @@
   "source": "https://support.google.com/business/answer/6303076?hl=en",
   "coverSecond": 0.333,
   "scheduled": "2026-12-24 20:00 Asia/Jerusalem",
-  "testTag": "#localbusiness"
+  "testTag": "#localbusiness",
+  "coverReason": "Opening HOOK frame 00010.jpg at 0.333 s: full title, demo screen and character with eyes open inside the 3:4 crop; approved reference look for HOOK covers"
  },
  {
   "id": "15-photos",
@@ -48,6 +50,7 @@
   "source": "https://support.google.com/business/answer/6123536?hl=en",
   "coverSecond": 0.333,
   "scheduled": "2026-12-25 01:00 Asia/Jerusalem",
-  "testTag": "#googlemybusiness"
+  "testTag": "#googlemybusiness",
+  "coverReason": "Opening HOOK frame 00010.jpg at 0.333 s: full title, demo screen and character with eyes open inside the 3:4 crop; approved reference look for HOOK covers"
  }
 ]
