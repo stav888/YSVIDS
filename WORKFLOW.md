@@ -4,12 +4,13 @@ How every channel in this repo works. Channel-specific details stay in that chan
 
 ## Cover frame
 1. **Design frame 0 as the cover.** The full title is on screen from the first frame, inside the centre 3:4 crop (on 1080x1920: y 240 to 1680).
-2. **If frame 0 is good, keep the default cover.** Nothing else to set.
-3. **If not, choose a frame.** Extract 6-8 candidates (hook, strongest beat, payoff), put them on one contact sheet and look at it. Pick the frame where:
-   - the whole headline is visible, with no half-drawn text;
-   - the character (and demo screen, if any) is clear and nothing is cut;
+2. **Choose the cover frame by the HOOK, not by a fixed second.** Both channels use the strongest HOOK beat that makes someone stop scrolling. Frame 0 and 0.333 s are candidates only, never a standing rule. To compare, extract 6-8 candidates across the opening hook (frame 0, 0.333 s, strongest hook beats, payoff), put them on one contact sheet and look at it at profile-grid 3:4 size with sound off. Pick the frame where:
+   - the whole short headline is visible and clear at a glance, with no half-drawn text;
+   - the character (eyes open) and demo screen, if any, are clear and nothing is cut;
    - text stays away from the top and bottom app bars;
-   - no production labels are shown.
+   - the example label is visible and no production labels are shown.
+   - Approved reference look (owner, 2026-12-24): the 3 learnx4770 Batch 02 covers, where full title, character and demo screen read together instantly.
+3. **If frame 0 is the best HOOK frame, keep the default cover.** Otherwise use step 4 to upload the chosen frame.
 4. **Set it in TikTok Studio before scheduling**, one of two ways:
 
    | Way | How | Notes |
