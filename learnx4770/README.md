@@ -13,7 +13,7 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
-- Our own animated character on a light blue dotted background.
+- From #16, three original animated hosts rotate with three cover designs and three instrumental arrangements. See [production settings](RULES.md#rotation-from-video-16).
 - Each video shows one tool as a drawn demo screen (Google Business Profile, Search Console, Analytics and so on), labelled as an example.
 - Made-up businesses and numbers only, and no promised results.
 
@@ -42,6 +42,8 @@ Needs Python with `numpy` and `edge-tts`, Node with `playwright-core` and its Ch
 From `engine/`, after adding the video to `content.json`:
 
 ```bash
+python audio.py <id> --cover-preview  # optional 4 s instrumental sketch, separate from production
+node render.js preview <id>           # build/<id>/preview/cover.mp4
 python audio.py <id>          # voice, timing and sound mix
 node render.js sheet <id>     # sample frames in build/<id>/sheet.png
 node render.js full <id>      # MP4 one level up: learnx-<id>.mp4

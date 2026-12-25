@@ -1124,5 +1124,495 @@
     }
    }
   ]
+ },
+ {
+  "id": "16-services",
+  "topic": "Service menu",
+  "source": [
+   "https://support.google.com/business/answer/9455399?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Add Services on Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Oak Lane Plumbing",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Install faucet",
+       "Selected",
+       "hi"
+      ],
+      [
+       "row",
+       "Repair toilet",
+       "Selected",
+       ""
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Fix leaky taps?|Show that on your profile.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Oak Lane Plumbing",
+     "items": [
+      [
+       "text",
+       "Faucet repair",
+       "blue"
+      ],
+      [
+       "btn",
+       "Edit services"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "If you see *Edit services*|on your Business Profile,|select it.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Oak Lane Plumbing",
+     "items": [
+      [
+       "btn",
+       "Edit services"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Pick the jobs you do,|then hit *Save.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit services",
+     "items": [
+      [
+       "row",
+       "Install faucet",
+       "Selected",
+       "hi"
+      ],
+      [
+       "row",
+       "Repair toilet",
+       "Selected",
+       "hi"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Missing a service?|Choose *Add more services,*|then *Add custom service.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit services",
+     "items": [
+      [
+       "link",
+       "Add more services"
+      ],
+      [
+       "link",
+       "Add custom service"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use a simple name|like *Faucet repair.*|Keep prices out of the name.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Add custom service",
+     "items": [
+      [
+       "text",
+       "Faucet repair",
+       "ok"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Add the price|in the service details|and save.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Faucet repair",
+     "items": [
+      [
+       "field",
+       "Price",
+       "$80",
+       "hi"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "17-index",
+  "topic": "URL Inspection",
+  "source": [
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Did Google Index Your Page?",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "https://oak.example/repairs",
+       "blue"
+      ],
+      [
+       "row",
+       "URL is on Google",
+       "",
+       "ok"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "You just added|a new *repairs* page.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "text",
+       "https://oak.example/repairs",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In Search Console,|select the right site.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Google Search Console",
+     "items": [
+      [
+       "row",
+       "Property",
+       "oak.example",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Paste the *full address*|of that page|into the bar at the top.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "text",
+       "https://oak.example/repairs",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Read the status|at the top of the report.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "row",
+       "URL is on Google",
+       "",
+       "ok"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "*URL is on Google*|means the page can|appear in search.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "row",
+       "URL is on Google",
+       "",
+       "ok"
+      ],
+      [
+       "text",
+       "Eligible to appear",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "It does *not* guarantee|your page will show up|for a particular search.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "row",
+       "Eligible to appear",
+       "Yes",
+       "ok"
+      ],
+      [
+       "row",
+       "Guaranteed placement",
+       "No",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "18-trends",
+  "topic": "Compare two search terms",
+  "source": [
+   "https://support.google.com/trends/answer/4359550?hl=en",
+   "https://support.google.com/trends/answer/4365533?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Google Trends: Compare Terms",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Compare",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "wedding cakes",
+       "Search term",
+       "hi"
+      ],
+      [
+       "row",
+       "custom cakes",
+       "Search term",
+       ""
+      ],
+      [
+       "text",
+       "Ontario  /  Past 12 months",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Do people search for|*wedding cakes*|or *custom cakes?*",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Compare",
+     "items": [
+      [
+       "row",
+       "wedding cakes",
+       "Search term",
+       "hi"
+      ],
+      [
+       "row",
+       "custom cakes",
+       "Search term",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In Google Trends,|enter *wedding cakes*|as a search term.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Google Trends",
+     "items": [
+      [
+       "row",
+       "wedding cakes",
+       "Search term",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use *Compare*|to add *custom cakes.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Compare",
+     "items": [
+      [
+       "row",
+       "wedding cakes",
+       "Search term",
+       ""
+      ],
+      [
+       "row",
+       "custom cakes",
+       "Search term",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Choose the same region|and dates for both.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Compare",
+     "items": [
+      [
+       "row",
+       "Ontario",
+       "Past 12 months",
+       "hi"
+      ],
+      [
+       "text",
+       "wedding cakes",
+       "blue"
+      ],
+      [
+       "text",
+       "custom cakes",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Look for peaks|before planning|your seasonal content.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Relative interest",
+     "items": [
+      [
+       "head",
+       "wedding cakes",
+       "Index"
+      ],
+      [
+       "row",
+       "April",
+       "62",
+       ""
+      ],
+      [
+       "row",
+       "May",
+       "100",
+       "hi"
+      ],
+      [
+       "row",
+       "June",
+       "78",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "A hundred means|*peak interest* here,|not a hundred searches.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Relative interest",
+     "items": [
+      [
+       "row",
+       "May",
+       "100",
+       "hi"
+      ],
+      [
+       "text",
+       "Peak relative interest",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
  }
 ]

@@ -2,6 +2,8 @@
 
 Copy of the saved OpenBot routine "3 סרטוני SEO + תור מתוזמן learnx4770" (daily 11:00, Asia/Jerusalem). Verbatim text below. If the routine changes, update this file in the same run.
 
+**Engine update for operators (2026-12-25).** Before step 5, sync `audio.py` as well as the three files in step 1. The voice script now supplies the music and presenter selection to the renderer. See [rotation and preview](RULES.md#rotation-from-video-16). This note is separate from the saved routine.
+
 ---
 
 Routine run. Keep the TikTok queue of @learnx101 (channel learnx4770) filled: exactly 3 videos per day, never more, each at a different time. The owner approved scheduling in this routine; do not delete, replace or edit any existing post, and do not ask for another approval for these 3 new slots.

@@ -9,7 +9,7 @@ h1 i{font-family:'Instrument Serif',serif;color:#ef3e25;font-size:62px;line-heig
 h1 span{display:inline-block;white-space:pre}
 h1.cover{top:130px;left:40px;width:460px;font-size:46px;font-weight:700;text-align:center;text-wrap:balance}
 svg{position:absolute;left:0;top:0}text{font-family:'Space Grotesk',sans-serif}.gm text{font-family:Roboto,Arial,sans-serif}
-</style><script>document.write('<script src="build/'+new URLSearchParams(location.search).get("id")+'/timing.js"><\/script>')</script></head><body>
+</style><script>document.write('<script src="build/'+new URLSearchParams(location.search).get("id") + (new URLSearchParams(location.search).has('preview')?'/preview':'')+'/timing.js"><\/script>')</script></head><body>
 <svg width="540" height="960" viewBox="0 0 540 960"><defs>
 <filter id="st" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="6" dy="7" stdDeviation="0" flood-color="#5d93b0" flood-opacity=".55"/></filter>
 <clipPath id="bk"><path d="M120 300H390L356 520H154Z"/></clipPath></defs><g id="g"></g></svg>
@@ -25,31 +25,97 @@ const tx=(x,y,s,t,o='')=>`<text x="${x}" y="${y}" font-size="${s}" ${o}>${t}</te
 const pill=(cx,cy,t,c,sc=1,r=0,fs=25)=>{const w=t.length*fs*.6+34;return at(cx,cy,sc,`<rect x="${-w/2}" y="${-fs*.92}" width="${w}" height="${fs*1.84}" rx="${fs*.56}" fill="${c}"/>`+tx(0,fs*.34,fs,t,'text-anchor="middle" font-weight="700" fill="#fff"'),r)};
 const box=(w,h,b)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="16" fill="#fff" stroke="${K}" stroke-width="3"/>${b}`;
 const tick=(x,y,s)=>at(x,y,s,`<circle r="21" fill="${G}" stroke="${K}" stroke-width="3"/><path d="M-9 0l7 8l12 -15" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
+// The opening illustration and headline share the same coordinate system.
+// Keep all meaningful content inside y=120..840 at half resolution.
+const theme=T.style||'classic';
+const palette={
+ mint:     {paper:'#d8f4ed',ink:'#063c3b',accent:'#a2f595',dot:'#a4d8cc',skin:'#a96543',shade:'#824629',coat:'#147978',trim:'#094d55'},
+ midnight: {paper:'#162546',ink:'#fff8e9',accent:'#ffad82',dot:'#34476c',skin:'#f6bc92',shade:'#d98a68',coat:'#fc744e',trim:'#b84239'},
+ apricot:  {paper:'#ffedcb',ink:'#331f59',accent:'#7945d8',dot:'#e7c799',skin:'#f2c49b',shade:'#d99f74',coat:'#f4b62c',trim:'#d99714'}
+}[theme];
+const left=theme==='midnight';
+function headline(words){
+ // Prefer balanced lines, with a slight preference for a clause boundary.
+ const length=s=>[...s].reduce((n,c)=>n+('ilI j:t!'.includes(c)?.24:'WwMm'.includes(c)?.78:.49),0);
+ const choices=words.slice(1).map((_,i)=>{
+  const a=words.slice(0,i+1).join(' '),b=words.slice(i+1).join(' ');
+  return {a,b,score:Math.max(length(a),length(b))+(a.endsWith(':')?-.6:0)};
+ });
+ if(words.length<3||words.length>5)throw Error('Use 3–5 cover words');
+ const {a,b}=choices.sort((a,b)=>a.score-b.score)[0];
+ const line=(x,y,str,color,anchor='middle')=>tx(x,y,62,str,
+  `class="headline" text-anchor="${anchor}" style="font-family:Arial,sans-serif;font-weight:700;letter-spacing:-1.5px" fill="${color}"`);
+ const {ink,accent}=palette;
+ if(theme==='mint')return at(270,200,1,
+  '<rect x="-235" y="4" width="470" height="69" rx="16" fill="'+accent+'"/>'+
+  line(0,-5,a,ink)+line(0,59,b,ink),-1.3);
+ if(left)return line(42,188,a,ink,'start')+line(42,250,b,accent,'start')+
+  '<path d="M43 265H198" stroke="#ffad82" stroke-width="6" stroke-linecap="round"/>';
+ return '<path d="M24 138L510 127L516 265L29 275Z" fill="'+ink+'"/>'+
+  line(270,191,a,'#fffaf2')+line(270,253,b,'#ffd980');
+}
+function backdrop(t){
+ const {paper,dot,accent}=palette;
+ const shape=left?'<circle cx="48" cy="839" r="230" fill="#283e70"/>':
+  theme==='mint'?'<path d="M0 805L540 566V960H0Z" fill="#96e2ce"/>':
+  '<path d="M0 651Q272 795 540 566V960H0Z" fill="#ffc983"/>';
+ return `<defs><pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse" y="${t*4}">
+ <circle cx="3" cy="3" r="1.6" fill="${dot}"/></pattern></defs>
+ <rect width="540" height="960" fill="${paper}"/>${shape}<rect width="540" height="960" fill="url(#dots)"/>`;
+}
+function detail(t,kind){
+ const art={
+  check:'<rect x="-48" y="-42" width="96" height="84" rx="19" fill="#fff"/><path d="M-27 1L-7 20L27 -19" fill="none" stroke="#078658" stroke-width="12"/>',
+  lens:'<path d="M20 21L55 56" stroke="#ffad82" stroke-width="20"/><circle r="44" fill="#fff" stroke="#ffad82" stroke-width="10"/><path d="M-20 -8L-32 3L-20 14M20 -8L32 3L20 14M6 -14L-6 20" stroke="#162546" stroke-width="6" fill="none"/>',
+  graph:'<rect x="-56" y="-44" width="112" height="88" rx="16" fill="#fff"/><path d="M-39 21L-17 -8L8 11L37 -26M15 -26H37V-5" fill="none" stroke="#7945d8" stroke-width="9"/>'
+ }[kind];
+ if(!art)return '';
+ return at(left?414:107,611+Math.sin(t*4)*5,1+.045*Math.sin(5*t),
+  '<g stroke-linejoin="round" stroke-linecap="round">'+art+'</g>',left?11:-10);
+}
+function opening(t){
+ const card=C[0], words=L[0].p[0].map(w=>w.w);
+ const board=at(270,292,1,st(ui(Math.max(t,L[0].s+2),0,card,true)),left?1:theme==='mint'?0:-1.3);
+ const host=`<g transform="translate(${left?146:388} 706) scale(${left?-.92:.92} .92) translate(-385 -735)">${man(t)}</g>`;
+ return backdrop(t)+board+host+detail(t,card.icon)+headline(words);
+}
+
 // ---- presenter ----
-const SK='#f2c49b',DK='#d99f74';
+const SK=palette?.skin||'#f2c49b',DK=palette?.shade||'#d99f74';
 function hand(k){const f=(d,w=15)=>`<path d="${d}" stroke="${SK}" stroke-linecap="round" stroke-width="${w}" fill="none"/>`;
  return (k=='point'?f('M-8 -16L-10 -64')+f('M6 -14L10 -26')+f('M17 -8L20 -18')+f('M-18 4L4 -6',13):f('M-14 -14L-22 -50')+f('M-1 -18L-3 -60')+f('M12 -15L16 -54')+f('M19 -2L38 -28'))+`<rect x="-24" y="-24" width="48" height="50" rx="20" fill="${SK}"/><path d="M-10 6q10 8 20 0" stroke="${DK}" stroke-width="3" fill="none" stroke-linecap="round"/>`}
 const P={wave:[-216,72,-14,'open'],point:[-176,48,-6,'point'],low:[-232,128,-52,'open'],up:[-200,28,4,'open']};
 const seq=[];L.forEach((l,i)=>l.p.forEach((p,j)=>seq.push([p[0].t,i==0&&j==0?'wave':i==L.length-1?(j?'low':'point'):['point','low','wave','low','point'][(i*2+j)%5]])));
 const curls=[[-78,-62,25],[-66,-92,29],[-36,-114,31],[0,-120,32],[36,-114,31],[66,-92,29],[78,-62,25],[-20,-92,26],[20,-92,26],[-48,-82,22],[48,-82,22]].map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="#2b2230"/>`).join('');
+function hair(){
+ if(theme==='mint')return `<path fill="#291d30" d="M-87 -6Q-111 -91 -61 -116Q4 -158 67 -108Q99 -80 84 -4L63 -56Q5 -49 -32 -90Q-43 -64 -75 -44Z"/>
+ <path d="M-75 -98Q-43 -134 0 -127" stroke="#3dc8b0" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <g fill="#ffd162"><circle cx="-88" cy="32" r="9"/><circle cx="88" cy="32" r="9"/></g>`;
+ if(left)return `<path fill="#613429" d="M-83 -3Q-98 -70 -68 -102L76 -98Q91 -63 82 -7L62 -52Q11 -39 -47 -73L-66 -31Z"/>
+ <path fill="#488bec" d="M-91 -68Q-96 -149 -14 -149Q77 -154 91 -71Z"/>
+ <path fill="#85c9ff" d="M-91 -77Q-52 -103 126 -76Q139 -53 60 -58L-91 -65Z"/>
+ <path d="M-23 -111H-1M-12 -122V-100" stroke="#fff" stroke-width="8" stroke-linecap="round"/>`;
+ return curls;
+}
 function man(t){let i=0;while(i<seq.length-1&&seq[i+1][0]-.1<=t)i++;
  const a=P[seq[Math.max(0,i-1)][1]],b=P[seq[i][1]],k=i?ramp(t,seq[i][0]-.1,.28):1,wob=Math.sin(t*5)*4;
  const X=mix(a[0],b[0],k),Y=mix(a[1],b[1],k)+wob,r=mix(a[2],b[2],k)+(seq[i][1]=='wave'?Math.sin(t*9)*9:Math.sin(t*4)*3),kind=k<.5?a[3]:b[3];
  const e=T.env[Math.min(T.env.length-1,Math.floor(t*100))]||0,e2=T.env[Math.max(0,Math.floor(t*100)-4)]||0,m=Math.max(0,(e+e2)/2);
- const br=Math.sin(t*2)*2,tilt=Math.sin(t*1.7)*2.2+Math.sin(t*3.1)*1.1,bl=(t%3.1)<.12?.1:1,lift=-5*ramp(m,.5,.4),look=seq[i][1]=='point'?-3:0;
+ const br=Math.sin(t*2)*2,tilt=Math.sin(t*1.7)*2.2+Math.sin(t*3.1)*1.1,bl=((t+(palette ? .55 : 0))%3.1)<.12?.1:1,lift=-5*ramp(m,.5,.4),look=seq[i][1]=='point'?-3:0;
  const cx=-170+(X+216)*.3,o=9+m*23,w=25-m*4,enter=(1-spring(t+.35,0))*200;
  const ang=Math.atan2(Y-190,X-cx)*180/Math.PI+90;
- return st(`<g transform="translate(385 ${735+enter})"><path d="M-95 ${190+br}Q${cx} 196 ${X} ${Y}" fill="none" stroke="#f4b62c" stroke-width="54" stroke-linecap="round"/>
- <g transform="translate(${X} ${Y}) rotate(${mix(ang,0,.35)})"><rect x="-28" y="-22" width="56" height="34" rx="6" fill="#d99714"/></g><g transform="translate(${X-4} ${Y-38}) rotate(${r})">${hand(kind)}</g>
- <path d="M-135 260Q-130 ${132+br} -48 ${116+br}H48Q130 ${132+br} 140 260Z" fill="#f4b62c"/><path d="M-32 70H32V122Q0 152 -32 122Z" fill="${DK}"/>
- <g transform="translate(0 ${br})"><path d="M-58 118Q0 196 58 118L44 108Q0 150 -44 108Z" fill="#d99714"/><path d="M-22 156V206M22 156V200" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+ return st(`<g transform="translate(385 ${735+enter})"><path d="M-95 ${190+br}Q${cx} 196 ${X} ${Y}" fill="none" stroke="${palette?.coat||'#f4b62c'}" stroke-width="54" stroke-linecap="round"/>
+ <g transform="translate(${X} ${Y}) rotate(${mix(ang,0,.35)})"><rect x="-28" y="-22" width="56" height="34" rx="6" fill="${palette?.trim||'#d99714'}"/></g><g transform="translate(${X-4} ${Y-38}) rotate(${r})">${hand(kind)}</g>
+ <path d="M-135 260Q-130 ${132+br} -48 ${116+br}H48Q130 ${132+br} 140 260Z" fill="${palette?.coat||'#f4b62c'}"/><path d="M-32 70H32V122Q0 152 -32 122Z" fill="${DK}"/>
+ <g transform="translate(0 ${br})"><path d="M-58 118Q0 196 58 118L44 108Q0 150 -44 108Z" fill="${palette?.trim||'#d99714'}"/><path d="M-22 156V206M22 156V200" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+ ${theme==='mint'?'<circle cx="-44" cy="-99" r="64" fill="#291d30"/><circle cx="-41" cy="-130" r="39" fill="#291d30"/>':''}
  <g transform="translate(0 ${br*1.4-m*2}) rotate(${tilt} 0 90)"><ellipse cx="-84" cy="10" rx="15" ry="22" fill="${DK}"/><ellipse cx="84" cy="10" rx="15" ry="22" fill="${SK}"/>
  <path d="M-82 -50Q-82 -108 0 -108Q82 -108 82 -50V22Q80 98 0 102Q-80 98 -82 22Z" fill="${SK}"/>
  ${[-35,35].map(x=>`<g transform="translate(${x} 2) scale(1 ${bl})"><ellipse rx="14" ry="15" fill="#fff"/><circle cx="${-2+look}" cy="${look}" r="7.5" fill="${K}"/><circle cx="${look}" cy="${look-3}" r="2.3" fill="#fff"/></g>`).join('')}
  <g transform="translate(0 ${lift})"><path d="M-54 -33Q-36 -45 -18 -35M18 -38Q36 -49 54 -36" fill="none" stroke="#2b2230" stroke-width="8" stroke-linecap="round"/></g>
  <path d="M-2 8Q-15 34 3 35" fill="none" stroke="${DK}" stroke-width="6" stroke-linecap="round"/>
  ${m<.08?`<path d="M-22 58Q0 72 23 56" fill="none" stroke="#6b1f1d" stroke-width="6" stroke-linecap="round"/>`:`<path d="M${-w} 54Q0 ${60-m*2} ${w} 53Q${w-4} ${54+o} 0 ${55+o}Q${4-w} ${54+o} ${-w} 54Z" fill="#6b1f1d"/><path d="M${4-w} 56Q0 61 ${w-4} 55L${w-6} 60Q0 65 ${6-w} 60Z" fill="#fff"/>`}
- ${curls}<g fill="none" stroke="${K}" stroke-width="6"><circle cx="-35" cy="2" r="27"/><circle cx="35" cy="2" r="27"/><path d="M-8 0Q0 -6 8 0M-62 -2L-82 -6M62 -2L82 -6"/></g></g></g>`)}
+ ${hair()}<g opacity="${left?0:1}" fill="none" stroke="${K}" stroke-width="6"><circle cx="-35" cy="2" r="27"/><circle cx="35" cy="2" r="27"/><path d="M-8 0Q0 -6 8 0M-62 -2L-82 -6M62 -2L82 -6"/></g></g></g>`)}
 // ---- cards ----
 const C=T.cards;
 function big(t,i,c){const s=L[i].s;return at(270,400,spring(t,s+.05),box(440,300,tx(0,-10,c.a.length>9?64:92,c.a,'text-anchor="middle" font-weight="700" fill="'+R+'"')+tx(0,70,32,c.b,'text-anchor="middle" font-weight="700"')),-2)}
@@ -75,7 +141,7 @@ function ga(t,i,c){const s=L[i].s,S=c.state,B='#1a73e8',Gy='#5f6368',hi=S<2?0:S>
  +tx(-198,-34,12,'Session default channel group','fill="'+Gy+'" font-weight="500"')+tx(198,-34,12,'Sessions','text-anchor="end" fill="'+Gy+'" font-weight="500"')+'<path d="M-200 -22H200" stroke="#dadce0"/>'
  +rows.map((r,k)=>{const y=-20+k*40,g=ramp(t,L[0].s+.25+k*.2,.5),on=k==0;return (on?`<rect x="-206" y="${y}" width="412" height="40" rx="6" fill="#e8f0fe" opacity="${hi}" stroke="${B}" stroke-width="2"/>`:'')+tx(-196,y+25,16,r[0],'fill="#202124"')+`<rect x="-58" y="${y+15}" width="${r[1]/420*190*g}" height="10" rx="3" fill="${B}" opacity="${on?1:1-.55*hi}"/>`+tx(198,y+25,16,r[1],'text-anchor="end" fill="#202124"')+`<path d="M-200 ${y+40}H200" stroke="#eee"/>`}).join('')
  +tx(0,166,13,'Example data · not a real website','text-anchor="middle" fill="#80868b"')+'</g>')}
-function ui(t,i,c){const s=L[i].s,B='#1a73e8',Gy='#5f6368',K2='#202124';let y=-92,o='';
+function ui(t,i,c,compact=false){const s=L[i].s,B='#1a73e8',Gy='#5f6368',K2='#202124';let y=-92,o='';
  c.items.forEach((it,n)=>{const a=ramp(t,s+.1+n*.22,.22);let g='',hh=0;const [ty,x,v,z,w]=it;
   const tone=k=>k=='hi'?B:k=='good'?'#188038':k=='bad'?'#d93025':'#80868b';
   if(ty=='field'){g=`<rect x="-192" y="${y+6}" width="384" height="48" rx="6" fill="#fff" stroke="${tone(z)}" stroke-width="${z?2.6:1.3}"/><rect x="-180" y="${y}" width="${x.length*6.4+10}" height="13" fill="#fff"/>`+tx(-175,y+11,12,x,`fill="${tone(z)}"`)+tx(-176,y+37,v.length>36?15:18,v,`fill="${K2}"`);hh=62}
@@ -88,12 +154,34 @@ function ui(t,i,c){const s=L[i].s,B='#1a73e8',Gy='#5f6368',K2='#202124';let y=-9
   if(ty=='q'){g=`<path d="M-194 ${y}H194" stroke="#dadce0"/>`+tx(-190,y+28,17,x,`fill="${K2}"`)+`<path d="${v=='open'?'M172 '+(y+26)+'l8 -8l8 8':'M172 '+(y+18)+'l8 8l8 -8'}" fill="none" stroke="${Gy}" stroke-width="2.5"/>`;hh=44}
   if(ty=='ask'){const bw=Math.min(392,x.length*7.6+30);g=`<rect x="${196-bw}" y="${y+4}" width="${bw}" height="36" rx="18" fill="#e8f0fe"/>`+tx(196-bw/2,y+27,15,x,`text-anchor="middle" fill="${K2}"`);hh=46}
   o+=`<g opacity="${a}">${g}</g>`;y+=hh;});
+ if(compact){
+  if(y>48)throw Error('Keep the cover demo to three short rows');
+  return `<rect x="-222" width="444" height="252" rx="21" fill="#fff" stroke="${palette.ink}" stroke-width="2"/>
+   <g class="gm">`+tx(-190,30,16,c.app,'fill="#1257bd" font-weight="700"')+
+   tx(-190,64,23,c.title,'fill="#162546" font-weight="700"')+
+   '<g transform="translate(0 168)">'+o+'</g>'+
+   tx(0,236,15,c.foot,'text-anchor="middle" fill="#4b5461"')+'</g>';
+ }
  return at(270,418,i?1:spring(t,s+.05),`<rect x="-220" y="-178" width="440" height="356" rx="14" fill="#fff" stroke="#dadce0" stroke-width="2"/><g class="gm">`+tx(-190,-144,13,c.app,`fill="${B}" font-weight="700"`)+tx(-190,-113,c.title.length>30?18:22,c.title,`fill="${K2}"`)+o+tx(0,166,12,c.foot,'text-anchor="middle" fill="#80868b"')+'</g>')}
 function scene(t,i){const c=C[i];if(c.type=='ui')return st(ui(t,i,c));if(c.type=='ga')return st(ga(t,i,c));if(c.type=='gbp')return st(gbp(t,i,c));if(c.type=='shot')return st(shot(t,i,c));return st(c.type=='big'?big(t,i,c):c.type=='list'?list(t,i,c):swap(t,i,c))}
 window.render=t=>{let i=0;while(i<L.length-1&&t>=L[i+1].s-.1)i++;
  let p=0;while(p<L[i].p.length-1&&t>=L[i].p[p+1][0].t-.03)p++;
  const h=document.getElementById('h'),cover=i===0&&p===0&&C[0].cover===true;
  h.classList.toggle('cover',cover);
+ const g=document.getElementById('g');
+ if(cover&&palette&&C[0].type==='ui'){
+  h.textContent='';
+  g.innerHTML=opening(t);
+  for(const line of g.querySelectorAll('.headline')){
+   const width=line.getComputedTextLength();
+   if(width>448){
+    const size=Math.floor(62*448/width);
+    if(size<52)throw Error('Shorten the title to preserve large lettering');
+    line.setAttribute('font-size',size);
+   }
+  }
+  return;
+ }
  if(cover){
   h.textContent=L[0].p[0].map(w=>w.w).join(' ');
   if(h.offsetHeight>105||h.scrollWidth>h.clientWidth)throw Error('Shorten the cover title to fit two lines');
@@ -104,5 +192,5 @@ window.render=t=>{let i=0;while(i<L.length-1&&t>=L[i+1].s-.1)i++;
  document.body.style.backgroundPosition=`${-t*5%24}px ${-t*5%24}px`;
  // Start the opening card after its entrance animation, even before speech.
  const cardTime=i===0&&C[0].cover===true?Math.max(t,L[0].s+1):t;
- document.getElementById('g').innerHTML=scene(cardTime,i)+man(t);};
+ document.getElementById('g').innerHTML=scene(cardTime,i)+(left?'<g transform="translate(540 0) scale(-1 1)">'+man(t)+'</g>':man(t));};
 </script></body></html>

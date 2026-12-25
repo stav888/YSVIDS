@@ -14,6 +14,20 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Put the title in the first spoken phrase and set `lines[0].card.cover` to `true`. Check frame 0 at profile-grid size with sound off. The topic must be clear at a glance. See [Batch 02](titles-batch-02.md).
 - Leave published and scheduled videos unchanged.
 
+## Rotation from video 16
+- **Sync all four engine files** before production, including `audio.py` alongside `content.json`, `anim.html` and `render.js`. Rebuild timing and audio before rendering. Do this even when a saved routine lists only three files.
+- Use consecutive numeric IDs. Start with a `ui` card, `cover: true`, 4–5 English words before the first pipe, and at most three short demo rows. Keep the example label. Optional `card.icon` values are `check`, `lens` or `graph` when relevant.
+- The number selects the look and original score together. A top-level `style` override can change the pairing for a topic. Check the previous post before choosing it. Keep the narrator consistent. The music dips under speech.
+
+| IDs | Style | Presenter and cover | Music |
+|---|---|---|---|
+| 16, 19, … | mint | High bun, green highlight | Wood percussion, 108 BPM |
+| 17, 20, … | midnight | Blue cap, left side, dark background | Soft keys, 82 BPM |
+| 18, 21, … | apricot | Original host, violet banner | Plucked notes, 122 BPM |
+
+- Headline starts at 62 px on a 540 px canvas (previously 46). The fit check stops below 52 px. Shorten the title if it fails. Check the centre 3:4 crop and the full 9:16 frame.
+- [Scripts 16–18](titles-batch-02.md#next-three-proposals) are proposals. Check live Studio and the latest repo before producing or claiming a slot. Never duplicate a topic or a time another operator has taken.
+
 ## Cover frame (HOOK)
 - Pick the cover frame by the **HOOK**, not by a fixed second. The reference look is the 3 Batch 02 covers (`13-missing`, `14-hours`, `15-photos`): the full short title, the character with eyes open and the demo screen together read instantly with sound off.
 - Extract a 6-8 frame contact sheet across the opening hook (frame 0, 0.333 s, and the strongest hook beats), view it at profile-grid 3:4 size, and choose the frame that stops the scroll best while keeping the whole headline, character and demo screen inside the centre 3:4 crop (y 240-1680 on 1080x1920), with readable text, the example label visible and no production labels.
