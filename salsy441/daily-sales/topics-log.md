@@ -1,6 +1,4 @@
 # Used topics (do not repeat)
-
-From 2026-12-24: for each new video log the chosen cover second and why that HOOK frame won (or that the default was used). Cover frame is chosen by the strongest HOOK beat, not by a fixed second (see `../RULES.md#cover-frame-hook`).
 - 2026-12-09 | 10X rule: set targets 10x bigger, 10x action, follow-up to the 5th-10th call, obscurity, "average is a failing formula" | sales-10x-rule.mp4
 - 2026-12-10 | speed to lead: call back fast, the first to respond wins | 1-speed-wins-the-sale.mp4 | scheduled 2026-12-10 08:35 ET / 15:35 Israel
 - 2026-12-10 | handling the "let me think about it" objection | 2-let-me-think-about-it.mp4 | scheduled 2026-12-10 15:50 ET / 22:50 Israel
@@ -66,3 +64,8 @@ From 2026-12-24: for each new video log the chosen cover second and why that HOO
 - 2026-12-23 | PHOTO (still.py fallback, Claude Design redirects to library): most sales are won after the 5th follow-up, 3 rules | photo-follow-up.jpg | ET 10:40 / Israel 17:40 | #moneytok #money #wealth #entrepreneur #followup
 - 2026-12-23 | STORY image (phone, not posted): your shop is confusing your buyers -> video 2 | story-confusing-shop.jpg | suggested Israel 15:48 / 20:03 / 23:14
 - 2026-12-23 | note: only 2 new videos, the 15:25 Israel green 10 s sample "Ask first, then pitch" holds the video-1 slot (A/B). Row 3 (repay debt faster) not made.
+- 2026-12-25 | Pitch sale items fast: one sentence — who you help, the problem you fix, the result you get | 1-pitch-too-long.mp4 | scheduled 2026-12-25 07:35 ET / 14:35 Israel | cover default (frame 0) | search: how to pitch sale items fast (3.30M +48%) | #salestok #sales #salestips #entrepreneur #mindset
+- 2026-12-25 | Tips for new business owners: stop saying yes to every customer | 2-stop-saying-yes.mp4 | scheduled 2026-12-25 12:25 ET / 19:25 Israel | cover default (frame 0) | search: tips for new business owners (84.2K +1000%) | #salestok #sales #salestips #entrepreneur #smallbusiness
+- 2026-12-25 | Small amount savings challenges: one dollar today, two tomorrow | 3-save-one-dollar.mp4 | scheduled 2026-12-25 15:40 ET / 22:40 Israel | cover default (frame 0) | search: small amount savings challenges (3.61M) | #moneytok #money #wealth #entrepreneur #mindset
+- 2026-12-25 | PHOTO (still.py fallback, Claude Design requires sign-in): pay the loan before you invest, debt at 20% beats 8% returns | photo-debt-first.jpg | scheduled 2026-12-25 09:25 ET / 16:25 Israel | #moneytok #money #wealth #entrepreneur #mindset
+- 2026-12-25 | STORY image (phone, not posted): most sellers lose the deal before it starts -> today's new videos | story-new-rules.jpg | suggested Israel 14:50 / 19:40 / 22:55
