@@ -49,6 +49,8 @@ node render.js sheet <id>     # sample frames in build/<id>/sheet.png
 node render.js full <id>      # MP4 one level up: learnx-<id>.mp4
 ```
 
+For the illustrated UI videos from #16, Windows also supports a local SVG export after the audio step. Install `@resvg/resvg-js` 2.6.2 on the Node module path. Run `node render-svg.cjs <id> sheet` for one sample per caption phrase in `build/<id>/sample*.png`, then `node render-svg.cjs <id>` to encode with FFmpeg. It shares the opening, animated presenter, demos and word timing with the HTML renderer. It uses Arial for the captions, with matching audio and video speed of 93% for clips initially under 20 seconds. Inspect the final MP4 and its hook frames before uploading.
+
 The browser path and version are set at the top of `render.js`; change them to match your install. Real screenshots (`engine/shots/`) are not stored here.
 
 ## Views per day: this week vs last week

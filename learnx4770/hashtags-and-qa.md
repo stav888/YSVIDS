@@ -1,3 +1,18 @@
+# Videos 16–18 · 2026-12-25
+
+The first ten video view counts in TikTok Videos search for each hashtag were read on 25 Dec. The medians below use the displayed, sometimes rounded counts. These are search samples, not total hashtag views or a forecast.
+
+| Core tags | Median views | Trial tag | Median views | Video |
+|---|---:|---|---:|---|
+| #seotips | 36,850 | #servicebusiness | 24,350 | 16 |
+| #websitetips | 36,100 | #googlesearchconsole | 7,337.5 | 17 |
+| #marketingtips | 114,700 | #keywordresearch | 1,112 | 18 |
+| #smallbusinessowner | 28,900 | | | |
+
+All four core tags are on each post. The fifth tag describes the specific service, tool or task. Other searches included #googleseo (6,218.5), #technicalseo (972.5) and #googletrends (145). Revisit after each post has been live 24 hours.
+
+Reviewed all three English mixes, caption samples and eight hook frames per clip. All 184 script words matched timing entries. H.264/AAC, 1080×1920 at 30 fps. The businesses, URLs and data are examples. Saved custom covers were checked in the Studio profile preview.
+
 # Batch 01: hashtags and QA (2026-12-21)
 
 ## Hashtag research (sources: Buffer 9.5M-post study, Metricool, Sprout, US Chamber; vendor blogs, so test on our own account)

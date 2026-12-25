@@ -26,7 +26,7 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 | 18, 21, … | apricot | Original host, violet banner | Plucked notes, 122 BPM |
 
 - Headline starts at 62 px on a 540 px canvas (previously 46). The fit check stops below 52 px. Shorten the title if it fails. Check the centre 3:4 crop and the full 9:16 frame.
-- [Scripts 16–18](titles-batch-02.md#next-three-proposals) are proposals. Check live Studio and the latest repo before producing or claiming a slot. Never duplicate a topic or a time another operator has taken.
+- [Scripts 16–18](titles-batch-02.md#videos-16-to-18) were approved on 2026-12-25. See the [production log](batch-02.json). Check live Studio and the latest repo before producing or claiming a slot. Never duplicate a topic or a time another operator has taken.
 
 ## Cover frame (HOOK)
 - Pick the cover frame by the **HOOK**, not by a fixed second. The reference look is the 3 Batch 02 covers (`13-missing`, `14-hours`, `15-photos`): the full short title, the character with eyes open and the demo screen together read instantly with sound off.

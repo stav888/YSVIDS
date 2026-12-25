@@ -52,5 +52,67 @@
   "scheduled": "2026-12-25 01:00 Asia/Jerusalem",
   "testTag": "#googlemybusiness",
   "coverReason": "Opening HOOK frame 00010.jpg at 0.333 s: full title, demo screen and character with eyes open inside the 3:4 crop; approved reference look for HOOK covers"
+ },
+ {
+  "id": "16-services",
+  "topic": "Service menu",
+  "title": "Add Services on Google",
+  "caption": "Add Services on Google #seotips #websitetips #marketingtips #smallbusinessowner #servicebusiness",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#servicebusiness"
+  ],
+  "source": "https://support.google.com/business/answer/9455399?hl=en",
+  "coverSecond": 0.733,
+  "coverReason": "Open smile and upright hand just below the check mark. The Save button and both title lines stay clear.",
+  "style": "mint",
+  "testTag": "#servicebusiness",
+  "target": "2026-12-25 15:00 Asia/Jerusalem",
+  "status": "Uploaded, pending TikTok content check. Check Studio before taking any action."
+ },
+ {
+  "id": "17-index",
+  "topic": "URL Inspection",
+  "title": "Did Google Index Your Page?",
+  "caption": "Did Google Index Your Page? #seotips #websitetips #marketingtips #smallbusinessowner #googlesearchconsole",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googlesearchconsole"
+  ],
+  "source": "https://support.google.com/webmasters/answer/9012289?hl=en",
+  "coverSecond": 0.533,
+  "coverReason": "Eyes open and hand angled toward the lens, with a clear URL status and high contrast on the question.",
+  "style": "midnight",
+  "testTag": "#googlesearchconsole",
+  "target": "2026-12-25 20:00 Asia/Jerusalem",
+  "status": "Uploaded, pending TikTok content check. Check Studio before taking any action."
+ },
+ {
+  "id": "18-trends",
+  "topic": "Compare two search terms",
+  "title": "Google Trends: Compare Terms",
+  "caption": "Google Trends: Compare Terms #seotips #websitetips #marketingtips #smallbusinessowner #keywordresearch",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#keywordresearch"
+  ],
+  "source": "https://support.google.com/trends/answer/4359550?hl=en",
+  "coverSecond": 0.333,
+  "coverReason": "Open smile, raised hand below the chart icon and both search terms visible below the violet banner.",
+  "style": "apricot",
+  "testTag": "#keywordresearch",
+  "additionalSources": [
+   "https://support.google.com/trends/answer/4365533?hl=en"
+  ],
+  "scheduled": "2026-12-26 01:00 Asia/Jerusalem"
  }
 ]

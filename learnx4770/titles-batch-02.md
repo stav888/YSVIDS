@@ -15,9 +15,9 @@ Check the current interface before building each labelled example. For #2, verif
 
 After approval, check the queue and follow the [production procedure](skill/SKILL.md). Review each cover at grid size before scheduling.
 
-## Next three proposals
+## Videos 16 to 18
 
-For review only. These scripts in [content.json](engine/content.json) do not reserve slots. No chosen cover second or publishing time until the final hook review and Studio confirmation. Select tags after the current audience check.
+Approved and rendered on 2026-12-25. See [scripts](engine/content.json), [tags and cover selection](batch-02.json) and [audience check](hashtags-and-qa.md). Check Studio before scheduling anything else for these dates.
 
 | ID | Full opening title | Demonstration | Verified Google sources |
 |---|---|---|---|

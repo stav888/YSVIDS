@@ -106,7 +106,7 @@ function man(t){let i=0;while(i<seq.length-1&&seq[i+1][0]-.1<=t)i++;
  const ang=Math.atan2(Y-190,X-cx)*180/Math.PI+90;
  return st(`<g transform="translate(385 ${735+enter})"><path d="M-95 ${190+br}Q${cx} 196 ${X} ${Y}" fill="none" stroke="${palette?.coat||'#f4b62c'}" stroke-width="54" stroke-linecap="round"/>
  <g transform="translate(${X} ${Y}) rotate(${mix(ang,0,.35)})"><rect x="-28" y="-22" width="56" height="34" rx="6" fill="${palette?.trim||'#d99714'}"/></g><g transform="translate(${X-4} ${Y-38}) rotate(${r})">${hand(kind)}</g>
- <path d="M-135 260Q-130 ${132+br} -48 ${116+br}H48Q130 ${132+br} 140 260Z" fill="${palette?.coat||'#f4b62c'}"/><path d="M-32 70H32V122Q0 152 -32 122Z" fill="${DK}"/>
+ <path d="M-135 300Q-130 ${132+br} -48 ${116+br}H48Q130 ${132+br} 140 300Z" fill="${palette?.coat||'#f4b62c'}"/><path d="M-32 70H32V122Q0 152 -32 122Z" fill="${DK}"/>
  <g transform="translate(0 ${br})"><path d="M-58 118Q0 196 58 118L44 108Q0 150 -44 108Z" fill="${palette?.trim||'#d99714'}"/><path d="M-22 156V206M22 156V200" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
  ${theme==='mint'?'<circle cx="-44" cy="-99" r="64" fill="#291d30"/><circle cx="-41" cy="-130" r="39" fill="#291d30"/>':''}
  <g transform="translate(0 ${br*1.4-m*2}) rotate(${tilt} 0 90)"><ellipse cx="-84" cy="10" rx="15" ry="22" fill="${DK}"/><ellipse cx="84" cy="10" rx="15" ry="22" fill="${SK}"/>
@@ -162,7 +162,7 @@ function ui(t,i,c,compact=false){const s=L[i].s,B='#1a73e8',Gy='#5f6368',K2='#20
    '<g transform="translate(0 168)">'+o+'</g>'+
    tx(0,236,15,c.foot,'text-anchor="middle" fill="#4b5461"')+'</g>';
  }
- return at(270,418,i?1:spring(t,s+.05),`<rect x="-220" y="-178" width="440" height="356" rx="14" fill="#fff" stroke="#dadce0" stroke-width="2"/><g class="gm">`+tx(-190,-144,13,c.app,`fill="${B}" font-weight="700"`)+tx(-190,-113,c.title.length>30?18:22,c.title,`fill="${K2}"`)+o+tx(0,166,12,c.foot,'text-anchor="middle" fill="#80868b"')+'</g>')}
+ return at(270,418,i?1:spring(t,s+.05),`<rect x="-220" y="-178" width="440" height="356" rx="14" fill="#fff" stroke="#dadce0" stroke-width="2"/><g class="gm">`+tx(-190,-144,13,c.app,`fill="${B}" font-weight="700"`)+tx(-190,-113,c.title.length>30?18:22,c.title,`fill="${K2}"`)+o+tx(0,palette?138:166,palette?15:12,c.foot,'text-anchor="middle" fill="#536373"')+'</g>')}
 function scene(t,i){const c=C[i];if(c.type=='ui')return st(ui(t,i,c));if(c.type=='ga')return st(ga(t,i,c));if(c.type=='gbp')return st(gbp(t,i,c));if(c.type=='shot')return st(shot(t,i,c));return st(c.type=='big'?big(t,i,c):c.type=='list'?list(t,i,c):swap(t,i,c))}
 window.render=t=>{let i=0;while(i<L.length-1&&t>=L[i+1].s-.1)i++;
  let p=0;while(p<L[i].p.length-1&&t>=L[i].p[p+1][0].t-.03)p++;
