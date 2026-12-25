@@ -13,7 +13,7 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
-- From #16, three original animated hosts rotate with three cover designs and three instrumental arrangements. See [production settings](RULES.md#rotation-from-video-16).
+- Our own animated character on a light blue dotted background.
 - Each video shows one tool as a drawn demo screen (Google Business Profile, Search Console, Analytics and so on), labelled as an example.
 - Made-up businesses and numbers only, and no promised results.
 
@@ -42,8 +42,6 @@ Needs Python with `numpy` and `edge-tts`, Node with `playwright-core` and its Ch
 From `engine/`, after adding the video to `content.json`:
 
 ```bash
-python audio.py <id> --cover-preview  # optional 4 s instrumental sketch, separate from production
-node render.js preview <id>           # build/<id>/preview/cover.mp4
 python audio.py <id>          # voice, timing and sound mix
 node render.js sheet <id>     # sample frames in build/<id>/sheet.png
 node render.js full <id>      # MP4 one level up: learnx-<id>.mp4
@@ -55,43 +53,46 @@ The browser path and version are set at the top of `render.js`; change them to m
 
 ## Views per day: this week vs last week
 
-Source: TikTok Studio analytics, "video views", read 2026-12-24 (data goes up to 22 Dec; 23-24 Dec not yet in the chart). This week = Tue 16 - Mon 22 Dec, last week = Tue 9 - Mon 15 Dec. The account opened on 17 Dec, so earlier days are 0.
+Source: TikTok Studio analytics, "video views", read 2026-12-25 (data goes up to 23 Dec; 24 Dec not yet in the chart). This week = Wed 17 - Tue 23 Dec, last week = Wed 10 - Tue 16 Dec. The account opened on 17 Dec, so earlier days are 0.
 
 ```mermaid
 xychart-beta
     title "Video views per day (learnx4770)"
-    x-axis [Tue, Wed, Thu, Fri, Sat, Sun, Mon]
-    y-axis "Views" 0 --> 8
-    line [0, 0, 0, 0, 0, 1, 7]
+    x-axis [Wed, Thu, Fri, Sat, Sun, Mon, Tue]
+    y-axis "Views" 0 --> 230
+    line [0, 0, 0, 0, 1, 7, 219]
     line [0, 0, 0, 0, 0, 0, 0]
 ```
 
-Line 1 = this week (16-22 Dec), line 2 = last week (9-15 Dec).
+Line 1 = this week (17-23 Dec), line 2 = last week (10-16 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
+| Tue | 219 (23 Dec) | 0 (16 Dec) |
 | Mon | 7 (22 Dec) | 0 (15 Dec) |
 | Sun | 1 (21 Dec) | 0 (14 Dec) |
 | Sat | 0 (20 Dec) | 0 (13 Dec) |
 | Fri | 0 (19 Dec) | 0 (12 Dec) |
 | Thu | 0 (18 Dec) | 0 (11 Dec) |
 | Wed | 0 (17 Dec) | 0 (10 Dec) |
-| Tue | 0 (16 Dec) | 0 (9 Dec) |
-| **Total** | **8** | **0** |
+| **Total** | **227** | **0** |
 
 ## Hashtags per post, by day
 
-🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-24: 5 posts qualified, channel median = 2 views, floor = 2 views. The 24 Dec post is younger than 24 h, so its tags are ⬜ in that row.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-25: 6 posts qualified, channel median = 49.5 views, floor = 49.5 views. The 24-25 Dec posts younger than 24 h are ⬜ in their rows.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12‑24 | One page can answer every call you get all day. | 97 | ⬜ #seotips ⬜ #websitetips ⬜ #smallbusinesstips ⬜ #marketingtips |
-| 12‑23 | Customers now ask AI who to hire. Will it name you? | 84 | 🟩 #aiseo 🟩 #chatgpt 🟦 #seotips 🟥 #smallbusinesstips |
-| 12‑23 | Your homepage title is probably a wasted line. | 80 | 🟦 #seotips 🟦 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
-| 12‑23 | Google will tell you exactly what your customers ask. For free. | 2 | ⬜ #searchconsole 🟦 #seotips 🟥 #smallbusinesstips 🟦 #websitetips |
+| 12‑25 | 3 Google Maps Photo Ideas | 93 | ⬜ #seotips ⬜ #websitetips ⬜ #aiseo ⬜ #marketingtips ⬜ #googlemybusiness |
+| 12‑24 | Wrong Hours on Google? | 73 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #localbusiness |
+| 12‑24 | Missing from Google Maps? | 180 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlebusinessprofile |
+| 12‑24 | One page can answer every call you get all day. | 141 | 🟩 #seotips 🟩 #websitetips 🟥 #smallbusinesstips 🟩 #marketingtips |
+| 12‑23 | Customers now ask AI who to hire. Will it name you? | 128 | 🟩 #aiseo 🟩 #chatgpt 🟩 #seotips 🟥 #smallbusinesstips |
+| 12‑23 | Your homepage title is probably a wasted line. | 97 | 🟩 #seotips 🟩 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
+| 12‑23 | Google will tell you exactly what your customers ask. For free. | 2 | 🟥 #searchconsole 🟩 #seotips 🟥 #smallbusinesstips 🟩 #websitetips |
 | 12‑22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips 🟩 #marketingtips 🟥 #googlemaps |
 | 12‑22 | Your Google listing might be hiding you from customers. | 0 | 🟥 #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
 

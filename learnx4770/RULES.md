@@ -51,15 +51,16 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Tags that bring no results (light red twice, or median below the floor over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay unchanged.
 
 ### Tag lists
-Updated 2026-12-24 (5 posts at least 24 h old, channel median = 2 views, floor = 2 views).
-- **Proven tags (🟦, keep in rotation):** #seotips (median 80, 3 posts), #websitetips (median 41, 2 posts).
-- **Good tags (🟩):** #aiseo, #chatgpt, #smallbusinessowner, #marketingtips.
-- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 1, 4 posts), #googlemaps (median 0, 2 posts). Recent single-post red tags to watch: #googlereviews, #googlebusinessprofile, #localseo (#searchconsole and #smallbusinessowner are ⬜ or 🟩 respectively; do not drop on one post alone).
+Updated 2026-12-25 (6 posts at least 24 h old, channel median = 49.5 views, floor = 49.5 views).
+- **Proven tags (🟦, keep in rotation):** none yet (no tag met the blue rule: 2+ posts, median >= 25% above channel median, and no post below the floor).
+- **Good tags (🟩, keep as core):** #seotips (median 112.5, 4 posts), #websitetips (median 97, 3 posts), #marketingtips (median 97, 3 posts), #aiseo (median 128, 1 post), #chatgpt (median 128, 1 post), #smallbusinessowner (median 97, 1 post).
+- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor). Single-post red tags to watch (need more data, do not drop on one post alone): #searchconsole, #googlereviews, #googlebusinessprofile, #localseo.
+- **New tags to watch (<24 h):** #googlemybusiness, #localbusiness (first seen 24-25 Dec posts).
 
-## Notes from the 2026-12-24 check
-- What worked: the 3 posts with custom cover titles (80, 84, 97 views) far outperformed the 3 earlier posts without them (0, 0, 2). Keep short cover titles that name a specific problem or tool, and choose the cover frame by the strongest HOOK beat (see [Cover frame (HOOK)](#cover-frame-hook)).
-- What did not: #smallbusinesstips appeared in 4 posts, including both 0-view posts, and #googlemaps in both 0-view posts. Remove both from future videos; posted and scheduled videos stay unchanged.
-- Analytics lag: the Overview chart goes up to 22 Dec, while the Posts list already shows 23-24 Dec, so the chart and the post table cover slightly different windows.
+## Notes from the 2026-12-25 check
+- What worked: posts published 23-24 Dec kept pulling views (128-180). The 3 cover-title/HOOK posts from 23 Dec now sit at 97, 128, 141 views; the 24 Dec posts are at 141, 180, 73. #seotips, #websitetips and #marketingtips stay the strongest core.
+- What did not: #smallbusinesstips stayed weak (median 2 over 5 posts, including a 141-view post but also 0/0/2). #googlemaps stayed at 0. No blue tags yet because the channel median rose to 49.5.
+- Analytics lag: the Overview chart goes up to 23 Dec (227 views that day), while the Posts list already shows 24-25 Dec posts, so the chart and the post table cover slightly different windows.
 
 ## Tables
 - Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
