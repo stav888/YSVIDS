@@ -17,7 +17,7 @@ d = ImageDraw.Draw(bg)
 
 # badge at top (kept below TikTok's top overlay)
 if spec.get("badge"):
-    E.tag(d, 540, 250, spec["badge"], (30, 30, 30), size=38)
+    E.tag(d, 540, spec.get("badge_y", 250), spec["badge"], (30, 30, 30), size=38)
 
 # headline lines, centred, auto-fit to 960 px
 y = 360
@@ -48,7 +48,7 @@ cx = spec.get("char_x", 300)
 E.draw_char(d, cx, E.GROUND, {"mood": spec.get("mood", "happy"), "aL": spec.get("aL", 20), "aR": spec.get("aR", 150)}, scale=1.4)
 if spec.get("label"):
     col = {"red": E.RED, "green": E.GRN, "blue": E.BLU}[spec.get("label_col", "green")]
-    E.tag(d, spec.get("label_x", 720), spec.get("label_y", 1000), spec["label"], col, size=44)
+    E.tag(d, spec.get("label_x", 720), spec.get("label_y", 1000), spec["label"], col, size=spec.get("label_size", 44))
 
 # footer in the ground area, above TikTok's bottom overlay
 if spec.get("footer"):
