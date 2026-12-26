@@ -53,48 +53,51 @@ The browser path and version are set at the top of `render.js`; change them to m
 
 ## Views per day: this week vs last week
 
-Source: TikTok Studio analytics, "video views", read 2026-12-25 (data goes up to 23 Dec; 24 Dec not yet in the chart). This week = Wed 17 - Tue 23 Dec, last week = Wed 10 - Tue 16 Dec. The account opened on 17 Dec, so earlier days are 0.
+Source: TikTok Studio analytics, "video views", read 2026-12-26 (data goes up to 24 Dec; 25-26 Dec not yet in the chart). This week = Fri 18 - Thu 24 Dec, last week = Fri 11 - Thu 17 Dec. The account opened on 17 Dec, so earlier days are 0.
 
 ```mermaid
 xychart-beta
     title "Video views per day (learnx4770)"
-    x-axis [Wed, Thu, Fri, Sat, Sun, Mon, Tue]
-    y-axis "Views" 0 --> 230
-    line [0, 0, 0, 0, 1, 7, 219]
+    x-axis [Fri, Sat, Sun, Mon, Tue, Wed, Thu]
+    y-axis "Views" 0 --> 600
+    line [0, 0, 0, 1, 7, 219, 565]
     line [0, 0, 0, 0, 0, 0, 0]
 ```
 
-Line 1 = this week (17-23 Dec), line 2 = last week (10-16 Dec).
+Line 1 = this week (18-24 Dec), line 2 = last week (11-17 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
-| Tue | 219 (23 Dec) | 0 (16 Dec) |
-| Mon | 7 (22 Dec) | 0 (15 Dec) |
-| Sun | 1 (21 Dec) | 0 (14 Dec) |
-| Sat | 0 (20 Dec) | 0 (13 Dec) |
-| Fri | 0 (19 Dec) | 0 (12 Dec) |
-| Thu | 0 (18 Dec) | 0 (11 Dec) |
-| Wed | 0 (17 Dec) | 0 (10 Dec) |
-| **Total** | **227** | **0** |
+| Thu | 565 (24 Dec) | 0 (17 Dec) |
+| Wed | 219 (23 Dec) | 0 (16 Dec) |
+| Tue | 7 (22 Dec) | 0 (15 Dec) |
+| Mon | 1 (21 Dec) | 0 (14 Dec) |
+| Sun | 0 (20 Dec) | 0 (13 Dec) |
+| Sat | 0 (19 Dec) | 0 (12 Dec) |
+| Fri | 0 (18 Dec) | 0 (11 Dec) |
+| **Total** | **792** | **0** |
 
 ## Hashtags per post, by day
 
-🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-25: 6 posts qualified, channel median = 49.5 views, floor = 49.5 views. The 24-25 Dec posts younger than 24 h are ⬜ in their rows.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-26: 9 posts qualified, channel median = 97 views, floor = 97 views. The posts younger than 24 h are ⬜ in their rows.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12‑25 | 3 Google Maps Photo Ideas | 93 | ⬜ #seotips ⬜ #websitetips ⬜ #aiseo ⬜ #marketingtips ⬜ #googlemybusiness |
-| 12‑24 | Wrong Hours on Google? | 73 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #localbusiness |
-| 12‑24 | Missing from Google Maps? | 180 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlebusinessprofile |
-| 12‑24 | One page can answer every call you get all day. | 141 | 🟩 #seotips 🟩 #websitetips 🟥 #smallbusinesstips 🟩 #marketingtips |
-| 12‑23 | Customers now ask AI who to hire. Will it name you? | 128 | 🟩 #aiseo 🟩 #chatgpt 🟩 #seotips 🟥 #smallbusinesstips |
-| 12‑23 | Your homepage title is probably a wasted line. | 97 | 🟩 #seotips 🟩 #websitetips 🟩 #smallbusinessowner 🟩 #marketingtips |
-| 12‑23 | Google will tell you exactly what your customers ask. For free. | 2 | 🟥 #searchconsole 🟩 #seotips 🟥 #smallbusinesstips 🟩 #websitetips |
-| 12‑22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips 🟩 #marketingtips 🟥 #googlemaps |
-| 12‑22 | Your Google listing might be hiding you from customers. | 0 | 🟥 #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
+| 12‑26 | Google Trends: Compare Terms | 84 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #keywordresearch |
+| 12‑25 | Did Google Index Your Page? | 114 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlesearchconsole |
+| 12‑25 | Add Services on Google | 114 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #servicebusiness |
+| 12‑25 | 3 Google Maps Photo Ideas | 134 | 🟦 #aiseo 🟩 #seotips ⬜ #websitetips ⬜ #marketingtips 🟩 #googlemybusiness |
+| 12‑24 | Wrong Hours on Google? | 89 | 🟩 #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #localbusiness |
+| 12‑24 | Missing from Google Maps? | 204 | 🟩 #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlebusinessprofile |
+| 12‑24 | One page can answer every call you get all day. | 145 | 🟩 #seotips ⬜ #websitetips 🟥 #smallbusinesstips ⬜ #marketingtips |
+| 12‑23 | Customers now ask AI who to hire. Will it name you? | 128 | 🟦 #aiseo 🟩 #chatgpt 🟩 #seotips 🟥 #smallbusinesstips |
+| 12‑23 | Your homepage title is probably a wasted line. | 97 | 🟩 #seotips ⬜ #websitetips ⬜ #smallbusinessowner ⬜ #marketingtips |
+| 12‑23 | Google will tell you exactly what your customers ask. For free. | 2 | 🟥 #searchconsole 🟩 #seotips 🟥 #smallbusinesstips ⬜ #websitetips |
+| 12‑22 | Stop asking customers to leave a review. Do this instead. | 0 | 🟥 #googlereviews 🟥 #smallbusinesstips ⬜ #marketingtips 🟥 #googlemaps |
+| 12‑22 | Your Google listing might be hiding you from customers. | 0 | ⬜ #googlebusinessprofile 🟥 #googlemaps 🟥 #smallbusinesstips 🟥 #localseo |
 
 </details>
 
