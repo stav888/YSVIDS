@@ -24,3 +24,13 @@ Approved and rendered on 2026-12-25. See [scripts](engine/content.json), [tags a
 | 16-services | Add Services on Google | Choose a plumbing service and put its price in the details. | [Business Profile](https://support.google.com/business/answer/9455399?hl=en) |
 | 17-index | Did Google Index Your Page? | Inspect a repairs page and read eligibility correctly. | [URL Inspection](https://support.google.com/webmasters/answer/9012289?hl=en) |
 | 18-trends | Google Trends: Compare Terms | Compare two cake searches in the same region and period. | [Compare](https://support.google.com/trends/answer/4359550?hl=en), [Relative interest](https://support.google.com/trends/answer/4365533?hl=en) |
+
+## Videos 19 to 21
+
+Produced and scheduled on 2026-12-26. See [scripts](engine/content.json), [tags and cover selection](batch-02.json) and [audience check](hashtags-and-qa.md). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified Google sources |
+|---|---|---|---|
+| 19-attributes | Add Attributes on Google | Choose Yes for Wi-Fi and outdoor seating under Amenities and save. | [Business attributes](https://support.google.com/business/answer/9049526?hl=en) |
+| 20-sitemap | Submit a Sitemap to Google | Paste sitemap.xml into Add a new sitemap, submit and read the Success status. | [Sitemaps report](https://support.google.com/webmasters/answer/7451001?hl=en) |
+| 21-posts | Post Updates on Google | Pick Update, Offer or Event, add a button and schedule or repeat the post. | [Business Profile posts](https://support.google.com/business/answer/7342169?hl=en) |

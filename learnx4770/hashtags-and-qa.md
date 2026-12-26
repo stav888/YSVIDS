@@ -1,3 +1,7 @@
+# Videos 19–21 · 2026-12-26
+
+Core tags on all three posts: #seotips, #websitetips, #marketingtips, #smallbusinessowner. The fifth tag is a test tag: #googleattributes (19), #googleseo (20, top-10 median 6,218.5 in the 25 Dec free search sample) and #googleposts (21). TikTok search triggered a slider CAPTCHA on 26 Dec, so no new search medians were collected; #googleattributes shows "1 post" in the Studio hashtag suggestion list. Do not change the core set until the 24 h check. All three covers are the 0.900 s HOOK frame from an 8-frame contact sheet, matching the Batch 02 reference look.
+
 # Videos 16–18 · 2026-12-25
 
 The first ten video view counts in TikTok Videos search for each hashtag were read on 25 Dec. The medians below use the displayed, sometimes rounded counts. These are search samples, not total hashtag views or a forecast.

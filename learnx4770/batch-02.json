@@ -112,5 +112,62 @@
    "https://support.google.com/trends/answer/4365533?hl=en"
   ],
   "scheduled": "2026-12-26 01:00 Asia/Jerusalem"
+ },
+ {
+  "id": "19-attributes",
+  "topic": "Business Profile attributes",
+  "title": "Add Attributes on Google",
+  "caption": "Add Attributes on Google #seotips #websitetips #marketingtips #smallbusinessowner #googleattributes",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleattributes"
+  ],
+  "source": "https://support.google.com/business/answer/9049526?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s: full title, all three demo rows and the character with eyes open and a wide smile inside the 3:4 crop, example label visible; stronger than frame 0 and 0.333 s where the presenter is still settling.",
+  "style": "mint",
+  "testTag": "#googleattributes",
+  "scheduled": "2026-12-26 15:00 Asia/Jerusalem"
+ },
+ {
+  "id": "20-sitemap",
+  "topic": "Search Console Sitemaps report",
+  "title": "Submit a Sitemap to Google",
+  "caption": "Submit a Sitemap to Google #seotips #websitetips #marketingtips #smallbusinessowner #googleseo",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleseo"
+  ],
+  "source": "https://support.google.com/webmasters/answer/7451001?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s: full five-word title, Success status and Add a new sitemap rows, presenter with open smile and raised hand inside the 3:4 crop, example label visible.",
+  "style": "midnight",
+  "testTag": "#googleseo",
+  "scheduled": "2026-12-26 20:00 Asia/Jerusalem"
+ },
+ {
+  "id": "21-posts",
+  "topic": "Business Profile posts",
+  "title": "Post Updates on Google",
+  "caption": "Post Updates on Google #seotips #websitetips #marketingtips #smallbusinessowner #googleposts",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleposts"
+  ],
+  "source": "https://support.google.com/business/answer/7342169?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s: full title, Add post / Update / Offer demo rows, presenter with eyes open and raised waving hand inside the 3:4 crop, example label visible.",
+  "style": "apricot",
+  "testTag": "#googleposts",
+  "scheduled": "2026-12-27 01:00 Asia/Jerusalem"
  }
 ]

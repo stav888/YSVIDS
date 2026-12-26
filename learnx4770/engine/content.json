@@ -1614,5 +1614,588 @@
     }
    }
   ]
+ },
+ {
+  "id": "19-attributes",
+  "topic": "Business Profile attributes",
+  "source": [
+   "https://support.google.com/business/answer/9049526?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Add Attributes on Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Maple Street Cafe",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Amenities",
+       "blue"
+      ],
+      [
+       "row",
+       "Wi-Fi",
+       "Yes",
+       "hi"
+      ],
+      [
+       "row",
+       "Outdoor seating",
+       "Yes",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Your profile can answer questions|before anyone *calls.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Attributes",
+     "items": [
+      [
+       "text",
+       "Details customers look for",
+       "blue"
+      ],
+      [
+       "row",
+       "Wi-Fi",
+       "Yes",
+       "hi"
+      ],
+      [
+       "row",
+       "Outdoor seating",
+       "Yes",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open your *Business Profile.*|Select *Edit profile,*|then *More.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit profile",
+     "items": [
+      [
+       "text",
+       "Edit profile  ›  More",
+       "blue"
+      ],
+      [
+       "row",
+       "Amenities",
+       "Edit",
+       "hi"
+      ],
+      [
+       "row",
+       "Payments",
+       "Edit",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Pick a category,|like *Amenities*|or *Payments.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Attribute categories",
+     "items": [
+      [
+       "row",
+       "Amenities",
+       "Edit",
+       "hi"
+      ],
+      [
+       "row",
+       "Payments",
+       "Edit",
+       ""
+      ],
+      [
+       "row",
+       "Accessibility",
+       "Edit",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Tap *Yes* or *No*|next to each one,|then *Save.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Amenities",
+     "items": [
+      [
+       "field",
+       "Wi-Fi",
+       "Yes",
+       "hi"
+      ],
+      [
+       "field",
+       "Outdoor seating",
+       "Yes",
+       "hi"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google says certain attributes|can help you show up|in *those* searches.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Search with attributes",
+     "items": [
+      [
+       "text",
+       "cafe with Wi-Fi",
+       "blue"
+      ],
+      [
+       "row",
+       "Wi-Fi",
+       "Yes",
+       "ok"
+      ],
+      [
+       "row",
+       "On Search & Maps",
+       "✓",
+       "ok"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Only mark what is *true.*|Options vary by category|and *country.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Before you save",
+     "items": [
+      [
+       "text",
+       "Only mark what's true",
+       "blue"
+      ],
+      [
+       "row",
+       "Availability",
+       "Varies by category",
+       ""
+      ],
+      [
+       "text",
+       "Edits may take time",
+       "ok"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "20-sitemap",
+  "topic": "Search Console Sitemaps report",
+  "source": [
+   "https://support.google.com/webmasters/answer/7451001?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Submit a Sitemap to Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Sitemaps",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "head",
+       "Sitemap URL",
+       "Status"
+      ],
+      [
+       "row",
+       "oak.example/sitemap.xml",
+       "Success",
+       "ok"
+      ],
+      [
+       "text",
+       "Add a new sitemap",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "New pages on your site?|Tell Google where to *find* them.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Sitemaps report",
+     "items": [
+      [
+       "text",
+       "Where to find your pages",
+       "blue"
+      ],
+      [
+       "row",
+       "Add a new sitemap",
+       "Paste URL",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "A *sitemap* lists your pages.|Many hosts make one,|and you only share its *URL.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "What is a sitemap?",
+     "items": [
+      [
+       "text",
+       "sitemap.xml",
+       "blue"
+      ],
+      [
+       "row",
+       "Lists page URLs",
+       "Yes",
+       ""
+      ],
+      [
+       "row",
+       "No file upload",
+       "Share address",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In *Search Console,*|open *Sitemaps.*|Paste the URL,|then click *Submit.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Add a new sitemap",
+     "items": [
+      [
+       "field",
+       "Sitemap URL",
+       "oak.example/sitemap.xml",
+       "hi"
+      ],
+      [
+       "btn",
+       "Submit"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check *Status* in the report.|*Success* means Google read the file.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Sitemaps",
+     "items": [
+      [
+       "head",
+       "Sitemap",
+       "Status"
+      ],
+      [
+       "row",
+       "oak.example/sitemap.xml",
+       "Success",
+       "ok"
+      ],
+      [
+       "text",
+       "Discovered pages: 14",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "*Success* doesn't promise|every page gets *indexed.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Read the status",
+     "items": [
+      [
+       "row",
+       "File read",
+       "Success",
+       "ok"
+      ],
+      [
+       "text",
+       "Not every URL is guaranteed",
+       "bad"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "21-posts",
+  "topic": "Business Profile posts",
+  "source": [
+   "https://support.google.com/business/answer/7342169?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Post Updates on Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Maple Street Cafe",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Add post",
+       "blue"
+      ],
+      [
+       "row",
+       "Update",
+       "Share news",
+       "hi"
+      ],
+      [
+       "row",
+       "Offer",
+       "With dates",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Your Google profile|isn't just a *listing.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Updates",
+     "items": [
+      [
+       "text",
+       "Share news & offers",
+       "blue"
+      ],
+      [
+       "row",
+       "Where shown",
+       "Search & Maps",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open your *Business Profile,|go to *Posts,|then *Add post.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Posts",
+     "items": [
+      [
+       "text",
+       "Posts  ›  Add post",
+       "blue"
+      ],
+      [
+       "row",
+       "Update",
+       "Share info",
+       "hi"
+      ],
+      [
+       "row",
+       "Offer / Event",
+       "With dates",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Choose *Update,* *Offer,*|or *Event.*|Each asks for *different* details.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Select post type",
+     "items": [
+      [
+       "row",
+       "Update",
+       "Description & photo",
+       "hi"
+      ],
+      [
+       "row",
+       "Offer",
+       "Title & dates",
+       ""
+      ],
+      [
+       "row",
+       "Event",
+       "Start & end dates",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Write a *short* update|and add a *button*|for the right action.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "New update",
+     "items": [
+      [
+       "field",
+       "Description",
+       "Fresh bread Saturdays",
+       "hi"
+      ],
+      [
+       "row",
+       "Button",
+       "Learn more",
+       ""
+      ],
+      [
+       "btn",
+       "Post"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "You can *schedule* a post|or set it to *repeat.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Post options",
+     "items": [
+      [
+       "field",
+       "Schedule this post",
+       "On",
+       "hi"
+      ],
+      [
+       "row",
+       "Repeats",
+       "Weekly",
+       ""
+      ],
+      [
+       "btn",
+       "Post"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google reviews posts|before they go *live.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Post status",
+     "items": [
+      [
+       "row",
+       "Live",
+       "Shows on Search & Maps",
+       "ok"
+      ],
+      [
+       "row",
+       "Pending",
+       "Not shown yet",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]
