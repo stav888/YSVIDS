@@ -25,3 +25,29 @@ Use each row as that day's video. Check topics-log.md first; swap a row from sea
 | 2026-12-26 | 1 | consumer psychology that boosts sales | 1.86M | Too many choices kill the sale. | show two or three options and recommend one |
 | 2026-12-26 | 2 | sales persuasion and negotiation skills | 275K +640% | Repeat their last three words. | mirroring keeps the buyer talking |
 | 2026-12-26 | 3 | best budgeting setup for beginners | 1.71M +151% | Your budget needs only three numbers. | needs, savings, fun |
+
+# Week plan 2026-12-27 to 2027-01-02 (English only, refreshed from Creator Search Insights 2026-12-27)
+
+| Date | Video | Search phrase | Popularity | Hook | Idea |
+|---|---|---|---|---|---|
+| 2026-12-27 | 1 | how to ask for a raise professionally | 192K +147.8% | Don't ask for a raise. Show a receipt. | bring three numbers, compare with market, ask for an exact figure and a review date |
+| 2026-12-27 | 2 | Setting personal financial goals (gap) | 266K +334.5% | $5,000 in ten months is $125 a week. | reverse-engineer the goal into one weekly automatic transfer |
+| 2026-12-27 | 3 | high ticket closing | 206K +57.6% | Big deals don't need a bigger pitch. | shrink the first step so the buyer's risk feels small |
+| 2026-12-28 | 1 | sales closing techniques | 172K +73.6% | Stop asking if they are ready. | offer a choice of start date instead of a yes or no question |
+| 2026-12-28 | 2 | Simple sales tactics for shops | 2.26M | Your best salesperson is one question. | ask what brought them in before you show the product |
+| 2026-12-28 | 3 | Beginner guide to saving money wisely | 5.77M +73.2% | Your first $1,000 comes from one bill. | cut one recurring bill before cutting small joys |
+| 2026-12-29 | 1 | customer conversations that close sales | 1.01M +41.5% | Ask what happens if they do nothing. | make the cost of delay concrete before pitching |
+| 2026-12-29 | 2 | how to answer customer doubts fast | 547K | Agree first. Then show one proof. | validate the doubt, then answer with one specific example |
+| 2026-12-29 | 3 | Money mindset shifts for independence | 19.6M | Stop buying things to look successful. | buy assets before appearances |
+| 2026-12-30 | 1 | Calls (gap) | 150K +82.0% | The call you avoid is the deal you lose. | ten minutes of calls before email every morning |
+| 2026-12-30 | 2 | money goals while paying off debt | 766K +174% | Save a tiny buffer before the last card. | a small cash buffer stops the next emergency going on a card |
+| 2026-12-30 | 3 | how to start marketing (gap) | 43.7K +1000% | One clear message beats ten channels. | say who you help and what changes, then repeat it |
+| 2026-12-31 | 1 | Sales skills that boost income | 164K | Learn one objection a week. | rehearse one real objection with a partner until it flows |
+| 2026-12-31 | 2 | makemoneyonlineforbeginners (gap) | 78.3K +575.0% | Your first sale is not a website. | sell one known skill to one person this week |
+| 2026-12-31 | 3 | Personal finance | 196K +60.3% | Know your number, not your balance. | track fixed monthly costs, not just the account balance |
+| 2027-01-01 | 1 | internal promotion salary negotiation | 204K +35.4% | Don't wait for review season. | pitch the role you already do before the title exists |
+| 2027-01-01 | 2 | saving money hacks | 170K | Rename your savings account. | make the transfer automatic and give it a visible purpose |
+| 2027-01-01 | 3 | Ways to earn additional income (gap) | 183K | Turn one skill into one small service. | package what you already do into a fixed offer |
+| 2027-01-02 | 1 | how high ticket sales really work | 1.93M | The price is not the problem. The risk is. | prove the first step is reversible before quoting |
+| 2027-01-02 | 2 | financially independent (gap) | 133K | Freedom has a monthly number. | calculate the monthly baseline and the gap to it |
+| 2027-01-02 | 3 | online businesses (gap) | 45.1K +71.5% | Sell before you build. | get one paying customer before the store is ready |
