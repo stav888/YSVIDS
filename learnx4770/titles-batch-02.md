@@ -34,3 +34,13 @@ Produced and scheduled on 2026-12-26. See [scripts](engine/content.json), [tags 
 | 19-attributes | Add Attributes on Google | Choose Yes for Wi-Fi and outdoor seating under Amenities and save. | [Business attributes](https://support.google.com/business/answer/9049526?hl=en) |
 | 20-sitemap | Submit a Sitemap to Google | Paste sitemap.xml into Add a new sitemap, submit and read the Success status. | [Sitemaps report](https://support.google.com/webmasters/answer/7451001?hl=en) |
 | 21-posts | Post Updates on Google | Pick Update, Offer or Event, add a button and schedule or repeat the post. | [Business Profile posts](https://support.google.com/business/answer/7342169?hl=en) |
+
+## Videos 22 to 24
+
+Produced and scheduled on 2026-12-27. See [scripts](engine/content.json), [tags and cover selection](batch-02.json) and [audience check](hashtags-and-qa.md). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified Google sources |
+|---|---|---|---|
+| 22-areas | Add Service Areas on Google | Hide the storefront address, then add cities or postal codes under Service area and save. | [Service areas](https://support.google.com/business/answer/9157481?hl=en), [Business address](https://support.google.com/business/answer/2853879?hl=en) |
+| 23-vitals | Check Google Core Web Vitals | Open Core Web Vitals in Search Console, choose Mobile or Desktop, and read Poor, Need improvement and Good groups. | [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520?hl=en) |
+| 24-products | Add Products on Google | Open Edit products in Business Profile, fill out the form, add a product image and click Publish. | [Product editor](https://support.google.com/business/answer/9124203?hl=en) |

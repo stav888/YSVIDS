@@ -169,5 +169,65 @@
   "style": "apricot",
   "testTag": "#googleposts",
   "scheduled": "2026-12-27 01:00 Asia/Jerusalem"
+ },
+ {
+  "id": "22-areas",
+  "topic": "Business Profile service areas",
+  "title": "Add Service Areas on Google",
+  "caption": "Add Service Areas on Google #seotips #websitetips #marketingtips #smallbusinessowner #serviceareabusiness",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#serviceareabusiness"
+  ],
+  "source": "https://support.google.com/business/answer/9157481?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s from an 8-frame sheet: full two-line title, Edit profile > Location and Service area / Show address rows, Example data label, and the Mint presenter with eyes open and a wide smile plus raised hand inside the 3:4 crop; clearer smile than frames 0 and 0.333 s.",
+  "style": "mint",
+  "voice": "en-US-EmmaNeural",
+  "testTag": "#serviceareabusiness",
+  "scheduled": "2026-12-27 15:00 Asia/Jerusalem"
+ },
+ {
+  "id": "23-vitals",
+  "topic": "Search Console Core Web Vitals report",
+  "title": "Check Google Core Web Vitals",
+  "caption": "Check Google Core Web Vitals #seotips #websitetips #marketingtips #smallbusinessowner #seoperformance",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#seoperformance"
+  ],
+  "source": "https://support.google.com/webmasters/answer/9205520?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s from an 8-frame sheet: full two-line title, Mobile/Desktop and Poor/Need improvement/Good + LCP/INP/CLS rows, Example data label, and the Midnight presenter with eyes open, wide smile and raised hand inside the 3:4 crop.",
+  "style": "midnight",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#seoperformance",
+  "scheduled": "2026-12-27 20:00 Asia/Jerusalem"
+ },
+ {
+  "id": "24-products",
+  "topic": "Business Profile product editor",
+  "title": "Add Products on Google",
+  "caption": "Add Products on Google #seotips #websitetips #marketingtips #smallbusinessowner #googleproducts",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleproducts"
+  ],
+  "source": "https://support.google.com/business/answer/9124203?hl=en",
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame at 0.900 s from an 8-frame sheet: full two-line title, Edit products and Ceramic mug / $18.00 rows, Example data label, and the Apricot presenter with eyes open, open smile and raised hand inside the 3:4 crop.",
+  "style": "apricot",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#googleproducts",
+  "scheduled": "2026-12-28 01:00 Asia/Jerusalem"
  }
 ]

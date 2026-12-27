@@ -2197,5 +2197,616 @@
     }
    }
   ]
+ },
+ {
+  "id": "22-areas",
+  "topic": "Business Profile service areas",
+  "source": [
+   "https://support.google.com/business/answer/9157481?hl=en",
+   "https://support.google.com/business/answer/2853879?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Add Service Areas on Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Maple Street Plumbing",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Edit profile  ›  Location",
+       "blue"
+      ],
+      [
+       "row",
+       "Service area",
+       "2 cities",
+       "hi"
+      ],
+      [
+       "row",
+       "Show address",
+       "Off",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Work from customers|not a *storefront?*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Business location",
+     "items": [
+      [
+       "field",
+       "Show business address",
+       "Off",
+       "hi"
+      ],
+      [
+       "text",
+       "Service area shown instead",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open your *Business Profile,|tap *Edit profile,|then *Location.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit profile",
+     "items": [
+      [
+       "link",
+       "Location  ›  Edit",
+       ""
+      ],
+      [
+       "row",
+       "Business location",
+       "Hidden",
+       ""
+      ],
+      [
+       "row",
+       "Service area",
+       "Edit",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Next to *Service area,|tap *Edit* and|add the *cities* you serve.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Service area",
+     "items": [
+      [
+       "field",
+       "Enter a city or postal code",
+       "Austin, TX",
+       "hi"
+      ],
+      [
+       "text",
+       "Up to 20 service areas",
+       "blue"
+      ],
+      [
+       "btn",
+       "Save"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use *cities* or *postal codes,|not a *radius* around your shop.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Service area rules",
+     "items": [
+      [
+       "row",
+       "Up to 20 areas",
+       "Cities or ZIPs",
+       "hi"
+      ],
+      [
+       "row",
+       "Radius distance",
+       "Not available",
+       "bad"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Tap *Save.*|If approved, changes|can take up to *forty-eight hours* to show.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Save service area",
+     "items": [
+      [
+       "btn",
+       "Save"
+      ],
+      [
+       "row",
+       "If approved",
+       "Up to 48 hours",
+       "hi"
+      ],
+      [
+       "text",
+       "Edits may take time to appear",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Be *accurate:*|only list areas you|really *serve.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Check before saving",
+     "items": [
+      [
+       "row",
+       "List only real areas",
+       "Yes",
+       "ok"
+      ],
+      [
+       "text",
+       "Be as specific as possible",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "23-vitals",
+  "topic": "Search Console Core Web Vitals report",
+  "source": [
+   "https://support.google.com/webmasters/answer/9205520?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Check Google Core Web Vitals",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Core Web Vitals",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Mobile  ·  Desktop",
+       "blue"
+      ],
+      [
+       "row",
+       "Poor · Need improvement",
+       "Status groups",
+       "hi"
+      ],
+      [
+       "row",
+       "LCP · INP · CLS",
+       "3 metrics",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Is your *page slow|for *real* visitors?",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Core Web Vitals report",
+     "items": [
+      [
+       "text",
+       "Real-world field data",
+       "blue"
+      ],
+      [
+       "row",
+       "Based on",
+       "Actual user visits",
+       "hi"
+      ],
+      [
+       "row",
+       "Data window",
+       "28 days",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In *Search Console,|open *Core Web Vitals*|and click *Open report.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Choose a platform",
+     "items": [
+      [
+       "field",
+       "Platform",
+       "Mobile",
+       "hi"
+      ],
+      [
+       "btn",
+       "Open report"
+      ],
+      [
+       "text",
+       "Mobile or Desktop",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Read *Poor,* *Need improvement,|and *Good* URL groups.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Status groups",
+     "items": [
+      [
+       "head",
+       "Status",
+       "What it means"
+      ],
+      [
+       "row",
+       "Poor",
+       "Fix first",
+       "bad"
+      ],
+      [
+       "row",
+       "Need improvement",
+       "Check next",
+       "hi"
+      ],
+      [
+       "row",
+       "Good",
+       "Passing",
+       "ok"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Three metrics: *LCP, INP,|and *CLS.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "What they measure",
+     "items": [
+      [
+       "row",
+       "LCP",
+       "Loading",
+       "hi"
+      ],
+      [
+       "row",
+       "INP",
+       "Responsiveness",
+       ""
+      ],
+      [
+       "row",
+       "CLS",
+       "Layout shift",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "See *No data available?*|A new site may|need more *visits.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "No data available",
+     "items": [
+      [
+       "row",
+       "New property",
+       "Not enough data",
+       "hi"
+      ],
+      [
+       "text",
+       "Try PageSpeed Insights for one URL",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Start with *Poor* rows,|then share the list|with your *web builder.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Fix issues",
+     "items": [
+      [
+       "text",
+       "Prioritize Poor first",
+       "blue"
+      ],
+      [
+       "row",
+       "Then",
+       "Need improvement",
+       "hi"
+      ],
+      [
+       "row",
+       "Share",
+       "Example URLs",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "24-products",
+  "topic": "Business Profile product editor",
+  "source": [
+   "https://support.google.com/business/answer/9124203?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Add Products on Google",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Maple Gift Shop",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Edit products",
+       "blue"
+      ],
+      [
+       "row",
+       "Title",
+       "Ceramic mug",
+       "hi"
+      ],
+      [
+       "row",
+       "Price",
+       "$18.00",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Sell *physical goods|in a *local shop?*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Product editor",
+     "items": [
+      [
+       "text",
+       "Local store · physical goods",
+       "blue"
+      ],
+      [
+       "row",
+       "No barcode",
+       "Use editor",
+       "hi"
+      ],
+      [
+       "row",
+       "Appears on",
+       "Google Search",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Go to your *Business Profile|and click *Edit products.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit products",
+     "items": [
+      [
+       "text",
+       "Business Profile",
+       "blue"
+      ],
+      [
+       "btn",
+       "Edit products"
+      ],
+      [
+       "text",
+       "Linked account: Merchant Center",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Fill out the *form|and add a *product image.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Product form",
+     "items": [
+      [
+       "field",
+       "Product details",
+       "Fill out the fields",
+       "hi"
+      ],
+      [
+       "text",
+       "Upload a product image",
+       "blue"
+      ],
+      [
+       "btn",
+       "Publish"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click *Publish* to|submit the product.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Submit",
+     "items": [
+      [
+       "btn",
+       "Publish"
+      ],
+      [
+       "text",
+       "Items appear on Google Search",
+       "blue"
+      ],
+      [
+       "row",
+       "Edit later",
+       "Edit Products",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep it *accurate:* products|must follow *Google's policy.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Policy",
+     "items": [
+      [
+       "row",
+       "Shopping ads policy",
+       "Required",
+       "hi"
+      ],
+      [
+       "text",
+       "Violations can remove uploads",
+       "bad"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Need to fix or remove one?|Open *Edit Products,|pick the item.",
+    "card": {
+     "type": "ui",
+     "app": "Google Business Profile",
+     "title": "Edit or remove",
+     "items": [
+      [
+       "link",
+       "Edit Products  ›  Select item",
+       ""
+      ],
+      [
+       "row",
+       "Update",
+       "Edit fields, Publish",
+       "hi"
+      ],
+      [
+       "row",
+       "Remove",
+       "Menu  ›  Delete",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]
