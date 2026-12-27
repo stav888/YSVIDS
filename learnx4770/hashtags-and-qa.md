@@ -1,5 +1,7 @@
 # Videos 22–24 · 2026-12-27
 
+Produced with the engine synced at 11:00, before the six-presenter rotation from video 22 landed in commit bed1aa0: 22 mint/Emma, 23 midnight/Andrew, 24 apricot/Andrew, each voice matched to its presenter. Future runs use [presenters.json](engine/presenters.json). Scheduled posts stay unchanged.
+
 Core tags stay #seotips, #websitetips, #marketingtips, #smallbusinessowner. Free TikTok search top-10 view medians measured 2026-12-27: #serviceareabusiness 12,100, #seoperformance 5,258, #googleproducts 11,165 (each used as the 5th test tag); also measured #seotools 12,100 and #websitespeed 472 for reference. #corewebvitals had a top-10 median of 16 and was not used. All three covers are the 0.900 s HOOK frame from an 8-frame contact sheet viewed at profile-grid 3:4 with sound off.
 
 # Videos 19–21 · 2026-12-26
