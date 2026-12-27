@@ -6,9 +6,7 @@ if(!['sheet','full','preview'].includes(mode)||!/^\d+-[a-z0-9-]+$/i.test(ID))thr
 const preview=mode==='preview', motion=mode==='full'||preview;
 const B=path.join(__dirname,'build',ID,preview?'preview':'');
 const T=JSON.parse(fs.readFileSync(path.join(B,'timing.json'))),FPS=30;
-if(parseInt(ID,10)>=16&&!T.style)throw Error('Sync audio.py from the repo and rebuild timing and music for '+ID);
-if(!preview && T.style==='mint' && T.voice!=='en-US-EmmaNeural')
- throw Error('Mint needs Emma. Sync audio.py and regenerate audio and timings for '+ID);
+require('./check-presenter.cjs')(ID,T,preview);
 const {chromium}=require('playwright-core');
 (async()=>{const t0=Date.now(),dir=path.join(B,mode);fs.rmSync(dir,{recursive:true,force:true});fs.mkdirSync(dir,{recursive:true});
  const jobs=motion?[...Array(Math.ceil(T.dur*FPS)).keys()].map(i=>[i,i/FPS]):Array.from({length:24},(_,i)=>[i,i===0?0:.6+i*(T.dur-1)/24]);

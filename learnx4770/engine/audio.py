@@ -33,18 +33,19 @@ async def say1(i, text):
     return np.frombuffer(raw, np.float32).copy(), words
 
 # The resolved visual style determines the presenter, even on manual overrides.
-styles = ("mint", "midnight", "apricot")
+cast = json.loads((D / "presenters.json").read_text(encoding="utf-8"))
 number = int(VID.split("-")[0])
-style = CONT.get("style", styles[(number - 16) % len(styles)] if number >= 16 else "classic")
-presenter_voices = {
-    "mint": "en-US-EmmaNeural",
-    "midnight": "en-US-AndrewNeural",
-    "apricot": "en-US-AndrewNeural",
-    "classic": "en-US-AndrewNeural",
-}
-if style not in presenter_voices:
+if number >= 22:
+    default = cast["rotation"][(number - 22) % len(cast["rotation"])]
+elif number >= 16:
+    default = cast["legacy"][(number - 16) % len(cast["legacy"])]
+else:
+    default = "classic"
+style = CONT.get("style", default)
+if style not in cast["styles"]:
     raise ValueError("Unknown LearnX style: " + style)
-VOICE = presenter_voices[style]
+VOICE = cast["styles"][style]["voice"]
+SCORE = cast["styles"][style]["music"]
 
 
 def classic(n):
@@ -164,7 +165,7 @@ async def main():
     hop = SR//100
     env = np.sqrt(np.array([np.mean(v[i:i+hop*3]**2) for i in range(0, n, hop)]))
     env = np.clip(env/np.percentile(env[env>.01], 88), 0, 1)
-    m = music(n, style)
+    m = music(n, SCORE)
     duck = np.convolve(np.repeat(env, hop)[:n] if len(env)*hop>=n else np.pad(np.repeat(env,hop),(0,n-len(env)*hop)), np.ones(4800)/4800, "same")
     mix = v + m*(1-.45*np.clip(duck,0,1))
     def pop(at, f=620, g=.16):
@@ -197,6 +198,6 @@ if __name__ == "__main__":
         import wave
         with wave.open(str(target/"bed.wav"), "wb") as wav:
             wav.setparams((1, 2, SR, 0, "NONE", ""))
-            wav.writeframes((music(4*SR, style)*32767).clip(-32767,32767).astype("<i2").tobytes())
+            wav.writeframes((music(4*SR, SCORE)*32767).clip(-32767,32767).astype("<i2").tobytes())
     else:
         asyncio.run(main())

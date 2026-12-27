@@ -13,7 +13,7 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 
 ## Video style
 - 9:16, English voice, on-screen words appear as they are spoken.
-- The [presenter rotation](RULES.md#rotation-from-video-16) pairs the female Mint host with Emma and the other current hosts with Andrew.
+- The [six presenters](RULES.md#rotation-from-video-16) alternate from video 22. Coral, Iris and Mint use Ava, Jenny and Emma respectively. Cobalt uses Guy. Midnight and Apricot use Andrew.
 - Each video shows one tool as a drawn demo screen (Google Business Profile, Search Console, Analytics and so on), labelled as an example.
 - Made-up businesses and numbers only, and no promised results.
 
@@ -26,6 +26,8 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 | Path | What it is |
 |---|---|
 | `engine/content.json` | each video's spoken lines and screen cards |
+| `engine/presenters.json` | presenter rotation, voices and background music choices |
+| `engine/check-presenter.cjs` | checks the script against the chosen presenter and voice before export |
 | `engine/audio.py` | voice (Edge TTS), word timings, generated music and sound effects |
 | `engine/anim.html` | the drawing and animation |
 | `engine/render.js` | sample frame sheet or full MP4 |

@@ -1,0 +1,13 @@
+{
+  "rotation": ["coral", "cobalt", "iris", "midnight", "mint", "apricot"],
+  "legacy": ["mint", "midnight", "apricot"],
+  "styles": {
+    "coral":    {"voice": "en-US-AvaNeural",    "music": "midnight"},
+    "cobalt":   {"voice": "en-US-GuyNeural",    "music": "mint"},
+    "iris":     {"voice": "en-US-JennyNeural",  "music": "apricot"},
+    "midnight": {"voice": "en-US-AndrewNeural", "music": "midnight"},
+    "mint":     {"voice": "en-US-EmmaNeural",   "music": "mint"},
+    "apricot":  {"voice": "en-US-AndrewNeural", "music": "apricot"},
+    "classic":  {"voice": "en-US-AndrewNeural", "music": "classic"}
+  }
+}

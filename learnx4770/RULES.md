@@ -15,17 +15,22 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Leave published and scheduled videos unchanged.
 
 ## Rotation from video 16
-- **Sync all four engine files** before production, including `audio.py` alongside `content.json`, `anim.html` and `render.js`. Rebuild timing and audio before rendering. Do this even when a saved routine lists only three files.
+- **Sync the engine before production.** Copy `presenters.json`, `check-presenter.cjs`, `audio.py`, `content.json`, `anim.html` and `render.js` together. For SVG export also copy `render-svg.cjs`. Rebuild timing and audio before rendering. Do this even when a saved routine lists only three files.
 - Use consecutive numeric IDs. Start with a `ui` card, `cover: true`, 4–5 English words before the first pipe, and at most three short demo rows. Keep the example label. Optional `card.icon` values are `check`, `lens` or `graph` when relevant.
 - The number selects the presenter and score. A top-level `style` override changes the presenter, voice and music together. Check the previous post before choosing it. The music dips under speech.
-- Use a female voice whenever a woman presents. Mint uses Emma (`en-US-EmmaNeural`). Midnight, Apricot and Classic keep Andrew (`en-US-AndrewNeural`). Assign a voice explicitly when adding a presenter. If synthesis fails, retry with the same voice.
+- Use a female voice whenever a woman presents. Set the voice and music in [presenters.json](engine/presenters.json). Both exporters reject a mismatch between the script, presenter and voice. If synthesis fails, retry with the same voice.
 - After changing the presenter, rerun `python audio.py <id>` to rebuild the mix, captions and mouth timing. Check `style` and `voice` in `build/<id>/timing.json` and listen to the opening of the final MP4 with the presenter on screen. Cover previews have no narration.
 
-| IDs | Style | Presenter and cover | Music |
-|---|---|---|---|
-| 16, 19, … | mint | High bun, green highlight | Wood percussion, 108 BPM |
-| 17, 20, … | midnight | Blue cap, left side, dark background | Soft keys, 82 BPM |
-| 18, 21, … | apricot | Original host, violet banner | Plucked notes, 122 BPM |
+The six-video cycle starts at 22. Earlier defaults stay unchanged. IDs 16 and 19 use Mint, 17 and 20 use Midnight, 18 and 21 use Apricot. Earlier videos use Classic with Andrew.
+
+| IDs | Style | Presenter and cover | Voice | Music |
+|---|---|---|---|---|
+| 22, 28, … | coral | Copper bob, hair clips, peach cover | Ava | Soft keys, 82 BPM |
+| 23, 29, … | cobalt | Silver hair, beard, square glasses, blue cover | Guy | Wood percussion, 108 BPM |
+| 24, 30, … | iris | Curls, green headband, lavender cover | Jenny | Plucked notes, 122 BPM |
+| 25, 31, … | midnight | Blue cap, left side, dark background | Andrew | Soft keys, 82 BPM |
+| 26, 32, … | mint | High bun, green highlight | Emma | Wood percussion, 108 BPM |
+| 27, 33, … | apricot | Original host, violet banner | Andrew | Plucked notes, 122 BPM |
 
 - Headline starts at 62 px on a 540 px canvas (previously 46). The fit check stops below 52 px. Shorten the title if it fails. Check the centre 3:4 crop and the full 9:16 frame.
 - [Scripts 16–18](titles-batch-02.md#videos-16-to-18) were approved on 2026-12-25. See the [production log](batch-02.json). Check live Studio and the latest repo before producing or claiming a slot. Never duplicate a topic or a time another operator has taken.
