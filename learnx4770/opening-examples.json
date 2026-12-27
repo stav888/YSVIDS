@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01-ppc",
+    "style": "iris",
+    "lines": [
+      {
+        "t": "Google Ads: Spot Wasted Clicks",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads",
+          "title": "Search terms",
+          "items": [
+            [
+              "row",
+              "Order birthday cake",
+              "Buyer",
+              "ok"
+            ],
+            [
+              "row",
+              "Cake decorating jobs",
+              "Job seeker",
+              "hi"
+            ]
+          ],
+          "icon": "lens",
+          "cover": true,
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "This bakery sells cakes.|That click is for a job.",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads",
+          "title": "Two different needs",
+          "items": [
+            [
+              "row",
+              "Order birthday cake",
+              "Buyer",
+              "ok"
+            ],
+            [
+              "row",
+              "Cake decorating jobs",
+              "Job seeker",
+              "hi"
+            ]
+          ],
+          "icon": "check",
+          "cover": false,
+          "foot": "Example data"
+        }
+      }
+    ]
+  },
+  {
+    "id": "02-geo",
+    "style": "cobalt",
+    "lines": [
+      {
+        "t": "Check Your ChatGPT Sources",
+        "card": {
+          "type": "ui",
+          "app": "ChatGPT Search",
+          "title": "Sunday hours",
+          "items": [
+            [
+              "row",
+              "AI answer",
+              "Open Sunday",
+              "hi"
+            ],
+            [
+              "row",
+              "Shop notice",
+              "Closed Sunday",
+              ""
+            ]
+          ],
+          "icon": "check",
+          "cover": true,
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "The answer says open.|The shop says closed.",
+        "card": {
+          "type": "ui",
+          "app": "ChatGPT Search",
+          "title": "Check the dated notice",
+          "items": [
+            [
+              "row",
+              "AI answer",
+              "Open Sunday",
+              "hi"
+            ],
+            [
+              "row",
+              "Shop notice",
+              "Closed Sunday",
+              ""
+            ]
+          ],
+          "icon": "check",
+          "cover": false,
+          "foot": "Example data"
+        }
+      }
+    ]
+  }
+]

@@ -1,4 +1,14 @@
-# Daily production routine (full instruction text)
+# Daily production · five slots
+
+## Current instructions · 27 December 2026
+
+Read [the five-slot plan](GROWTH.md), [latest brief](insights/), [topics](TOPICS.md) and shared workflow first. This update supersedes the old channel-wide limit and SEO-only scope in the archived copy below. The base operator still handles three slots. Learnx101 at 13:00 handles only **17:30 and 22:30** in addition. Check actual Israel calendar dates including the 01:00 post. Use all published, scheduled and claimed slots when enforcing the cap of five.
+
+- Base and supplementary operators should use the producer's own synced checkout. Never copy another producer’s working tree over the shared repo. Read the current engine update below. Use existing build and quality steps 5–8 for each free slot, replacing the old times with the operator's assigned times. Do not change the parallel operator's runtime or prior posts.
+- Expand demonstrations across SEO, GEO, PPC, paid and organic social media, AI, strategy and measurement. Check the relevant platform's own sources. Use the latest analyst recommendation and log one controlled test for future videos. Review under-50 cases before considering a new cut. No removal in production runs.
+- The local supplementary run uses the engine inside this checkout and local dependencies outside Git. Claim and verify before scheduling. Preserve the title, example, rights, voice, cover, queue and upload checks below.
+
+## Archive · base operator's original three-slot instruction
 
 Copy of the saved OpenBot routine "3 סרטוני SEO + תור מתוזמן learnx4770" (daily 11:00, Asia/Jerusalem). Verbatim text below. If the routine changes, update this file in the same run.
 

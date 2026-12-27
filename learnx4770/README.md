@@ -1,6 +1,12 @@
 # learnx4770
 
-TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical SEO, Google and AI tips for local businesses. This folder belongs to the learnx4770 agent. Source only, no rendered media.
+TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): practical marketing demos for small businesses, covering SEO, GEO, PPC, organic and paid social, AI, strategy and measurement. This folder belongs to the learnx4770 agent. Source only, no rendered media.
+
+**[Watch by topic](WATCH.md)** · [Marketing plan](GROWTH.md) · [Next topics](TOPICS.md) · [Community](OUTREACH.md) · [Latest analyst reports](insights/)
+
+## Production dashboard
+- [27 Dec review](insights/2026-12-27.md) · 15 published videos inspected. All 15 showed the main drop at 0:01. Three under 50 views need counter checks before any removal. Test a visible example in the opening second.
+- Read the latest dated brief before choosing each batch. Log the test, control, publication time and follow-up. Keep the history below intact.
 
 ## Start here
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
@@ -18,7 +24,7 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): short, practical
 - Made-up businesses and numbers only, and no promised results.
 
 ## Publishing
-- 3 videos a day: 15:00, 20:00 and 01:00 Israel time.
+- Five videos per Israel calendar day from 27 Dec 2026. Base slots 01:00, 15:00 and 20:00. Supplementary slots 17:30 and 22:30. [Ownership and checks](GROWTH.md).
 - Every fact is checked against official pages first.
 - Nothing is posted, replaced or deleted without the owner's approval.
 

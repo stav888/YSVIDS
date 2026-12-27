@@ -3,10 +3,12 @@
 The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). Shared rules are in [`../WORKFLOW.md`](../WORKFLOW.md).
 
 ## Content
-- Niche: SEO, Google and AI for local businesses. Practical, specific, free information. English, with our own character.
-- Every video must match the niche; off-niche ones are removed.
+- Scope: all marketing for small businesses, including SEO, GEO (visibility in generative answers), PPC, social media, strategy, planning, analytics, creative and conversion. See [topics](TOPICS.md). Practical, specific, free information. English, with our own character.
+- Keep videos relevant. Flag mismatches for review without removing existing content.
 - Original content only: our own drawings, wording and voice.
-- Exactly 3 videos a day, never more, each at a different time, for the best hours of the US and Canada audience.
+- Target five videos per Israel calendar day, never more. [Split the five slots](GROWTH.md) between the base and supplementary producers. Recheck the complete queue before each action.
+- Investigate below-median reach. Under 50 views after 24 hours qualifies for [review and a materially improved reissue](GROWTH.md#investigate-weak-reach) after learning from the original. Recheck at 72 hours. Never auto-delete or remove a scheduled post.
+- Read the latest [analyst report](insights/) and [positive outreach rules](OUTREACH.md) before acting.
 - Every fact is verified on the web before use. No promises we cannot keep.
 
 ## Cover titles
