@@ -32,9 +32,9 @@ Rotate subjects across hours over successive batches to separate time from topic
 | 10:40 | LearnX Analyst reads both snapshots and sends the production lead a Hebrew brief. A dated English report in `insights/YYYY-MM-DD.md` reaches both operators. |
 | 11:00 | Base producer reads the latest report before choosing topics. |
 | 13:00 | Learnx101 checks and fills only the two additional slots. |
-| 16:15 | Learnx101 reviews relevant conversations and prepares individual drafts for approval. |
+| 08:15, 12:15, 16:15, 20:15, 23:15 | Learnx101 owns [community outreach](OUTREACH.md). Aim for 100 unique verified answers across posts per Israel day. Follow relevant established creators individually. Report verified totals and gaps at 23:15. |
 
-09:45, 10:40, 13:00 and 16:15 are configured on the LearnX side. The two base jobs are documented in the shared repo and managed separately. Check timestamps. Never infer a successful run from its schedule.
+09:45, 10:40, 13:00 and the five outreach sessions are configured on the LearnX side. The two base jobs are documented in the shared repo and managed separately. Check timestamps. Never infer a successful run from its schedule.
 
 ## Investigate weak reach
 

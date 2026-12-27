@@ -1,11 +1,19 @@
 # LearnX · Community and profile
 
-**Goal:** help one reader solve the next step. No engagement quota. Use the signed-in LearnX browser only and verify Edit profile at @learnx101. Stop at a human check, warning or mismatch. Never switch accounts.
+**From 27 December 2026, aim to answer 100 distinct marketing questions per Israel day across posts.** Learnx101 owns replies and follows. Other producers can suggest topics and should avoid parallel engagement. Use the signed-in LearnX browser only and verify Edit profile at @learnx101. Stop at a human check, warning, rate limit or mismatch. Never switch accounts.
+
+## Daily coverage
+
+- Work at 08:15, 12:15, 16:15, 20:15 and 23:15 in Asia/Jerusalem. Read today's verified count first. Share the remaining goal across remaining sessions. No backlog bursts. Report the gap if there are too few suitable questions or a platform restriction.
+- Check unanswered comments across LearnX posts in Studio first. Then visit active discussions on recent posts from large, established marketing educators and brands. Rotate local SEO, GEO, PPC, paid and organic social, planning and measurement. Look for detailed questions the creator has not already resolved.
+- Verify each public creator's identity, audience and recurring useful discussions before following. Confirm Following once. Skip existing follows, imitations, engagement exchanges and generic viral accounts. No mass actions or follow/unfollow cycles.
+- The scheduled routine may answer individual questions under the owner's daily instruction where permitted. For interactive drafts use the owner's review card before sending. Respect any additional approval requirements. A follow, a like, a draft, a standalone comment or a second reply to the same question contributes zero to the daily total.
 
 1. Find an actual question in a relevant TikTok clip or discussion. Rotate searches such as “Google Ads irrelevant clicks”, “ChatGPT citations small business”, “TikTok hook test”, “LinkedIn lead quality” and “local SEO service area”. Watch the whole clip, read the caption and existing replies, and check what the creator already answered.
 2. Verify a practical addition against the current platform documentation. Skip hostile or abusive threads, bait, sensitive topics, misinformation that cannot be resolved, or cases where nothing useful is missing. Do not reply to an aggressive answer. No insults, sarcasm, sales pitch, self-links, tags for reach, engagement swaps, fabricated experience or unsolicited DMs.
-3. Write in the conversation’s language. Refer to one precise detail and add one example, limitation or reproducible check. Skip if the response could fit any clip. Offer the exact destination and draft privately to the owner for review. A like should reflect a genuinely useful video. Check that it was not already liked. No automatic likes, bulk engagement or repeated replies. Review the current thread again before any approved submission. Verify once, never retry uncertain sends.
-4. Keep a private record of reviewed URLs and outcomes to avoid duplicates. Only anonymous themes and next lessons belong in a new dated file in `outreach/`. Track constructive questions and resulting lessons. Do not claim attribution for profile views or follows. The 16:15 review is research and drafts only.
+3. Write in the conversation’s language. Refer to one precise detail and add one example, limitation or reproducible check. Skip if the response could fit any clip. No automatic likes, bulk engagement or repeated replies. Recheck the account, thread and parent question before submitting. Confirm the answer appears under that question from @learnx101. Never retry uncertain sends.
+4. In OpenBot keep a unique record per action and target. Reserve the video and question ID or anonymous fingerprint before replying. Track pending, verified and uncertain separately. Only count verified unique answers by their actual Israel date. Reconcile an uncertain outcome by reading the thread.
+5. At 23:15 report verified answers out of 100, confirmed follows, meaningful follow-ups, gaps and one lesson for production. Append anonymized findings to [daily notes](outreach/). No commenter identities, drafts or credentials in Git. Do not attribute views or follower growth to a reply without evidence.
 
 ### Examples for training, never paste as templates
 
