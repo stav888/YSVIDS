@@ -8,6 +8,15 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): practical market
 - [27 Dec review](insights/2026-12-27.md) · 15 published videos inspected. All 15 showed the main drop at 0:01. Three under 50 views need counter checks before any removal. Test a visible example in the opening second.
 - Read the latest dated brief before choosing each batch. Log the test, control, publication time and follow-up. Keep the history below intact.
 
+## Upcoming supplementary posts
+
+Studio schedule in Israel time. Move each row into the published table after checking publication. The final tag is the trial.
+
+| Day | Time | Post | Tags |
+|---|---|---|---|
+| 12‑27 | 22:30 | [Search Console: No Clicks?](https://www.tiktok.com/@learnx101/video/7723943309554552072) | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlesearchconsole |
+| 12‑27 | 17:30 | [Google Trends: Where to Bid?](https://www.tiktok.com/@learnx101/video/7723941237614546184) | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #keywordresearch |
+
 ## Start here
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
 2. [`RULES.md`](RULES.md): the agent's standing rules and TikTok Studio notes.

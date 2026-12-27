@@ -229,5 +229,55 @@
   "voice": "en-US-AndrewNeural",
   "testTag": "#googleproducts",
   "scheduled": "2026-12-28 01:00 Asia/Jerusalem"
+ },
+ {
+  "id": "25-regions",
+  "topic": "Planning local ad tests with relative search interest",
+  "title": "Google Trends: Where to Bid?",
+  "caption": "Google Trends: Where to Bid? #seotips #websitetips #marketingtips #smallbusinessowner #keywordresearch",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#keywordresearch"
+  ],
+  "source": "https://support.google.com/trends/answer/4355212?hl=en",
+  "additionalSources": [
+   "https://support.google.com/trends/answer/4365533?hl=en",
+   "https://support.google.com/google-ads/answer/1722043?hl=en"
+  ],
+  "coverSecond": 1.4,
+  "coverReason": "Frame 42 of the opening. The open smile and raised hand point toward the graph. Both state scores, full headline and example label fit the 3:4 crop.",
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural",
+  "testTag": "#keywordresearch",
+  "scheduled": "2026-12-27 17:30 Asia/Jerusalem",
+  "url": "https://www.tiktok.com/@learnx101/video/7723941237614546184"
+ },
+ {
+  "id": "26-clicks",
+  "topic": "Diagnose impressions without clicks by query and page",
+  "title": "Search Console: No Clicks?",
+  "caption": "Search Console: No Clicks? #seotips #websitetips #marketingtips #smallbusinessowner #googlesearchconsole",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googlesearchconsole"
+  ],
+  "source": "https://support.google.com/webmasters/answer/17010961",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/7576553?hl=en",
+   "https://developers.google.com/search/docs/appearance/title-link"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Frame 27 of the opening. Clear gap between the hand and lens, open eyes and a broad smile. The full question, 800 impressions, zero clicks and example label fit the 3:4 crop.",
+  "style": "mint",
+  "voice": "en-US-EmmaNeural",
+  "testTag": "#googlesearchconsole",
+  "scheduled": "2026-12-27 22:30 Asia/Jerusalem",
+  "url": "https://www.tiktok.com/@learnx101/video/7723943309554552072"
  }
 ]

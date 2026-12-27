@@ -44,3 +44,12 @@ Produced and scheduled on 2026-12-27. See [scripts](engine/content.json), [tags 
 | 22-areas | Add Service Areas on Google | Hide the storefront address, then add cities or postal codes under Service area and save. | [Service areas](https://support.google.com/business/answer/9157481?hl=en), [Business address](https://support.google.com/business/answer/2853879?hl=en) |
 | 23-vitals | Check Google Core Web Vitals | Open Core Web Vitals in Search Console, choose Mobile or Desktop, and read Poor, Need improvement and Good groups. | [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520?hl=en) |
 | 24-products | Add Products on Google | Open Edit products in Business Profile, fill out the form, add a product image and click Publish. | [Product editor](https://support.google.com/business/answer/9124203?hl=en) |
+
+## Videos 25 and 26
+
+Supplementary production. See [claims](claims/) for status.
+
+| ID | Full opening title | Demonstration | Source |
+|---|---|---|---|
+| 25-regions | Google Trends: Where to Bid? | Use snow tire search shares to shortlist areas, then check delivery coverage and cost per qualified lead. | [Google Help](https://support.google.com/trends/answer/4355212?hl=en) |
+| 26-clicks | Search Console: No Clicks? | Follow the bike rental prices query to the page, then test a more specific title. | [Google Help](https://support.google.com/webmasters/answer/17010961) |

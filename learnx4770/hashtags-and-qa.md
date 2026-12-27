@@ -1,3 +1,18 @@
+# Videos 25–26 · 2026-12-27
+
+Retested the two single-observation tags in the [analyst brief](insights/2026-12-27.md). The four core tags are unchanged. Free TikTok Studio suggestions on 27 Dec showed these rounded post counts. The earlier column uses the channel’s 25 Dec sample of the first ten search results for each tag. Neither measures future reach.
+
+| Tag | Median views, 25 Dec | Posts shown, 27 Dec | Use |
+|---|---:|---:|---|
+| #seotips | 36,850 | 77.0K | Both |
+| #websitetips | 36,100 | 44.3K | Both |
+| #marketingtips | 114,700 | 1.2M | Both |
+| #smallbusinessowner | 28,900 | 9.4M | Both |
+| #keywordresearch | 1,112 | 18.6K | 25, regional ad planning |
+| #googlesearchconsole | 7,337.5 | 5.2K | 26, impressions without clicks |
+
+Used existing illustrated formats with fictional data and original engine music. Both examples appear on frame zero. To avoid consecutive Midnight presenters at 17:30 and 20:00, 25 uses Cobalt with Guy. 26 uses Mint with Emma. Reviewed both complete audio tracks and all 127 timed words, phrase sheets, eight hook candidates per video and Studio profile crops. Both exports are 1080×1920 H.264 with AAC audio at 30 fps. Music copyright and Content check lite both returned no issues before each submission. The first content check required a retry before scheduling. Verified the new rows, times, covers, five tags and Everyone audience in Studio. Check publication separately at the scheduled time.
+
 # Videos 22–24 · 2026-12-27
 
 Produced with the engine synced at 11:00, before the six-presenter rotation from video 22 landed in commit bed1aa0: 22 mint/Emma, 23 midnight/Andrew, 24 apricot/Andrew, each voice matched to its presenter. Future runs use [presenters.json](engine/presenters.json). Scheduled posts stay unchanged.

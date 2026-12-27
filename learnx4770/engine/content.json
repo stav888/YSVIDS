@@ -2808,5 +2808,389 @@
     }
    }
   ]
+ },
+ {
+  "id": "25-regions",
+  "topic": "Planning local ad tests with relative search interest",
+  "style": "cobalt",
+  "source": [
+   "https://support.google.com/trends/answer/4355212?hl=en",
+   "https://support.google.com/trends/answer/4365533?hl=en",
+   "https://support.google.com/google-ads/answer/1722043?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Google Trends: Where to Bid?",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Snow tires",
+     "cover": true,
+     "icon": "graph",
+     "items": [
+      [
+       "row",
+       "Vermont",
+       "100",
+       "hi"
+      ],
+      [
+       "row",
+       "New York",
+       "50",
+       ""
+      ],
+      [
+       "text",
+       "Regional interest",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Does Vermont have|*twice* the buyers?",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Snow tires",
+     "items": [
+      [
+       "row",
+       "Vermont",
+       "100",
+       "hi"
+      ],
+      [
+       "row",
+       "New York",
+       "50",
+       ""
+      ],
+      [
+       "text",
+       "Twice the buyers?",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Search for *snow tires*|in the United States.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Search term",
+     "items": [
+      [
+       "row",
+       "snow tires",
+       "United States",
+       "hi"
+      ],
+      [
+       "text",
+       "Past 12 months",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check *regional interest.*|Vermont scores a hundred.|New York scores fifty.",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "Regional interest",
+     "items": [
+      [
+       "row",
+       "Vermont",
+       "100",
+       "hi"
+      ],
+      [
+       "row",
+       "New York",
+       "50",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "That compares the share|of local searches.|Buyer counts are *unknown.*",
+    "card": {
+     "type": "ui",
+     "app": "Google Trends",
+     "title": "What the score means",
+     "items": [
+      [
+       "row",
+       "Search share",
+       "Higher in Vermont",
+       "hi"
+      ],
+      [
+       "row",
+       "Buyer count",
+       "Unknown",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Only ship to New York?|Skip Vermont.",
+    "card": {
+     "type": "ui",
+     "app": "Your campaign notes",
+     "title": "Ad planning",
+     "items": [
+      [
+       "row",
+       "Ship to",
+       "New York",
+       "hi"
+      ],
+      [
+       "row",
+       "Vermont",
+       "Outside area",
+       "bad"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Before moving ad spend,|compare your cost per|*qualified lead* in areas|you actually serve.",
+    "card": {
+     "type": "ui",
+     "app": "Your campaign notes",
+     "title": "Your cost per qualified lead",
+     "items": [
+      [
+       "row",
+       "Ad spend",
+       "$120",
+       ""
+      ],
+      [
+       "row",
+       "Qualified leads",
+       "6",
+       ""
+      ],
+      [
+       "row",
+       "Cost per qualified lead",
+       "$20",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "26-clicks",
+  "topic": "Diagnose impressions without clicks by query and page",
+  "style": "mint",
+  "source": [
+   "https://support.google.com/webmasters/answer/17010961",
+   "https://support.google.com/webmasters/answer/7576553?hl=en",
+   "https://developers.google.com/search/docs/appearance/title-link"
+  ],
+  "lines": [
+   {
+    "t": "Search Console: No Clicks?",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Queries",
+     "cover": true,
+     "icon": "lens",
+     "items": [
+      [
+       "text",
+       "bike rental prices",
+       "blue"
+      ],
+      [
+       "row",
+       "Impressions",
+       "800",
+       ""
+      ],
+      [
+       "row",
+       "Clicks",
+       "0",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Bike rental prices.|*Eight hundred* impressions.|Zero clicks.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Performance",
+     "items": [
+      [
+       "text",
+       "bike rental prices",
+       "blue"
+      ],
+      [
+       "row",
+       "Impressions",
+       "800",
+       ""
+      ],
+      [
+       "row",
+       "Clicks",
+       "0",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In *Performance,*|open *Queries* and filter|for that search.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Queries",
+     "items": [
+      [
+       "row",
+       "bike rental prices",
+       "0 clicks",
+       "hi"
+      ],
+      [
+       "row",
+       "bike tours",
+       "9 clicks",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Pages* to see|which page appeared.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Pages",
+     "items": [
+      [
+       "text",
+       "Query: bike rental prices",
+       "blue"
+      ],
+      [
+       "row",
+       "/rentals",
+       "800 impressions",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Our page title says|*Rentals.* The page lists|daily bike rates.",
+    "card": {
+     "type": "ui",
+     "app": "Your website",
+     "title": "Page review",
+     "items": [
+      [
+       "row",
+       "Title",
+       "Rentals",
+       ""
+      ],
+      [
+       "row",
+       "City bike",
+       "$18 per day",
+       "hi"
+      ],
+      [
+       "row",
+       "E-bike",
+       "$30 per day",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Try *Daily Bike Rental Prices*|if those rates are current.",
+    "card": {
+     "type": "ui",
+     "app": "Your website",
+     "title": "Title idea",
+     "items": [
+      [
+       "row",
+       "Before",
+       "Rentals",
+       ""
+      ],
+      [
+       "text",
+       "Daily Bike Rental Prices",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check clicks and position|again in four weeks.|Zero clicks alone|cannot tell you why.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Compare equal periods",
+     "items": [
+      [
+       "row",
+       "Clicks",
+       "0 before",
+       "hi"
+      ],
+      [
+       "row",
+       "Average position",
+       "Check again",
+       ""
+      ],
+      [
+       "text",
+       "Track the same query",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
  }
 ]
