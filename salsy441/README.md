@@ -67,38 +67,39 @@ Not in the repo: media, passwords, account emails, browser profile data.
 
 ## Views per day: this week vs last week (Salsy, @salsy441)
 
-Source: TikTok Studio analytics, "video views", read 2026-12-26 (data goes up to 24 Dec; 24 Dec only appeared in TikTok's daily count today). This week = Fri 18 - Thu 24 Dec, last week = Fri 11 - Thu 17 Dec. The channel's first views are on 9 Dec. The 13 Dec value (~1.1K) is rounded by TikTok. Update this block when new data is read.
+Source: TikTok Studio analytics, "video views", read 2026-12-27 (data goes up to 25 Dec; 26 Dec is not counted by TikTok yet). This week = Sat 19 - Fri 25 Dec, last week = Sat 12 - Fri 18 Dec. The channel's first views are on 9 Dec. The 13 Dec value (~1.1K) is rounded by TikTok. Update this block when new data is read.
 
 ```mermaid
 xychart-beta
     title "Video views per day (Salsy)"
-    x-axis [Fri, Sat, Sun, Mon, Tue, Wed, Thu]
+    x-axis [Sat, Sun, Mon, Tue, Wed, Thu, Fri]
     y-axis "Views" 0 --> 1200
-    line [425, 393, 369, 593, 623, 680, 278]
-    line [525, 853, 1100, 401, 674, 689, 441]
+    line [393, 369, 593, 623, 680, 278, 592]
+    line [853, 1100, 401, 674, 689, 441, 425]
 ```
-Tables list the newest day first (DESC); charts run left to right in time. Line 1 = this week (18-24 Dec), line 2 = last week (11-17 Dec).
+Tables list the newest day first (DESC); charts run left to right in time. Line 1 = this week (19-25 Dec), line 2 = last week (12-18 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
+| Fri | 592 (25 Dec) | 425 (18 Dec) |
 | Thu | 278 (24 Dec) | 441 (17 Dec) |
 | Wed | 680 (23 Dec) | 689 (16 Dec) |
 | Tue | 623 (22 Dec) | 674 (15 Dec) |
 | Mon | 593 (21 Dec) | 401 (14 Dec) |
 | Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
 | Sat | 393 (19 Dec) | 853 (12 Dec) |
-| Fri | 425 (18 Dec) | 525 (11 Dec) |
-| **Total** | **3361** | **4683** |
+| **Total** | **3528** | **4583** |
 
-This week is down about 28% from last week, which included the 12-13 Dec spike (853 and ~1,100). The 21-23 Dec run (593, 623, 680) is the strongest 3-day stretch since 12-15 Dec; 24 Dec has 278 so far in TikTok's count.
+This week is down about 23% from last week, which included the 12-13 Dec spike (853 and ~1,100). The 25 Dec rebound (592) is the best day since 23 Dec (680), after the 24 Dec dip (278).
 
 ## Which hashtags worked, by publish day
 
-Source: `daily-sales/tags-results.csv`, last check per post (latest check 26 Dec). Views per post, by the day the post went live. "Sales" posts use #salestok/#sales/#salestips, "money" posts use #moneytok/#money/#wealth. Caution: older posts have had more time to collect views, so the last days look lower only because they are younger. On 10 Dec no money-only post existed (shown as none). Photo posts are marked (photo).
+Source: `daily-sales/tags-results.csv`, last check per post (latest check 27 Dec). Views per post, by the day the post went live. "Sales" posts use #salestok/#sales/#salestips, "money" posts use #moneytok/#money/#wealth. Caution: older posts have had more time to collect views, so the last days look lower only because they are younger. On 10 Dec no money-only post existed (shown as none). Photo posts are marked (photo).
 
 | Day | Sales posts (views) | Money posts (views) |
 |---|---|---|
-| 25 | 140, 133 | 148, 138 (photo) |
+| 26 | 138, 130 | 152 (photo), 124 |
+| 25 | 140, 133 | 148, 140 (photo) |
 | 24 | 143 | none |
 | 23 | 157, 144, 127 | 142 (photo) |
 | 22 | 135, 130 | 140, 115 (photo) |
@@ -125,72 +126,76 @@ Source: `daily-sales/tags-results.csv`, last check per post (latest check 26 Dec
 
 ## Hashtags per post, by day (colour = how much traffic the tag brought)
 
-🟦 light blue = excellent and consistent: used in 2+ posts, median 110+ views and no post below 80 (today: #business, #buyerpsychology, #closing, #coldcalling, #salespsychology, #sidehustle); 🟩 light green = tag median 110+ views; 🟥 light red = tag median 75 or less; ⬜ = in between or no data yet (post younger than 24 h). Tag median = median views of all posts at least 24 h old that used the tag (data as of 26 Dec; single-post tags are a weak signal). Newest day first.
+🟦 light blue = excellent and consistent: used in 2+ posts, median 110+ views and no post below 80 (today: #business, #buyerpsychology, #closing, #coldcalling, #salespsychology, #sidehustle); 🟩 light green = tag median 110+ views; 🟥 light red = tag median 75 or less; ⬜ = in between or no data yet (post younger than 24 h). Tag median = median views of all posts at least 24 h old that used the tag (data as of 27 Dec; single-post tags are a weak signal). Newest day first.
 
 <details open>
 <summary><b>December 2026 (current month)</b>: click to open or close</summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12‑25 | 3-save-one-dollar | 148 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #mindset |
-| 12‑25 | 2-stop-saying-yes | 133 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #smallbusiness |
-| 12‑25 | photo-debt-first | 138 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #mindset |
-| 12‑25 | 1-pitch-too-long | 140 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #mindset |
-| 12‑24 | show-price-then-sell | 143 | 🟩 #salestips 🟩 #sales ⬜ #entrepreneur 🟩 #smallbusiness 🟦 #buyerpsychology |
-| 12‑23 | 2-confusing-your-buyers | 157 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #smallbusiness |
-| 12‑23 | 1-cold-calling-script | 144 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟦 #coldcalling |
-| 12‑23 | photo-follow-up | 142 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #followup |
-| 12‑23 | sample-10s-ask-v3 | 127 | 🟩 #salestips 🟩 #sales ⬜ #entrepreneur 🟩 #smallbusiness 🟦 #buyerpsychology |
-| 12‑22 | 3-side-hustle-repeat-buyers | 140 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟦 #sidehustle |
-| 12‑22 | 2-more-products | 130 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #businessstrategy |
-| 12‑22 | photo-3-numbers | 115 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #pricing |
-| 12‑22 | 1-tell-buyer-the-flaw | 135 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #buyertrust |
-| 12‑21 | 3-make-money-as-beginner | 142 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟦 #sidehustle |
-| 12‑21 | 2-answer-customer-concerns | 154 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #customerservice |
-| 12‑21 | photo-money-habits | 158 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #moneyhabits |
-| 12‑21 | 1-sales-psychology | 131 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟦 #salespsychology |
-| 12‑20 | 3-proof-not-motivation | 93 | ⬜ #salestok 🟩 #sales ⬜ #entrepreneur 🟩 #mindset ⬜ #selfgrowth |
-| 12‑20 | 2-highest-price-first | 97 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur ⬜ #pricingstrategy |
-| 12‑20 | photo-freedom-number | 72 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟥 #financialindependence |
-| 12‑20 | 1-how-to-cold-call | 65 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #coldcall |
-| 12‑19 | 3-dont-quit-yet | 85 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟦 #sidehustle |
-| 12‑19 | 2-practicing-on-customers | 67 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salescoaching |
-| 12‑19 | photo-never-sign | 78 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #negotiation |
-| 12‑19 | 1-easiest-sale | 83 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur ⬜ #customerretention |
-| 12‑18 | 3-six-month-cash-reserve | 95 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #emergencyfund |
-| 12‑18 | 2-create-real-urgency | 97 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟦 #salespsychology |
-| 12‑18 | photo-hour-worth | 81 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #productivity |
-| 12‑18 | 1-sell-the-problem-first | 80 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur ⬜ #salestechniques |
-| 12‑17 | 3-lifestyle-creep | 80 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #budgeting |
-| 12‑17 | 2-stack-small-yeses | 85 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟦 #closing |
-| 12‑17 | photo-good-debt | 71 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟥 #debtfree |
-| 12‑17 | 1-never-take-no-personally | 64 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salesadvice |
-| 12‑16 | 3-raise-your-prices | 77 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #smallbusiness |
-| 12‑16 | 2-stop-emailing-start-calling | 82 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟦 #coldcalling |
-| 12‑16 | photo-track-it | 73 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #smallbusiness |
-| 12‑16 | 1-decision-maker | 70 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #b2bsales |
-| 12‑15 | 3-pay-yourself-first | 199 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #personalfinance |
-| 12‑15 | 2-always-book-the-next-step | 203 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #salesprocess |
-| 12‑15 | photo-cash-flow | 178 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #cashflow |
-| 12‑15 | 1-certainty-sells | 218 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #salesmindset |
-| 12‑14 | 3-waiting-costs-you | 97 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #financialliteracy |
-| 12‑14 | 2-never-prejudge-a-buyer | 73 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salesman |
-| 12‑14 | photo-network-net-worth-v2 | 191 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #mindset |
-| 12‑14 | 1-ask-dont-pitch | 62 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salesskills |
-| 12‑13 | 3-invest-in-yourself | 87 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #investinyourself |
-| 12‑13 | 2-know-your-numbers | 75 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salesgoals |
-| 12‑13 | photo-cost-vs-make | 59 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #mindset |
-| 12‑13 | 1-never-argue-with-a-buyer | 62 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟥 #salestraining |
-| 12‑12 | 3-build-more-income-streams | 418 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #passiveincome |
-| 12‑12 | 2-your-next-customer | 416 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #referrals |
+| 12‑26 | 3-three-budget-numbers | 124 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #savingmoney |
+| 12‑26 | 2-repeat-three-words | 130 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #persuasion |
+| 12‑26 | photo-deposit-first | 152 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #mindset |
+| 12‑26 | 1-too-many-choices | 138 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #consumerpsychology |
+| 12‑25 | 3-save-one-dollar | 148 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #mindset |
+| 12‑25 | 2-stop-saying-yes | 133 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #smallbusiness |
+| 12‑25 | photo-debt-first | 140 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #mindset |
+| 12‑25 | 1-pitch-too-long | 140 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #mindset |
+| 12‑24 | show-price-then-sell | 143 | 🟩 #salestips 🟩 #sales 🟩 #entrepreneur 🟩 #smallbusiness 🟦 #buyerpsychology |
+| 12‑23 | 2-confusing-your-buyers | 157 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #smallbusiness |
+| 12‑23 | 1-cold-calling-script | 144 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟦 #coldcalling |
+| 12‑23 | photo-follow-up | 142 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #followup |
+| 12‑23 | sample-10s-ask-v3 | 127 | 🟩 #salestips 🟩 #sales 🟩 #entrepreneur 🟩 #smallbusiness 🟦 #buyerpsychology |
+| 12‑22 | 3-side-hustle-repeat-buyers | 140 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟦 #sidehustle |
+| 12‑22 | 2-more-products | 130 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #businessstrategy |
+| 12‑22 | photo-3-numbers | 115 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #pricing |
+| 12‑22 | 1-tell-buyer-the-flaw | 135 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #buyertrust |
+| 12‑21 | 3-make-money-as-beginner | 142 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟦 #sidehustle |
+| 12‑21 | 2-answer-customer-concerns | 154 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #customerservice |
+| 12‑21 | photo-money-habits | 158 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #moneyhabits |
+| 12‑21 | 1-sales-psychology | 131 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟦 #salespsychology |
+| 12‑20 | 3-proof-not-motivation | 93 | ⬜ #salestok 🟩 #sales 🟩 #entrepreneur 🟩 #mindset ⬜ #selfgrowth |
+| 12‑20 | 2-highest-price-first | 97 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur ⬜ #pricingstrategy |
+| 12‑20 | photo-freedom-number | 72 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟥 #financialindependence |
+| 12‑20 | 1-how-to-cold-call | 65 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #coldcall |
+| 12‑19 | 3-dont-quit-yet | 85 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟦 #sidehustle |
+| 12‑19 | 2-practicing-on-customers | 67 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salescoaching |
+| 12‑19 | photo-never-sign | 78 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #negotiation |
+| 12‑19 | 1-easiest-sale | 83 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur ⬜ #customerretention |
+| 12‑18 | 3-six-month-cash-reserve | 95 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #emergencyfund |
+| 12‑18 | 2-create-real-urgency | 97 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟦 #salespsychology |
+| 12‑18 | photo-hour-worth | 81 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #productivity |
+| 12‑18 | 1-sell-the-problem-first | 80 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur ⬜ #salestechniques |
+| 12‑17 | 3-lifestyle-creep | 80 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #budgeting |
+| 12‑17 | 2-stack-small-yeses | 85 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟦 #closing |
+| 12‑17 | photo-good-debt | 71 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟥 #debtfree |
+| 12‑17 | 1-never-take-no-personally | 64 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salesadvice |
+| 12‑16 | 3-raise-your-prices | 77 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #smallbusiness |
+| 12‑16 | 2-stop-emailing-start-calling | 82 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟦 #coldcalling |
+| 12‑16 | photo-track-it | 73 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #smallbusiness |
+| 12‑16 | 1-decision-maker | 70 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #b2bsales |
+| 12‑15 | 3-pay-yourself-first | 199 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #personalfinance |
+| 12‑15 | 2-always-book-the-next-step | 203 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #salesprocess |
+| 12‑15 | photo-cash-flow | 178 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #cashflow |
+| 12‑15 | 1-certainty-sells | 218 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #salesmindset |
+| 12‑14 | 3-waiting-costs-you | 97 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #financialliteracy |
+| 12‑14 | 2-never-prejudge-a-buyer | 73 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salesman |
+| 12‑14 | photo-network-net-worth-v2 | 191 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #mindset |
+| 12‑14 | 1-ask-dont-pitch | 62 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salesskills |
+| 12‑13 | 3-invest-in-yourself | 87 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur ⬜ #investinyourself |
+| 12‑13 | 2-know-your-numbers | 75 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salesgoals |
+| 12‑13 | photo-cost-vs-make | 59 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #mindset |
+| 12‑13 | 1-never-argue-with-a-buyer | 62 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟥 #salestraining |
+| 12‑12 | 3-build-more-income-streams | 418 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #passiveincome |
+| 12‑12 | 2-your-next-customer | 416 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #referrals |
 | 12‑12 | 1-always-ask-for-the-close | 419 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟦 #closing 🟩 #salescoach |
-| 12‑11 | 3-buy-what-pays-for-it | 133 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur 🟩 #financialfreedom |
-| 12‑11 | 2-one-big-deal | 132 | ⬜ #salestok 🟩 #sales ⬜ #entrepreneur 🟩 #mindset 🟩 #prospecting |
-| 12‑11 | 1-price-is-not-too-high | 130 | ⬜ #salestok 🟩 #sales 🟩 #salestips ⬜ #entrepreneur 🟩 #objectionhandling |
-| 12‑10 | 2-let-me-think-about-it | 163 | 🟩 #sales 🟩 #salestips 🟦 #closing 🟦 #business ⬜ #entrepreneur |
-| 12‑10 | 3-income-beats-cutting | 149 | 🟩 #sales ⬜ #money 🟩 #income ⬜ #entrepreneur 🟩 #mindset |
-| 12‑10 | 1-speed-wins-the-sale | 130 | 🟩 #sales 🟩 #salestips 🟩 #leads 🟦 #business ⬜ #entrepreneur |
-| 12‑09 | sales-10x-rule | 29 | 🟩 #sales 🟩 #salestips 🟥 #10xrule 🟥 #motivation ⬜ #entrepreneur |
+| 12‑11 | 3-buy-what-pays-for-it | 133 | ⬜ #moneytok 🟩 #money ⬜ #wealth 🟩 #entrepreneur 🟩 #financialfreedom |
+| 12‑11 | 2-one-big-deal | 132 | ⬜ #salestok 🟩 #sales 🟩 #entrepreneur 🟩 #mindset 🟩 #prospecting |
+| 12‑11 | 1-price-is-not-too-high | 130 | ⬜ #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #objectionhandling |
+| 12‑10 | 2-let-me-think-about-it | 163 | 🟩 #sales 🟩 #salestips 🟦 #closing 🟦 #business 🟩 #entrepreneur |
+| 12‑10 | 3-income-beats-cutting | 149 | 🟩 #sales 🟩 #money 🟩 #income 🟩 #entrepreneur 🟩 #mindset |
+| 12‑10 | 1-speed-wins-the-sale | 130 | 🟩 #sales 🟩 #salestips 🟩 #leads 🟦 #business 🟩 #entrepreneur |
+| 12‑09 | sales-10x-rule | 29 | 🟩 #sales 🟩 #salestips 🟥 #10xrule 🟥 #motivation 🟩 #entrepreneur |
 
 </details>
 
