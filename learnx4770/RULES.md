@@ -53,17 +53,17 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Tags that bring no results (light red twice, or median below the floor over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay unchanged.
 
 ### Tag lists
-Updated 2026-12-26 (9 posts at least 24 h old, channel median = 97 views, floor = 97 views).
-- **Proven tags (🟦, keep in rotation):** #aiseo (median 131, 2 posts, no post below the floor).
-- **Good tags (🟩, keep as core):** #seotips (median 128, 7 posts), #chatgpt (median 128, 1 post), #googlemybusiness (median 134, 1 post).
-- **Tags in between (⬜, keep using, watch):** #marketingtips (median 115.5, 6 posts), #websitetips (median 115.5, 6 posts), #googlebusinessprofile (median 102, 2 posts), #smallbusinessowner (median 97, 3 posts), #localbusiness (median 89, 1 post).
-- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor). Single-post red tags to watch (need more data, do not drop on one post alone): #searchconsole, #googlereviews, #localseo.
-- **New tags to watch (<24 h):** #keywordresearch, #googlesearchconsole, #servicebusiness (first seen 25-26 Dec posts).
+Updated 2026-12-27 (12 posts at least 24 h old, channel median = 124.5 views, floor = 124.5 views).
+- **Proven tags (🟦, keep in rotation):** none yet (no tag met the blue rule at the higher median; #aiseo came closest with median 131 but one 128-view post sits below 25% above the floor).
+- **Good tags (🟩, keep as core):** #keywordresearch (median 178, 1 post), #googlesearchconsole (median 167, 1 post).
+- **Tags in between (⬜, keep using, watch):** #marketingtips (median 134, 9 posts), #websitetips (median 134, 9 posts), #aiseo (median 131, 2 posts), #seotips (median 131, 10 posts), #smallbusinessowner (median 144, 6 posts), #chatgpt (median 128, 1 post), #googlemybusiness (median 134, 1 post), #googlebusinessprofile (median 102, 2 posts), #servicebusiness (median 121, 1 post).
+- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor). Single-post red tags to watch (need more data, do not drop on one post alone): #searchconsole, #googlereviews, #localseo, #localbusiness.
+- **New tags to watch (<24 h):** #googleposts, #googleseo, #googleattributes (first seen 26-27 Dec posts).
 
-## Notes from the 2026-12-26 check
-- What worked: #aiseo turned 🟦 (128 and 134 views across 2 posts, no low post). #seotips is the steady core (median 128 over 7 posts). The 24 Dec posts kept climbing: 145, 204, 89 views; 25 Dec posts are at 134, 114, 114.
-- What did not: #smallbusinesstips stayed weak (median 2 over 5 posts) and #googlemaps at 0 over 2 posts; both stay out of future videos. #searchconsole (2), #googlereviews (0) and #localseo (0) are single-post red, still on watch.
-- Analytics lag: the Overview chart goes up to 24 Dec (565 views that day), while the Posts list already shows 25-26 Dec posts, so the chart and the post table cover slightly different windows.
+## Notes from the 2026-12-27 check
+- What worked: views kept climbing across 23-25 Dec (219, 565, 507; 1299 over the week). #keywordresearch (178) and #googlesearchconsole (167) are the first 🟩 test tags; #seotips, #websitetips and #marketingtips stay solid in the middle with medians 131-134.
+- What did not: #smallbusinesstips (median 2 over 5 posts) and #googlemaps (0 over 2 posts) stay out. #localbusiness turned 🟥 on its single 89-view post; watch it, do not drop on one post alone. No 🟦 tag now that the channel median rose to 124.5.
+- Analytics lag: the Overview chart goes up to 25 Dec (507 views that day), while the Posts list already shows 26-27 Dec posts, so the chart and the post table cover slightly different windows.
 
 ## Tables
 - Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
