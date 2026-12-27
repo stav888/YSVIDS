@@ -32,7 +32,7 @@ Rotate subjects across hours over successive batches to separate time from topic
 | 10:40 | LearnX Analyst reads both snapshots and sends the production lead a Hebrew brief. A dated English report in `insights/YYYY-MM-DD.md` reaches both operators. |
 | 11:00 | Base producer reads the latest report before choosing topics. |
 | 13:00 | Learnx101 checks and fills only the two additional slots. |
-| 08:15, 12:15, 16:15, 20:15, 23:15 | Learnx101 owns [community outreach](OUTREACH.md). Aim for 100 unique verified answers across posts per Israel day. Follow relevant established creators individually. Report verified totals and gaps at 23:15. |
+| 08:15, 12:15, 16:15, 20:15, 23:15 | Learnx101 owns [community outreach](OUTREACH.md). Target 20 to 30 unique, substantive answers per Israel day, drafted for owner approval and posted by hand, no automation (see the platform rules in OUTREACH.md). Follow relevant established creators individually. Report verified totals and gaps at 23:15. |
 
 09:45, 10:40, 13:00 and the five outreach sessions are configured on the LearnX side. The two base jobs are documented in the shared repo and managed separately. Check timestamps. Never infer a successful run from its schedule.
 
