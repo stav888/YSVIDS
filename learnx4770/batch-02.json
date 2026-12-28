@@ -346,5 +346,50 @@
   "voice": "en-US-GuyNeural",
   "testTag": "#googleads",
   "scheduled": "2026-12-29 01:00 Asia/Jerusalem"
+ },
+ {
+  "id": "30-wasted-clicks",
+  "topic": "Google Ads: Spot Wasted Clicks",
+  "title": "Google Ads: Spot Wasted Clicks",
+  "caption": "Google Ads: Spot Wasted Clicks #googleads #seotips #websitetips #marketingtips #smallbusinessowner",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleads"
+  ],
+  "source": "https://support.google.com/google-ads/answer/7102466?hl=en",
+  "additionalSources": [
+   "https://support.google.com/google-ads/answer/7102298?hl=en"
+  ],
+  "coverSecond": 0,
+  "coverReason": "Opening frame 0 (full title, presenter and Example data card inside the 3:4 crop, checked on the frame sheet). Uploaded as a custom cover from cover-f0.png; title block starts inside the safe area.",
+  "style": "iris",
+  "voice": "en-US-JennyNeural",
+  "testTag": "#googleads",
+  "scheduled": "2026-12-28 17:30 Asia/Jerusalem",
+  "status": "Scheduled in TikTok Studio, verified in the content list on 2026-12-28 at 13:15 Asia/Jerusalem. Content check lite and music check: No issues found."
+ },
+ {
+  "id": "31-comments",
+  "topic": "Turn Comments Into TikTok Demos",
+  "title": "Turn Comments Into Demos",
+  "caption": "Turn Comments Into Demos #seotips #websitetips #marketingtips #smallbusinessowner #tiktokmarketing",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#tiktokmarketing"
+  ],
+  "source": "https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video",
+  "coverSecond": 0,
+  "coverReason": "Opening frame 0 (full title, presenter and Repeated question card inside the 3:4 crop, checked on the frame sheet). Uploaded as a custom cover from cover-f0.png.",
+  "style": "midnight",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#tiktokmarketing",
+  "scheduled": "2026-12-28 22:30 Asia/Jerusalem",
+  "status": "Scheduled in TikTok Studio, verified in the content list on 2026-12-28 at 13:15 Asia/Jerusalem. Content check lite and music check: No issues found. The fifth tag #tiktokmarketing is untested and not in the analyst brief."
  }
 ]

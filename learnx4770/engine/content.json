@@ -3737,5 +3737,347 @@
     }
    }
   ]
- }
+ },
+
+  {
+    "id": "30-wasted-clicks",
+    "topic": "Spot wasted Google Ads clicks with the search terms report (PPC, bakery example, static opening)",
+    "source": [
+      "https://support.google.com/google-ads/answer/7102466?hl=en",
+      "https://support.google.com/google-ads/answer/7102298?hl=en"
+    ],
+    "lines": [
+      {
+        "t": "Google Ads: Spot Wasted Clicks|Check the search terms first.",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads · example",
+          "title": "Search terms",
+          "cover": true,
+          "icon": "graph",
+          "items": [
+            [
+              "row",
+              "cake jobs",
+              "2 clicks",
+              ""
+            ],
+            [
+              "row",
+              "order birthday cake",
+              "9 clicks",
+              ""
+            ],
+            [
+              "text",
+              "Bakery campaign · example",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "This bakery sells cakes.|*Cake jobs* is not a *customer*.",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads · example",
+          "title": "Search terms",
+          "items": [
+            [
+              "row",
+              "cake jobs",
+              "2 clicks",
+              "hi"
+            ],
+            [
+              "row",
+              "order birthday cake",
+              "9 clicks",
+              ""
+            ],
+            [
+              "text",
+              "Offer: cake orders",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Open *Search terms* under|Insights and reports.",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads",
+          "title": "Menu path",
+          "items": [
+            [
+              "text",
+              "Campaigns  ›  Insights and reports  ›  Search terms",
+              "blue"
+            ],
+            [
+              "row",
+              "cake jobs",
+              "2 clicks",
+              "hi"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Tick the mismatch.|Click *Add as negative keyword*.",
+        "card": {
+          "type": "ui",
+          "app": "Google Ads · example",
+          "title": "Add as negative",
+          "items": [
+            [
+              "row",
+              "cake jobs",
+              "2 clicks",
+              "hi"
+            ],
+            [
+              "text",
+              "Add as negative keyword",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Only exclude a term|the business does not want.|Hiring? *Keep it.*",
+        "card": {
+          "type": "ui",
+          "app": "Your checklist",
+          "title": "Before excluding",
+          "items": [
+            [
+              "row",
+              "Offer",
+              "Cake orders",
+              ""
+            ],
+            [
+              "row",
+              "cake jobs",
+              "Hiring? Keep",
+              "hi"
+            ],
+            [
+              "text",
+              "Check the offer first",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Then compare *qualified inquiries*|after the change.",
+        "card": {
+          "type": "ui",
+          "app": "Lead log · example",
+          "title": "Weekly check",
+          "items": [
+            [
+              "row",
+              "Wasted clicks",
+              "Reviewed",
+              "ok"
+            ],
+            [
+              "row",
+              "Qualified inquiries",
+              "Compared",
+              "hi"
+            ],
+            [
+              "text",
+              "Same offer, same week",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      }
+    ]
+  },
+  {
+    "id": "31-comments",
+    "topic": "Turn a recurring comment into an anonymized video reply (organic social, static opening)",
+    "source": [
+      "https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video"
+    ],
+    "lines": [
+      {
+        "t": "Turn Comments Into Demos|*One* repeated question.",
+        "card": {
+          "type": "ui",
+          "app": "Comment · example",
+          "title": "Comments",
+          "cover": true,
+          "icon": "lens",
+          "items": [
+            [
+              "text",
+              "Do you deliver on Sundays?",
+              "blue"
+            ],
+            [
+              "row",
+              "Asked",
+              "3 times",
+              ""
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Remove the name.|Keep the question.",
+        "card": {
+          "type": "ui",
+          "app": "Reply draft · example",
+          "title": "Anonymized",
+          "items": [
+            [
+              "text",
+              "A customer asked:",
+              "blue"
+            ],
+            [
+              "text",
+              "Do you deliver on Sundays?",
+              ""
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Answer on screen|with *one* check.",
+        "card": {
+          "type": "ui",
+          "app": "Your hours · example",
+          "title": "Sunday",
+          "items": [
+            [
+              "row",
+              "Sunday",
+              "Closed",
+              "hi"
+            ],
+            [
+              "row",
+              "Delivery",
+              "Weekdays only",
+              ""
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Check the hours page|before you reply.",
+        "card": {
+          "type": "ui",
+          "app": "Your hours · example",
+          "title": "Hours page",
+          "items": [
+            [
+              "row",
+              "Sunday",
+              "Closed",
+              "hi"
+            ],
+            [
+              "text",
+              "Last edited · example",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Reply with a video|under the comment.",
+        "card": {
+          "type": "ui",
+          "app": "TikTok · example",
+          "title": "Video reply",
+          "items": [
+            [
+              "text",
+              "Video reply under the comment",
+              "blue"
+            ],
+            [
+              "row",
+              "Answer",
+              "One screen, one check",
+              ""
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Watch saves|and specific follow-ups.",
+        "card": {
+          "type": "ui",
+          "app": "Post insights · example",
+          "title": "Track",
+          "icon": "check",
+          "items": [
+            [
+              "row",
+              "Saves",
+              "5",
+              "hi"
+            ],
+            [
+              "row",
+              "Specific follow-ups",
+              "2",
+              ""
+            ],
+            [
+              "text",
+              "Ignore generic likes",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      },
+      {
+        "t": "Check the answer is true|before you post it.",
+        "card": {
+          "type": "ui",
+          "app": "Your checklist",
+          "title": "Before posting",
+          "items": [
+            [
+              "row",
+              "Source",
+              "Your own hours",
+              "ok"
+            ],
+            [
+              "text",
+              "No name, no customer data",
+              "blue"
+            ]
+          ],
+          "foot": "Example data"
+        }
+      }
+    ]
+  }
+
 ]

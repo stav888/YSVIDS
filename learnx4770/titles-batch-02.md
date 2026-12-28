@@ -63,3 +63,11 @@ Produced and scheduled on 2026-12-28 from the [28 Dec brief](insights/2026-12-28
 | 27-pricing | Can Google Read Your Pricing? | Compare an image-only $45 price with visible text for pickup and mobile visits, then check the page in URL Inspection. | [SEO developer guide](https://developers.google.com/search/docs/fundamentals/get-started-developers), [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [URL Inspection](https://support.google.com/webmasters/answer/9012289?hl=en) |
 | 28-citations | Check Your ChatGPT Sources | Compare an "Open Sunday" answer with a "Closed Sunday" citation, open View sources and check the page date and shop holiday notice. | [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) |
 | 29-cpl | Calculate Cost Per Qualified Lead | Define qualified, divide $120 by six qualified calls ($20) and compare with dividing by all twelve inquiries ($10). | [Qualified leads](https://support.google.com/google-ads/answer/11459091?hl=en), [High-quality leads](https://support.google.com/google-ads/answer/13489421?hl=en) |
+## Videos 30 and 31
+
+Supplementary production for the 17:30 and 22:30 slots on 2026-12-28. See [scripts](engine/content.json), [tags and cover selection](batch-02.json) and [claims](claims/). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified sources |
+|---|---|---|---|
+| 30-wasted-clicks | Google Ads: Spot Wasted Clicks | Open Campaigns, Insights and reports, Search terms, then add a wasted query as a negative keyword. | [Search terms report](https://support.google.com/google-ads/answer/7102466?hl=en), [Negative keywords](https://support.google.com/google-ads/answer/7102298?hl=en) |
+| 31-comments | Turn Comments Into Demos | Answer one repeated question with a short video reply under the comment, then check the answer is true before posting. | [TikTok newsroom: reply to comments with video](https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video) |
