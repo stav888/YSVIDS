@@ -3192,5 +3192,550 @@
     }
    }
   ]
+ },
+ {
+  "id": "27-pricing",
+  "topic": "Make pricing readable as plain text for search and AI answers",
+  "source": [
+   "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+   "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Can Google Read Your Pricing?|A price sits|inside a *photo*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search",
+     "title": "Pricing on your page",
+     "cover": true,
+     "icon": "lens",
+     "items": [
+      [
+       "row",
+       "Price in image",
+       "$45 only",
+       "dim"
+      ],
+      [
+       "row",
+       "Text on page",
+       "$45 pickup · $60 delivery",
+       "hi"
+      ],
+      [
+       "text",
+       "Add conditions in text",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Googlebot finds|*textually visible* content.|A price in an image|may go unread.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search",
+     "title": "Image-only price",
+     "items": [
+      [
+       "text",
+       "Price as a photo",
+       "blue"
+      ],
+      [
+       "row",
+       "Searchable text",
+       "None for $45",
+       ""
+      ],
+      [
+       "row",
+       "Conditions",
+       "Not stated",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Write the price|as plain text|beside the *photo*.",
+    "card": {
+     "type": "ui",
+     "app": "Maple Street Cycles",
+     "title": "Tune-up pricing",
+     "items": [
+      [
+       "row",
+       "Pickup",
+       "$45",
+       "hi"
+      ],
+      [
+       "row",
+       "Mobile visit",
+       "$60",
+       ""
+      ],
+      [
+       "row",
+       "Parts",
+       "Extra if needed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Add what it covers,|like *pickup* or *delivery*,|and any extra fees.",
+    "card": {
+     "type": "ui",
+     "app": "Your website",
+     "title": "Price details",
+     "items": [
+      [
+       "row",
+       "Pickup tune-up",
+       "$45",
+       "hi"
+      ],
+      [
+       "row",
+       "Mobile visit",
+       "$60",
+       ""
+      ],
+      [
+       "row",
+       "Parts",
+       "Quoted first",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use *URL Inspection*|in Search Console|to view crawled page text.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "text",
+       "View crawled page",
+       "blue"
+      ],
+      [
+       "row",
+       "Price text",
+       "Found",
+       "ok"
+      ],
+      [
+       "row",
+       "Page status",
+       "URL is on Google",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Clear text helps people|and search systems|read the same offer.|No citation is guaranteed.",
+    "card": {
+     "type": "ui",
+     "app": "Your website",
+     "title": "Quick price check",
+     "items": [
+      [
+       "row",
+       "Price in text",
+       "Yes",
+       "ok"
+      ],
+      [
+       "row",
+       "Conditions",
+       "Listed",
+       ""
+      ],
+      [
+       "text",
+       "No citation promised",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "28-citations",
+  "topic": "Verify ChatGPT web search citations against a business's own notice",
+  "source": [
+   "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+  ],
+  "lines": [
+   {
+    "t": "Check Your ChatGPT Sources|The answer says|*open Sunday*.",
+    "card": {
+     "type": "ui",
+     "app": "ChatGPT",
+     "title": "Sunday hours answer",
+     "cover": true,
+     "icon": "lens",
+     "items": [
+      [
+       "row",
+       "Answer",
+       "Open Sunday",
+       "dim"
+      ],
+      [
+       "row",
+       "Cited page",
+       "Closed Sunday",
+       "hi"
+      ],
+      [
+       "text",
+       "Open the citation",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "The cited page|says *closed*.|Which one is current?",
+    "card": {
+     "type": "ui",
+     "app": "ChatGPT",
+     "title": "Answer and citation",
+     "items": [
+      [
+       "row",
+       "Answer",
+       "Open Sunday",
+       ""
+      ],
+      [
+       "row",
+       "Source 1",
+       "Hours page",
+       "hi"
+      ],
+      [
+       "row",
+       "Source 1 text",
+       "Closed Sunday",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Select the *citation*|or choose *View sources*.",
+    "card": {
+     "type": "ui",
+     "app": "ChatGPT",
+     "title": "Response menu",
+     "items": [
+      [
+       "text",
+       "More options · · ·",
+       "blue"
+      ],
+      [
+       "row",
+       "View sources",
+       "Hours page",
+       "hi"
+      ],
+      [
+       "row",
+       "Citation link",
+       "Open source",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Read the exact sentence|and check|the *published date*.",
+    "card": {
+     "type": "ui",
+     "app": "Cited website",
+     "title": "Holiday hours",
+     "items": [
+      [
+       "row",
+       "Notice",
+       "Closed Sunday",
+       "hi"
+      ],
+      [
+       "row",
+       "Updated",
+       "Dec 20",
+       ""
+      ],
+      [
+       "text",
+       "Check the date",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Compare it|with the shop's|own *holiday notice*.",
+    "card": {
+     "type": "ui",
+     "app": "Maple Street Cycles",
+     "title": "Two notices",
+     "items": [
+      [
+       "row",
+       "Regular hours",
+       "Open Sunday",
+       ""
+      ],
+      [
+       "row",
+       "Holiday notice",
+       "Closed Dec 27",
+       "hi"
+      ],
+      [
+       "text",
+       "Recent notice wins",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Search results can be|incomplete or outdated.|Say when evidence is missing.",
+    "card": {
+     "type": "ui",
+     "app": "ChatGPT",
+     "title": "Source check",
+     "items": [
+      [
+       "row",
+       "Cited sentence",
+       "Matches?",
+       "ok"
+      ],
+      [
+       "row",
+       "Page date",
+       "Current?",
+       ""
+      ],
+      [
+       "text",
+       "No evidence, say so",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "29-cpl",
+  "topic": "Calculate cost per qualified lead with a defined qualification rule",
+  "source": [
+   "https://support.google.com/google-ads/answer/11459091?hl=en",
+   "https://support.google.com/google-ads/answer/13489421?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Calculate Cost Per Qualified Lead|Twelve inquiries came in.|Only *six* qualified.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Cost per qualified lead",
+     "cover": true,
+     "icon": "graph",
+     "items": [
+      [
+       "row",
+       "Ad spend",
+       "$120",
+       ""
+      ],
+      [
+       "row",
+       "All inquiries",
+       "12",
+       "dim"
+      ],
+      [
+       "row",
+       "Qualified calls",
+       "6",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Define *qualified* first:|right service,|right area, real budget.",
+    "card": {
+     "type": "ui",
+     "app": "Your checklist",
+     "title": "Qualification rule",
+     "items": [
+      [
+       "row",
+       "Service",
+       "Tune-up",
+       "hi"
+      ],
+      [
+       "row",
+       "Area",
+       "Within 10 miles",
+       ""
+      ],
+      [
+       "row",
+       "Timeline",
+       "This month",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Spend was *$120*.|Divide by *six*|qualified calls.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "The division",
+     "items": [
+      [
+       "row",
+       "Ad spend",
+       "$120",
+       ""
+      ],
+      [
+       "row",
+       "Qualified calls",
+       "6",
+       "hi"
+      ],
+      [
+       "text",
+       "$120 ÷ 6 = $20",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "That is *$20*|per qualified lead.|Count all twelve|and it looks like $10.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Two counts",
+     "items": [
+      [
+       "row",
+       "Per qualified",
+       "$20",
+       "hi"
+      ],
+      [
+       "row",
+       "Per inquiry",
+       "$10",
+       "dim"
+      ],
+      [
+       "text",
+       "Same spend, different count",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google Ads can mark|*qualified leads*|separately from raw forms.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads",
+     "title": "Conversions · Goals",
+     "items": [
+      [
+       "text",
+       "Goals  ›  Conversions",
+       "blue"
+      ],
+      [
+       "row",
+       "Qualified lead",
+       "Tracked",
+       "hi"
+      ],
+      [
+       "row",
+       "Raw form",
+       "Separate",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Compare the same definition|each week|before changing bids.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Weekly check",
+     "items": [
+      [
+       "row",
+       "Definition",
+       "Same",
+       "ok"
+      ],
+      [
+       "row",
+       "Cost per qualified",
+       "$20",
+       "hi"
+      ],
+      [
+       "text",
+       "Then decide on bids",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
  }
 ]
