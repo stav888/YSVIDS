@@ -8,6 +8,7 @@ Black starfield background, white stick figures, big white title with a small tr
 - Make the metaphor concrete (race, two characters, animal, timeline with day ticks, tag boxes like SOLD / TOO LATE). Single figure scenes: `figure(..., k=1.3)`; avoid big empty gaps between title and figures. End with a CTA (default "FOLLOW FOR MORE SALES RULES"); Nolledge-style option: "SEND THIS TO ..." for a person who needs it.
 - Steps: tts.py (voice rules below) -> `PREVIEW=0,3,6 python render.py <dir> <ffmpeg>` -> full `python render.py <dir> <ffmpeg>` -> `powershell stick\mix.ps1 <dir> <out.mp4>` (makes music.wav with music.py, ducks it with the sidechain, loudness check below still applies: max <= -0.5 dB) -> ffprobe. Steps 5-8 of the Pipeline are unchanged; ignore sfx.py in this style.
 - Length 20-35 s (about 60-90 words). Log `style: stick-v2` in topics-log.md and compare views/retention against old-style videos (retention.csv).
+- HARD STYLE CHECK (after the 2026-12-25 regression to the light engine.py look): open PREVIEW=0 before rendering. The background MUST be black with white stick figures. If it is light or cream, you used the retired `sales10x`/`engine.py` template, stop and rebuild with `stick\stick.py`.
 
 ## Niche
 - Sales, business and entrepreneurship mindset, inspired by Grant Cardone ideas: the 10X rule, follow-up, objections, obscurity, massive action, commitment, closing, cash flow, mindset.
