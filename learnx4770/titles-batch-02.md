@@ -53,3 +53,13 @@ Supplementary production. See [claims](claims/) for status.
 |---|---|---|---|
 | 25-regions | Google Trends: Where to Bid? | Use snow tire search shares to shortlist areas, then check delivery coverage and cost per qualified lead. | [Google Help](https://support.google.com/trends/answer/4355212?hl=en) |
 | 26-clicks | Search Console: No Clicks? | Follow the bike rental prices query to the page, then test a more specific title. | [Google Help](https://support.google.com/webmasters/answer/17010961) |
+
+## Videos 27 to 29
+
+Produced and scheduled on 2026-12-28 from the [28 Dec brief](insights/2026-12-28.md). See [scripts](engine/content.json), [tags and cover selection](batch-02.json) and [audience check](hashtags-and-qa.md). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified sources |
+|---|---|---|---|
+| 27-pricing | Can Google Read Your Pricing? | Compare an image-only $45 price with visible text for pickup and mobile visits, then check the page in URL Inspection. | [SEO developer guide](https://developers.google.com/search/docs/fundamentals/get-started-developers), [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [URL Inspection](https://support.google.com/webmasters/answer/9012289?hl=en) |
+| 28-citations | Check Your ChatGPT Sources | Compare an "Open Sunday" answer with a "Closed Sunday" citation, open View sources and check the page date and shop holiday notice. | [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) |
+| 29-cpl | Calculate Cost Per Qualified Lead | Define qualified, divide $120 by six qualified calls ($20) and compare with dividing by all twelve inquiries ($10). | [Qualified leads](https://support.google.com/google-ads/answer/11459091?hl=en), [High-quality leads](https://support.google.com/google-ads/answer/13489421?hl=en) |

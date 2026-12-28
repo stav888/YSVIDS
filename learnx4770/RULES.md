@@ -65,7 +65,7 @@ Updated 2026-12-28 (15 posts at least 24 h old, channel median = 128 views, floo
 - **Good tags (🟩, keep as core):** #googleattributes (median 187, 1 post), #keywordresearch (median 179, 1 post), #googlesearchconsole (median 167, 1 post).
 - **Tags in between (⬜, keep using, watch):** #smallbusinessowner (median 154, 9 posts), #googleposts (median 154, 1 post), #websitetips (median 140.5, 12 posts), #marketingtips (median 140.5, 12 posts), #googlemybusiness (median 134, 1 post), #aiseo (median 131, 2 posts), #chatgpt (median 128, 1 post), #seotips (median 128, 15 posts), #googleseo (median 123, 1 post), #servicebusiness (median 121, 1 post).
 - **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor), #googlebusinessprofile (median 102, 2 posts: 204 and 0, below floor; mixed evidence, worth a later retest). Single-post red tags to watch (need more data, do not drop on one post alone): #localbusiness (89), #searchconsole (2), #googlereviews (0), #localseo (0).
-- **New tags to watch (<24 h):** #googleproducts, #seoperformance, #serviceareabusiness (first seen 27-28 Dec posts).
+- **New tags to watch (<24 h):** #googleproducts, #seoperformance, #serviceareabusiness (first seen 27-28 Dec posts), #googleseo (retest on 28 Dec 15:00), #chatgpt (retest on 28 Dec 20:00), #googleads (first seen 29 Dec 01:00).
 
 ## Notes from the 2026-12-28 check
 - What worked: 26 Dec reached 600 views, the best day so far (1899 over the 20-26 Dec window). #googleattributes (187), #keywordresearch (179) and #googlesearchconsole (167) are 🟩; #smallbusinessowner (154), #websitetips and #marketingtips (140.5 each) sit just below the 🟩 line at 160.

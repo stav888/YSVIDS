@@ -279,5 +279,72 @@
   "testTag": "#googlesearchconsole",
   "scheduled": "2026-12-27 22:30 Asia/Jerusalem",
   "url": "https://www.tiktok.com/@learnx101/video/7723943309554552072"
+ },
+ {
+  "id": "27-pricing",
+  "topic": "Make pricing readable as plain text for search and AI answers",
+  "title": "Can Google Read Your Pricing?",
+  "caption": "Can Google Read Your Pricing? #seotips #websitetips #marketingtips #smallbusinessowner #googleseo",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleseo"
+  ],
+  "source": "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+  "additionalSources": [
+   "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted plain-text price row, Example data label and the Apricot presenter with eyes open and a wide smile plus raised hand inside the 3:4 crop; clearer and more inviting than frames 0 and 0.333 s.",
+  "style": "apricot",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#googleseo",
+  "scheduled": "2026-12-28 15:00 Asia/Jerusalem"
+ },
+ {
+  "id": "28-citations",
+  "topic": "Verify ChatGPT web search citations against a business's own notice",
+  "title": "Check Your ChatGPT Sources",
+  "caption": "Check Your ChatGPT Sources #seotips #websitetips #marketingtips #smallbusinessowner #chatgpt",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#chatgpt"
+  ],
+  "source": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+  "coverSecond": 1.4,
+  "coverReason": "Opening HOOK frame 00042.jpg at 1.400 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Closed Sunday citation row, Example data label and the Coral presenter with eyes open, broad smile and raised hand inside the 3:4 crop; stronger HOOK beat than 0 and 0.333 s where the smile is smaller.",
+  "style": "coral",
+  "voice": "en-US-AvaNeural",
+  "testTag": "#chatgpt",
+  "scheduled": "2026-12-28 20:00 Asia/Jerusalem"
+ },
+ {
+  "id": "29-cpl",
+  "topic": "Calculate cost per qualified lead with a defined qualification rule",
+  "title": "Calculate Cost Per Qualified Lead",
+  "caption": "Calculate Cost Per Qualified Lead #seotips #websitetips #marketingtips #smallbusinessowner #googleads",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleads"
+  ],
+  "source": "https://support.google.com/google-ads/answer/11459091?hl=en",
+  "additionalSources": [
+   "https://support.google.com/google-ads/answer/13489421?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Qualified calls 6 row, Example data label and the Cobalt presenter with eyes open, open smile and raised hand inside the 3:4 crop; clearer pose than frames 0 and 0.333 s.",
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural",
+  "testTag": "#googleads",
+  "scheduled": "2026-12-29 01:00 Asia/Jerusalem"
  }
 ]

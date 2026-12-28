@@ -1,3 +1,9 @@
+# Videos 27–29 · 2026-12-28
+
+Core tags on all three posts: #seotips, #websitetips, #marketingtips, #smallbusinessowner. Fifth test tag per video: #googleseo (27), #chatgpt (28), #googleads (29). Free TikTok search top-10 view medians could not be collected on 28 Dec because the tag page triggered a slider CAPTCHA. Studio's own free hashtag suggestions showed #googleseo at 13.5K posts and #chatgpt at 9.1M posts; #googleads was chosen from topic fit and is a new test tag to watch at the 24 h check. No tags from "Tags to drop" were used.
+
+All three use the highlighted example on frame zero per the [28 Dec brief](insights/2026-12-28.md), fictional businesses and clearly labelled Example data, and distinct presenters in the six-person rotation: 27 Apricot/Andrew, 28 Coral/Ava, 29 Cobalt/Guy. Reviewed all three 24-frame sample sheets, 8-frame HOOK contact sheets at profile-grid 3:4 with sound off, 0 unmatched words in each timing file and ffprobe 1080x1920 H.264/AAC at 30 fps (24.49 s, 21.13 s, 27.48 s). All three covers were uploaded as 1080x1920 PNGs in Edit cover before scheduling and verified in the Studio 4:3 profile preview and content list. Music copyright and Content check lite both reported No issues found before each Schedule click (28 needed a longer wait for the content check). Verified times, Everyone, full five-tag captions and thumbnails in the content list.
+
 # Videos 25–26 · 2026-12-27
 
 Retested the two single-observation tags in the [analyst brief](insights/2026-12-27.md). The four core tags are unchanged. Free TikTok Studio suggestions on 27 Dec showed these rounded post counts. The earlier column uses the channel’s 25 Dec sample of the first ten search results for each tag. Neither measures future reach.
