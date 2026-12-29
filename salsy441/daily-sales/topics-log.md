@@ -92,3 +92,4 @@
 
 - 2026-12-29 | Get obsessed with the work: nobody claps for your first $10K (replaces the 15:20 post, deleted before it published) | networth-first-10k.mp4 | style: story-counter | scheduled 2026-12-29 08:40 ET / 15:40 Israel | cover default (frame 0 hook) | #moneytok #money #wealth #entrepreneur #mindset
 - 2026-12-29 | Your first 100 calls will sound like no, call them anyway (replaces the 19:40 post, deleted before it published) | first-100-calls.mp4 | style: story-counter | scheduled 2026-12-29 12:20 ET / 19:20 Israel | cover default (frame 0 hook) | #salestok #sales #salestips #entrepreneur #coldcalling
+- 2026-12-29 | Stop buying things to look rich, buy assets first (replaces the 22:50 post, deleted before it published) | stop-looking-rich.mp4 | style: story-counter | scheduled 2026-12-29 15:55 ET / 22:55 Israel | cover default (frame 0 hook) | #moneytok #money #wealth #entrepreneur #financialfreedom
