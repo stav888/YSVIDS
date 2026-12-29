@@ -1,0 +1,9 @@
+{
+  "slug": "stop-looking-rich",
+  "label": "EXAMPLE ASSETS",
+  "hook": ["STOP BUYING THINGS", "TO LOOK RICH."],
+  "voice": ["Stop buying things to look rich.", "Assets look boring.", "Buy them anyway.", "Year five? They pay you.", "Then they buy your things.", "They'll call you lucky."],
+  "captions": [["Assets look", "boring."], ["Buy them", "anyway."], ["Year five?", "They pay you."], ["Then they buy", "your things."], ["They'll call you", "lucky."]],
+  "start": 940, "milestone": 1000, "final": 128500,
+  "days": [200, 230, 900, 1825, 2500]
+}

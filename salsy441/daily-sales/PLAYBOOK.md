@@ -2,6 +2,9 @@
 
 Goal: 3 new 9:16 videos per day, 30-45 s, English, in the style of `C:\Users\Stav\OpenBot\Shared\Videos\sales-10x-rule.mp4`. That means a simple vector character with kinetic word-by-word typography on a light background, a voiceover, pop and chime sound effects, and a "Follow for more" ending. No paid AI generation. Everything is built in code.
 
+## STORY COUNTER STYLE (user approved 2026-12-29; current style for all daily videos)
+Build videos only as described in [`../story-counter/README.md`](../story-counter/README.md): one JSON spec per video, then `make.py`. Length 13.8 s. This replaces the style, length, script, render, mix and "Follow for more" parts below (STYLE v2, Pipeline steps 1-8, the A/B colour test). Topic choice by search demand, hook ideas, captions, tags, cover, photo/story and publishing rules below still apply.
+
 ## STYLE v2 (user approved 2026-12-21; use from 2026-12-23, replaces the light engine.py look)
 Black starfield background, white stick figures, big white title with a small tracked-caps line above, free generated background music ducked under the voice. Sketch: `Shared\Videos\sketch\salsy-style-sketch-first-to-reply.mp4`.
 - Library `stick\stick.py`, template `stick\example_render.py` (the approved sketch). Per day: folder `daily-sales\YYYY-MM-DD-N\` with `tts.py` (copy from `style-sketch\tts.py`) and `render.py` = copy of the template with new SCENES (start times from word indexes, `T(i)`), and a new `world(d, t)` metaphor. Hook scene at frame 0 as before (rules in the Hook section still apply).

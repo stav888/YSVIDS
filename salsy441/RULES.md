@@ -16,7 +16,7 @@ Rules the agent follows that are not (fully) in `AGENTS.md` or `daily-sales/PLAY
 - No real person's name, quote or likeness. Ideas only.
 - Each topic is new (check `topics-log.md`) and logged after use.
 - Videos are built in code, no paid AI generation.
-- Style: stick figure v2 (black starfield, white stick figures; approved 2026-12-21, in use since 2026-12-23), a separate animation per video (never reuse the same animation with a new voice). Never use the retired light-background `sales10x`/`engine.py` template; check the frame-0 preview is black before rendering. A/B tests: two accent colours (green / yellow), a different animation each time; compare views after about 48 h.
+- Style: story counter (approved 2026-12-29, see `story-counter/README.md`); it replaces stick figure v2 for videos. Change hook, label, numbers and story in every video. Old note, stick figure v2 (black starfield, white stick figures; approved 2026-12-21, in use since 2026-12-23), a separate animation per video (never reuse the same animation with a new voice). Never use the retired light-background `sales10x`/`engine.py` template; check the frame-0 preview is black before rendering. A/B tests: two accent colours (green / yellow), a different animation each time; compare views after about 48 h.
 
 ## Cover frame (HOOK, owner rule 2026-12-24)
 - Design frame 0 as the cover (full short title inside the centre 3:4 crop; on 1080x1920, y 240 to 1680).

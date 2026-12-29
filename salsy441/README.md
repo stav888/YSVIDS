@@ -9,12 +9,11 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 3. `daily-sales/week-plan.md`, `search-topics.md`, `topics-log.md`: what to make next and what was already made.
 4. `daily-sales/tags-results.csv`, `retention.csv`, `GROWTH-STRATEGY.md`: results and the plan to grow views.
 
-## Current style (stick v2, approved 2026-12-21, used since 2026-12-23)
-- Black background, white stick figures, big white title, free generated background music ducked under the voice, soft sound effects.
-- Videos are about 20-40 s. Frame 0 shows the whole title, but the cover frame is picked by the strongest HOOK beat from a 6-8 frame contact sheet, not by a fixed second; if frame 0 wins, keep the default (see [WORKFLOW.md](../WORKFLOW.md#cover-frame) and [RULES.md](RULES.md#cover-frame-hook)).
-- Every video gets its own animation (scenes, props, motion, sound effects), not only new text. Add a new "world" function per topic (example: `daily-sales/samples/sample-10s/render3.py`).
-- Colour A/B test since 2026-12-22: accent green (#2EE59D) or yellow (#FFD60A) alternates by video. Log `style: stick-v2` and the accent in `topics-log.md`; compare views and retention after 48 h, as a hint only.
-- The older light vector style (`engine.py`) is no longer the default.
+## Current style (story counter, approved 2026-12-29)
+- How to make it: [story-counter/README.md](story-counter/README.md). 13.8 s, black and white, faceless figure at a desk, big example money counter, hook on screen from frame 0, voice and short captions.
+- One JSON spec per video in `story-counter/specs/`; `make.py` builds voice, picture and sound.
+- Always keep the `EXAMPLE` label and the disclaimer. Log `style: story-counter` in `topics-log.md`.
+- Older styles (stick v2, light vector `engine.py`) are no longer used for daily videos.
 
 ## Daily routine
 - Topics come from real TikTok search demand (Creator Search Insights), each video targets one phrase.
@@ -26,6 +25,7 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 | Path | What it is |
 |---|---|
 | `daily-sales/PLAYBOOK.md` | daily procedure |
+| `story-counter/` | the current video style: `make.py`, `render.py`, `specs/` |
 | `daily-sales/stick/` | the stick-style library: `stick.py`, `props.py`, `sfx.py`, `music.py`, `mix.ps1`, template `example_render.py` |
 | `daily-sales/engine.py` | older light-style renderer (kept for reference) |
 | `daily-sales/voice_fix.py`, `qa_tts.py` | voice clean-up and audio checks |
@@ -41,10 +41,10 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 
 ## How to make a video (short)
 1. Pick the next topic from `week-plan.md`; check it is not in `topics-log.md`.
-2. Write 60-90 words with a hook of at most 7 words; run `tts.py` (free Edge voice).
-3. Copy `stick/example_render.py`, set scenes and the topic animation; preview PNGs with `PREVIEW=0,3,6`.
-4. Render, then `powershell stick\mix.ps1 <dir> <out.mp4>` (music + effects).
-5. Check with ffprobe: 1080x1920, audio present. Look at a contact sheet of frames.
+2. Copy a spec in `story-counter/specs/` and write the hook, 6 voice lines, captions and numbers.
+3. `python -B make.py specs/<name>.json <output-folder>` in `story-counter/`.
+4. Check the 5-frame contact sheet.
+5. Full rules: [story-counter/README.md](story-counter/README.md).
 6. Caption, cover check, schedule, verify in the TikTok Studio content list, log in `topics-log.md`. Commit and push.
 
 ## Setup for a new user (about 15 minutes)

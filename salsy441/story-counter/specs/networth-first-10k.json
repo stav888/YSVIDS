@@ -1,0 +1,24 @@
+{
+  "slug": "networth-first-10k",
+  "label": "EXAMPLE NET WORTH",
+  "hook": ["NOBODY CLAPS", "FOR YOUR FIRST $10K."],
+  "voice": [
+    "Nobody claps for your first ten thousand.",
+    "Year one feels like nothing.",
+    "So get obsessed with the work.",
+    "Year three? It compounds.",
+    "And the money will follow.",
+    "They'll call it luck."
+  ],
+  "captions": [
+    ["Year one feels", "like nothing."],
+    ["So get obsessed", "with the work."],
+    ["Year three?", "It compounds."],
+    ["And the money", "will follow."],
+    ["They'll call it", "luck."]
+  ],
+  "start": 9847,
+  "milestone": 10000,
+  "final": 444306,
+  "days": [365, 380, 700, 1000, 1095]
+}
