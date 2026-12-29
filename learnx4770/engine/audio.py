@@ -14,14 +14,15 @@ LINES = [l["t"] for l in CONT["lines"]]
 GAP, LEAD, TAIL = 0.22, 0.15, 1.6
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 
-SEM = asyncio.Semaphore(3)
+SEM = asyncio.Semaphore(1)
 async def say(i, text):
     async with SEM:
         for n in range(4):
             try: return await say1(i, text)
             except edge_tts.exceptions.NoAudioReceived:
+                print('retry', VID, 'line', i, 'attempt', n, flush=True)
                 if n == 3: raise
-                await asyncio.sleep(1+n)
+                await asyncio.sleep(2+n*2)
 
 async def say1(i, text):
     audio, words = b"", []

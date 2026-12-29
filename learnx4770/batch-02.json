@@ -391,5 +391,80 @@
   "testTag": "#tiktokmarketing",
   "scheduled": "2026-12-28 22:30 Asia/Jerusalem",
   "status": "Scheduled in TikTok Studio, verified in the content list on 2026-12-28 at 13:15 Asia/Jerusalem. Content check lite and music check: No issues found. The fifth tag #tiktokmarketing is untested and not in the analyst brief."
+ },
+ {
+  "id": "32-queries",
+  "topic": "Find real customer questions in the Search Console Queries tab",
+  "title": "Find Questions in Search Console",
+  "caption": "Find Questions in Search Console #seotips #websitetips #marketingtips #smallbusinessowner #googleseo",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleseo"
+  ],
+  "source": "https://support.google.com/webmasters/answer/17010961?hl=en",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/17011259?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted how much does installation cost query row, Example data label and the Mint presenter with eyes open, open smile and raised hand inside the 3:4 crop; stronger than frames 0 and 0.333 s where the mouth is closed.",
+  "style": "mint",
+  "voice": "en-US-EmmaNeural",
+  "testTag": "#googleseo",
+  "tagCheck": "Free TikTok search top-10 view median 6,934 for #googleseo; core tags #seotips #websitetips #marketingtips #smallbusinessowner kept from own results.",
+  "scheduled": "2026-12-29 15:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "33-structure",
+  "topic": "Structure a clear self-contained answer for Google AI Overviews",
+  "title": "Structure Answers for AI Overviews",
+  "caption": "Structure Answers for AI Overviews #seotips #websitetips #marketingtips #smallbusinessowner #chatgpt",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#chatgpt"
+  ],
+  "source": "https://developers.google.com/search/docs/appearance/ai-features",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/16984139?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title on the dark banner, highlighted Pickup tune-up  row, Example data label and the Apricot presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "apricot",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#chatgpt",
+  "tagCheck": "Free TikTok search top-10 view median 72,900 for #chatgpt (retest, own 1 post 128 views); #aioverviews median 43.5 so not used.",
+  "scheduled": "2026-12-29 20:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "34-bookings",
+  "topic": "Compare two ad campaigns by bookings with Google Ads conversion goals",
+  "title": "Which Ad Wins Bookings?",
+  "caption": "Which Ad Wins Bookings? #seotips #websitetips #marketingtips #smallbusinessowner #leadgeneration",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#leadgeneration"
+  ],
+  "source": "https://support.google.com/google-ads/answer/11459091?hl=en",
+  "additionalSources": [
+   "https://support.google.com/google-ads/answer/13489421?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Ad A 20 leads / 2 booked row, Example data label and the Coral presenter with eyes open, open smile and raised hand inside the 3:4 crop; frame 1.200 s loses the open smile.",
+  "style": "coral",
+  "voice": "en-US-AvaNeural",
+  "testTag": "#leadgeneration",
+  "tagCheck": "Free TikTok search top-10 view median 5,870 for #leadgeneration (new fifth tag); #googleads median 1,909.",
+  "scheduled": "2026-12-30 01:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
  }
 ]

@@ -71,3 +71,13 @@ Supplementary production for the 17:30 and 22:30 slots on 2026-12-28. See [scrip
 |---|---|---|---|
 | 30-wasted-clicks | Google Ads: Spot Wasted Clicks | Open Campaigns, Insights and reports, Search terms, then add a wasted query as a negative keyword. | [Search terms report](https://support.google.com/google-ads/answer/7102466?hl=en), [Negative keywords](https://support.google.com/google-ads/answer/7102298?hl=en) |
 | 31-comments | Turn Comments Into Demos | Answer one repeated question with a short video reply under the comment, then check the answer is true before posting. | [TikTok newsroom: reply to comments with video](https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video) |
+
+## Videos 32 to 34
+
+Produced and scheduled on 2026-12-29 from the [29 Dec brief](insights/2026-12-29.md). See [scripts](engine/content.json), [tags, HOOK covers and scheduled times](batch-02.json). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified sources |
+|---|---|---|---|
+| 32-queries | Find Questions in Search Console | Open Performance > Search results > Queries, sort by Impressions (times shown), click one question, then use the real words on a service page and FAQ. | [Common tasks](https://support.google.com/webmasters/answer/17010961?hl=en), [Dimensions](https://support.google.com/webmasters/answer/17011259?hl=en) |
+| 33-structure | Structure Answers for AI Overviews | Put one self-contained answer with heading, price and conditions on a crawlable page, keep facts current, then check clicks and impressions in the Generative AI performance report. | [Optimizing for generative AI features](https://developers.google.com/search/docs/appearance/ai-features), [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en) |
+| 34-bookings | Which Ad Wins Bookings? | Compare two campaigns at the same $100 spend: 20 leads at 10% booked (2) against 10 leads at 30% booked (3), then open Goals > Conversions > Summary for qualified and converted leads. | [Qualified and converted leads](https://support.google.com/google-ads/answer/11459091?hl=en), [High-quality leads](https://support.google.com/google-ads/answer/13489421?hl=en) |

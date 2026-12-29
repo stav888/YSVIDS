@@ -3738,346 +3738,909 @@
    }
   ]
  },
-
-  {
-    "id": "30-wasted-clicks",
-    "topic": "Spot wasted Google Ads clicks with the search terms report (PPC, bakery example, static opening)",
-    "source": [
-      "https://support.google.com/google-ads/answer/7102466?hl=en",
-      "https://support.google.com/google-ads/answer/7102298?hl=en"
-    ],
-    "lines": [
-      {
-        "t": "Google Ads: Spot Wasted Clicks|Check the search terms first.",
-        "card": {
-          "type": "ui",
-          "app": "Google Ads · example",
-          "title": "Search terms",
-          "cover": true,
-          "icon": "graph",
-          "items": [
-            [
-              "row",
-              "cake jobs",
-              "2 clicks",
-              ""
-            ],
-            [
-              "row",
-              "order birthday cake",
-              "9 clicks",
-              ""
-            ],
-            [
-              "text",
-              "Bakery campaign · example",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "This bakery sells cakes.|*Cake jobs* is not a *customer*.",
-        "card": {
-          "type": "ui",
-          "app": "Google Ads · example",
-          "title": "Search terms",
-          "items": [
-            [
-              "row",
-              "cake jobs",
-              "2 clicks",
-              "hi"
-            ],
-            [
-              "row",
-              "order birthday cake",
-              "9 clicks",
-              ""
-            ],
-            [
-              "text",
-              "Offer: cake orders",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Open *Search terms* under|Insights and reports.",
-        "card": {
-          "type": "ui",
-          "app": "Google Ads",
-          "title": "Menu path",
-          "items": [
-            [
-              "text",
-              "Campaigns  ›  Insights and reports  ›  Search terms",
-              "blue"
-            ],
-            [
-              "row",
-              "cake jobs",
-              "2 clicks",
-              "hi"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Tick the mismatch.|Click *Add as negative keyword*.",
-        "card": {
-          "type": "ui",
-          "app": "Google Ads · example",
-          "title": "Add as negative",
-          "items": [
-            [
-              "row",
-              "cake jobs",
-              "2 clicks",
-              "hi"
-            ],
-            [
-              "text",
-              "Add as negative keyword",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Only exclude a term|the business does not want.|Hiring? *Keep it.*",
-        "card": {
-          "type": "ui",
-          "app": "Your checklist",
-          "title": "Before excluding",
-          "items": [
-            [
-              "row",
-              "Offer",
-              "Cake orders",
-              ""
-            ],
-            [
-              "row",
-              "cake jobs",
-              "Hiring? Keep",
-              "hi"
-            ],
-            [
-              "text",
-              "Check the offer first",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Then compare *qualified inquiries*|after the change.",
-        "card": {
-          "type": "ui",
-          "app": "Lead log · example",
-          "title": "Weekly check",
-          "items": [
-            [
-              "row",
-              "Wasted clicks",
-              "Reviewed",
-              "ok"
-            ],
-            [
-              "row",
-              "Qualified inquiries",
-              "Compared",
-              "hi"
-            ],
-            [
-              "text",
-              "Same offer, same week",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      }
-    ]
-  },
-  {
-    "id": "31-comments",
-    "topic": "Turn a recurring comment into an anonymized video reply (organic social, static opening)",
-    "source": [
-      "https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video"
-    ],
-    "lines": [
-      {
-        "t": "Turn Comments Into Demos|*One* repeated question.",
-        "card": {
-          "type": "ui",
-          "app": "Comment · example",
-          "title": "Comments",
-          "cover": true,
-          "icon": "lens",
-          "items": [
-            [
-              "text",
-              "Do you deliver on Sundays?",
-              "blue"
-            ],
-            [
-              "row",
-              "Asked",
-              "3 times",
-              ""
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Remove the name.|Keep the question.",
-        "card": {
-          "type": "ui",
-          "app": "Reply draft · example",
-          "title": "Anonymized",
-          "items": [
-            [
-              "text",
-              "A customer asked:",
-              "blue"
-            ],
-            [
-              "text",
-              "Do you deliver on Sundays?",
-              ""
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Answer on screen|with *one* check.",
-        "card": {
-          "type": "ui",
-          "app": "Your hours · example",
-          "title": "Sunday",
-          "items": [
-            [
-              "row",
-              "Sunday",
-              "Closed",
-              "hi"
-            ],
-            [
-              "row",
-              "Delivery",
-              "Weekdays only",
-              ""
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Check the hours page|before you reply.",
-        "card": {
-          "type": "ui",
-          "app": "Your hours · example",
-          "title": "Hours page",
-          "items": [
-            [
-              "row",
-              "Sunday",
-              "Closed",
-              "hi"
-            ],
-            [
-              "text",
-              "Last edited · example",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Reply with a video|under the comment.",
-        "card": {
-          "type": "ui",
-          "app": "TikTok · example",
-          "title": "Video reply",
-          "items": [
-            [
-              "text",
-              "Video reply under the comment",
-              "blue"
-            ],
-            [
-              "row",
-              "Answer",
-              "One screen, one check",
-              ""
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Watch saves|and specific follow-ups.",
-        "card": {
-          "type": "ui",
-          "app": "Post insights · example",
-          "title": "Track",
-          "icon": "check",
-          "items": [
-            [
-              "row",
-              "Saves",
-              "5",
-              "hi"
-            ],
-            [
-              "row",
-              "Specific follow-ups",
-              "2",
-              ""
-            ],
-            [
-              "text",
-              "Ignore generic likes",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      },
-      {
-        "t": "Check the answer is true|before you post it.",
-        "card": {
-          "type": "ui",
-          "app": "Your checklist",
-          "title": "Before posting",
-          "items": [
-            [
-              "row",
-              "Source",
-              "Your own hours",
-              "ok"
-            ],
-            [
-              "text",
-              "No name, no customer data",
-              "blue"
-            ]
-          ],
-          "foot": "Example data"
-        }
-      }
-    ]
-  }
-
+ {
+  "id": "30-wasted-clicks",
+  "topic": "Spot wasted Google Ads clicks with the search terms report (PPC, bakery example, static opening)",
+  "source": [
+   "https://support.google.com/google-ads/answer/7102466?hl=en",
+   "https://support.google.com/google-ads/answer/7102298?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Google Ads: Spot Wasted Clicks|Check the search terms first.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Search terms",
+     "cover": true,
+     "icon": "graph",
+     "items": [
+      [
+       "row",
+       "cake jobs",
+       "2 clicks",
+       ""
+      ],
+      [
+       "row",
+       "order birthday cake",
+       "9 clicks",
+       ""
+      ],
+      [
+       "text",
+       "Bakery campaign · example",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "This bakery sells cakes.|*Cake jobs* is not a *customer*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Search terms",
+     "items": [
+      [
+       "row",
+       "cake jobs",
+       "2 clicks",
+       "hi"
+      ],
+      [
+       "row",
+       "order birthday cake",
+       "9 clicks",
+       ""
+      ],
+      [
+       "text",
+       "Offer: cake orders",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Search terms* under|Insights and reports.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads",
+     "title": "Menu path",
+     "items": [
+      [
+       "text",
+       "Campaigns  ›  Insights and reports  ›  Search terms",
+       "blue"
+      ],
+      [
+       "row",
+       "cake jobs",
+       "2 clicks",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Tick the mismatch.|Click *Add as negative keyword*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Add as negative",
+     "items": [
+      [
+       "row",
+       "cake jobs",
+       "2 clicks",
+       "hi"
+      ],
+      [
+       "text",
+       "Add as negative keyword",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Only exclude a term|the business does not want.|Hiring? *Keep it.*",
+    "card": {
+     "type": "ui",
+     "app": "Your checklist",
+     "title": "Before excluding",
+     "items": [
+      [
+       "row",
+       "Offer",
+       "Cake orders",
+       ""
+      ],
+      [
+       "row",
+       "cake jobs",
+       "Hiring? Keep",
+       "hi"
+      ],
+      [
+       "text",
+       "Check the offer first",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Then compare *qualified inquiries*|after the change.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Weekly check",
+     "items": [
+      [
+       "row",
+       "Wasted clicks",
+       "Reviewed",
+       "ok"
+      ],
+      [
+       "row",
+       "Qualified inquiries",
+       "Compared",
+       "hi"
+      ],
+      [
+       "text",
+       "Same offer, same week",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "31-comments",
+  "topic": "Turn a recurring comment into an anonymized video reply (organic social, static opening)",
+  "source": [
+   "https://newsroom.tiktok.com/en-us/product-tutorial-reply-to-comments-with-video"
+  ],
+  "lines": [
+   {
+    "t": "Turn Comments Into Demos|*One* repeated question.",
+    "card": {
+     "type": "ui",
+     "app": "Comment · example",
+     "title": "Comments",
+     "cover": true,
+     "icon": "lens",
+     "items": [
+      [
+       "text",
+       "Do you deliver on Sundays?",
+       "blue"
+      ],
+      [
+       "row",
+       "Asked",
+       "3 times",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Remove the name.|Keep the question.",
+    "card": {
+     "type": "ui",
+     "app": "Reply draft · example",
+     "title": "Anonymized",
+     "items": [
+      [
+       "text",
+       "A customer asked:",
+       "blue"
+      ],
+      [
+       "text",
+       "Do you deliver on Sundays?",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Answer on screen|with *one* check.",
+    "card": {
+     "type": "ui",
+     "app": "Your hours · example",
+     "title": "Sunday",
+     "items": [
+      [
+       "row",
+       "Sunday",
+       "Closed",
+       "hi"
+      ],
+      [
+       "row",
+       "Delivery",
+       "Weekdays only",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the hours page|before you reply.",
+    "card": {
+     "type": "ui",
+     "app": "Your hours · example",
+     "title": "Hours page",
+     "items": [
+      [
+       "row",
+       "Sunday",
+       "Closed",
+       "hi"
+      ],
+      [
+       "text",
+       "Last edited · example",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Reply with a video|under the comment.",
+    "card": {
+     "type": "ui",
+     "app": "TikTok · example",
+     "title": "Video reply",
+     "items": [
+      [
+       "text",
+       "Video reply under the comment",
+       "blue"
+      ],
+      [
+       "row",
+       "Answer",
+       "One screen, one check",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Watch saves|and specific follow-ups.",
+    "card": {
+     "type": "ui",
+     "app": "Post insights · example",
+     "title": "Track",
+     "icon": "check",
+     "items": [
+      [
+       "row",
+       "Saves",
+       "5",
+       "hi"
+      ],
+      [
+       "row",
+       "Specific follow-ups",
+       "2",
+       ""
+      ],
+      [
+       "text",
+       "Ignore generic likes",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the answer is true|before you post it.",
+    "card": {
+     "type": "ui",
+     "app": "Your checklist",
+     "title": "Before posting",
+     "items": [
+      [
+       "row",
+       "Source",
+       "Your own hours",
+       "ok"
+      ],
+      [
+       "text",
+       "No name, no customer data",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "32-queries",
+  "topic": "Find real customer questions in the Search Console Queries tab",
+  "source": [
+   "https://support.google.com/webmasters/answer/17010961?hl=en",
+   "https://support.google.com/webmasters/answer/17011259?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Find Questions in Search Console|See the exact *queries*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Performance › Queries",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "how much does installation cost",
+       "148 shown",
+       "hi"
+      ],
+      [
+       "row",
+       "bike tune-up near me",
+       "92 shown",
+       ""
+      ],
+      [
+       "text",
+       "Queries tab · example",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Performance*|then *Search results*|in Search Console.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Navigation",
+     "items": [
+      [
+       "text",
+       "Performance  ›  Search results",
+       "blue"
+      ],
+      [
+       "row",
+       "Date range",
+       "Last 28 days",
+       ""
+      ],
+      [
+       "row",
+       "Search type",
+       "Web",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click the *Queries* tab.|These are search terms|that showed your site.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Queries",
+     "items": [
+      [
+       "head",
+       "Search term",
+       "Times shown"
+      ],
+      [
+       "row",
+       "how much does installation cost",
+       "148",
+       "hi"
+      ],
+      [
+       "row",
+       "bike tune-up near me",
+       "92",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Sort by *Impressions*|to find the questions|you didn't *expect*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Sort by Impressions",
+     "items": [
+      [
+       "text",
+       "Impressions = times shown",
+       "blue"
+      ],
+      [
+       "row",
+       "how much does installation cost",
+       "148",
+       "hi"
+      ],
+      [
+       "row",
+       "do you sell parts",
+       "61",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click one *question*|to see which pages|showed up for it.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Query filter",
+     "items": [
+      [
+       "text",
+       "Query: installation cost",
+       "blue"
+      ],
+      [
+       "row",
+       "Pages tab",
+       "2 pages",
+       "hi"
+      ],
+      [
+       "row",
+       "Clicks",
+       "4",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use those *real words*|on your service page|and in a short *FAQ*.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Answer the question",
+     "items": [
+      [
+       "head",
+       "Question",
+       "Where to answer"
+      ],
+      [
+       "row",
+       "Installation cost",
+       "Service page",
+       "hi"
+      ],
+      [
+       "row",
+       "Parts?",
+       "Short FAQ",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for *more* free|local *Google* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "33-structure",
+  "topic": "Structure a clear self-contained answer for Google AI Overviews",
+  "source": [
+   "https://developers.google.com/search/docs/appearance/ai-features",
+   "https://support.google.com/webmasters/answer/16984139?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Structure Answers for AI Overviews|One clear *block* per question.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Tune-up cost",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Pickup tune-up",
+       "$45",
+       "hi"
+      ],
+      [
+       "row",
+       "Mobile visit",
+       "$60",
+       ""
+      ],
+      [
+       "text",
+       "One answer, with conditions",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google's AI features|use *crawlable pages*|from Search.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "How AI features use pages",
+     "items": [
+      [
+       "text",
+       "From the Google Search index",
+       "blue"
+      ],
+      [
+       "row",
+       "Page must be indexed",
+       "Yes",
+       "hi"
+      ],
+      [
+       "row",
+       "Content",
+       "Publicly crawlable",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Give each question|a *heading*|and a short *direct answer*.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Service page",
+     "items": [
+      [
+       "text",
+       "Heading: Tune-up cost",
+       "blue"
+      ],
+      [
+       "row",
+       "First paragraph",
+       "$45 pickup, $60 mobile",
+       "hi"
+      ],
+      [
+       "row",
+       "Extra parts",
+       "Quoted first",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep prices, *hours|and conditions*|accurate and up to date.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Check the facts",
+     "items": [
+      [
+       "row",
+       "Price",
+       "Updated Dec 2026",
+       "hi"
+      ],
+      [
+       "row",
+       "Sunday hours",
+       "Closed",
+       ""
+      ],
+      [
+       "text",
+       "Fix errors on your own page",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Write for *people* first.|Clear sections and headings|help everyone.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "People-first structure",
+     "items": [
+      [
+       "text",
+       "Headings and short paragraphs",
+       "blue"
+      ],
+      [
+       "row",
+       "Special AI files",
+       "Not needed",
+       "hi"
+      ],
+      [
+       "row",
+       "Tiny text chunks",
+       "Not required",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the *Generative AI* report|in Search Console|for clicks and impressions.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Generative AI performance",
+     "items": [
+      [
+       "text",
+       "AI Overviews · AI Mode",
+       "blue"
+      ],
+      [
+       "row",
+       "Clicks",
+       "Tracked",
+       "hi"
+      ],
+      [
+       "row",
+       "Impressions",
+       "Tracked",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "No special markup|*guarantees* a mention.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "34-bookings",
+  "topic": "Compare two ad campaigns by bookings with Google Ads conversion goals",
+  "source": [
+   "https://support.google.com/google-ads/answer/11459091?hl=en",
+   "https://support.google.com/google-ads/answer/13489421?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Which Ad Wins Bookings?|Count *booked* jobs, not leads.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Two campaigns",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Ad A",
+       "20 leads · 2 booked",
+       "hi"
+      ],
+      [
+       "row",
+       "Ad B",
+       "10 leads · 3 booked",
+       ""
+      ],
+      [
+       "text",
+       "Same $100 spend",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Same *$100* spend.|Ad A brought *20 leads;|Ad B brought *10*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Campaigns",
+     "items": [
+      [
+       "row",
+       "Ad A leads",
+       "20",
+       "hi"
+      ],
+      [
+       "row",
+       "Ad B leads",
+       "10",
+       ""
+      ],
+      [
+       "row",
+       "Spend each",
+       "$100",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Now check how many|actually *booked*.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Booked jobs",
+     "items": [
+      [
+       "head",
+       "Campaign",
+       "Booked"
+      ],
+      [
+       "row",
+       "Ad A: 20 × 10%",
+       "2",
+       ""
+      ],
+      [
+       "row",
+       "Ad B: 10 × 30%",
+       "3",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Ad B has *fewer leads|but more bookings*|from the same spend.",
+    "card": {
+     "type": "ui",
+     "app": "Your math · example",
+     "title": "Compare outcomes",
+     "items": [
+      [
+       "row",
+       "Ad A",
+       "2 booked",
+       ""
+      ],
+      [
+       "row",
+       "Ad B",
+       "3 booked",
+       "hi"
+      ],
+      [
+       "text",
+       "Lead count alone can mislead",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "In Google Ads, open *Goals,|then *Conversions,|then *Summary*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads",
+     "title": "Menu path",
+     "items": [
+      [
+       "text",
+       "Goals  ›  Conversions  ›  Summary",
+       "blue"
+      ],
+      [
+       "row",
+       "Qualified lead",
+       "Offline check",
+       "hi"
+      ],
+      [
+       "row",
+       "Converted lead",
+       "Booked job",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Mark *qualified* leads|and *converted* leads|from your own records.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads",
+     "title": "Conversion goals",
+     "items": [
+      [
+       "row",
+       "Qualified lead",
+       "Interested",
+       ""
+      ],
+      [
+       "row",
+       "Converted lead",
+       "Closed deal",
+       "hi"
+      ],
+      [
+       "text",
+       "Import from CRM or files",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check *job value* too|before you pick a winner.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ }
 ]
