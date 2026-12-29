@@ -5,13 +5,13 @@ TikTok channel [@learnx101](https://www.tiktok.com/@learnx101): practical market
 **[Watch by topic](WATCH.md)** · [Marketing plan](GROWTH.md) · [Next topics](TOPICS.md) · [Community](OUTREACH.md) · [Latest analyst reports](insights/)
 
 ## Production dashboard
-- [27 Dec review](insights/2026-12-27.md) · 15 published videos inspected. All 15 showed the main drop at 0:01. Three under 50 views need counter checks before any removal. Test a visible example in the opening second.
-- 28 Dec stats check · 20 published posts, 3 strictly under 50 views (2, 0, 0) held for counter and reach checks; nothing deleted. Latest [retention and analyst reports](insights/) stay linked here.
+- [29 Dec retention capture](insights/retention-2026-12-29.md) · 20 mature posts, median 127.5 views; the 3 under 50 views (2, 0, 0) stay held for counter and reach checks. [27 Dec review](insights/2026-12-27.md) and [28 Dec brief](insights/2026-12-28.md) remain available.
+- 29 Dec stats check · 25 published posts, no scheduled posts, 3 strictly under 50 views (2, 0, 0) held for counter and reach checks; nothing deleted. Latest [retention and analyst reports](insights/) stay linked here.
 - Read the latest dated brief before choosing each batch. Log the test, control, publication time and follow-up. Keep the history below intact.
 
 ## Upcoming supplementary posts
 
-Studio showed no scheduled posts on 28 Dec. Move each row into the published table after checking publication. The final tag is the trial.
+Studio showed no scheduled posts on 29 Dec. Move each row into the published table after checking publication. The final tag is the trial.
 
 ## Start here
 1. [`skill/SKILL.md`](skill/SKILL.md): the full procedure, from topic to a scheduled post (in Hebrew).
@@ -66,51 +66,56 @@ The browser path and version are set at the top of `render.js`; change them to m
 
 ## Views per day: this week vs last week
 
-Source: TikTok Studio analytics, "video views", read 2026-12-28 (data goes up to 26 Dec; 27-28 Dec not yet in the chart). This week = Sun 20 - Sat 26 Dec, last week = Sun 13 - Sat 19 Dec. The account opened on 17 Dec, so earlier days are 0.
+Source: TikTok Studio analytics, "video views", read 2026-12-29 (data goes up to 27 Dec; 28-29 Dec not yet in the chart). This week = the last 7 days, Mon 21 - Sun 27 Dec; last week = Mon 14 - Sun 20 Dec (Studio showed no data before 21 Dec, so earlier days are 0).
 
 ```mermaid
 xychart-beta
     title "Video views per day (learnx4770)"
-    x-axis [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
-    y-axis "Views" 0 --> 600
-    line [0, 1, 7, 219, 565, 507, 600]
+    x-axis [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
+    y-axis "Views" 0 --> 800
+    line [1, 7, 219, 565, 507, 600, 655]
     line [0, 0, 0, 0, 0, 0, 0]
 ```
 
-Line 1 = this week (20-26 Dec), line 2 = last week (13-19 Dec).
+Line 1 = this week (21-27 Dec), line 2 = last week (14-20 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
+| Sun | 655 (27 Dec) | 0 (20 Dec) |
 | Sat | 600 (26 Dec) | 0 (19 Dec) |
 | Fri | 507 (25 Dec) | 0 (18 Dec) |
 | Thu | 565 (24 Dec) | 0 (17 Dec) |
 | Wed | 219 (23 Dec) | 0 (16 Dec) |
 | Tue | 7 (22 Dec) | 0 (15 Dec) |
 | Mon | 1 (21 Dec) | 0 (14 Dec) |
-| Sun | 0 (20 Dec) | 0 (13 Dec) |
-| **Total** | **1899** | **0** |
+| **Total** | **2554** | **0** |
 
 ## Hashtags per post, by day
 
-🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-28: 15 posts qualified, channel median = 128 views, floor = 128 views. The posts younger than 24 h are ⬜ in their rows.
+🟦 = excellent and consistent: used in 2+ posts, median at least 25% above the channel median, and no post with it below the channel median (the floor, until there is enough data for a fixed number). 🟩 = tag median at least 25% above the channel median, 🟥 = at least 25% below, ⬜ = in between or no data yet (post younger than 24 h). Medians use only posts at least 24 h old. Read 2026-12-29: 20 posts qualified, channel median = 127.5 views, floor = 127.5 views. The 5 posts younger than 24 h are ⬜ in their rows.
 
 <details open>
 <summary><b>December 2026 (current month)</b></summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12‑28 | Add Products on Google | 104 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleproducts |
-| 12‑27 | Search Console: No Clicks? | 87 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlesearchconsole |
-| 12‑27 | Check Google Core Web Vitals | 73 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #seoperformance |
-| 12‑27 | Google Trends: Where to Bid? | 119 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #keywordresearch |
-| 12‑27 | Add Service Areas on Google | 100 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #serviceareabusiness |
+| 12‑29 | Calculate Cost Per Qualified Lead | 67 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleads |
+| 12‑28 | Turn Comments Into Demos | 84 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #tiktokmarketing |
+| 12‑28 | Check Your ChatGPT Sources | 83 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #chatgpt |
+| 12‑28 | Google Ads: Spot Wasted Clicks | 78 | ⬜ #googleads ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner |
+| 12‑28 | Can Google Read Your Pricing? | 182 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleseo |
+| 12‑28 | Add Products on Google | 130 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleproducts |
+| 12‑27 | Search Console: No Clicks? | 127 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlesearchconsole |
+| 12‑27 | Check Google Core Web Vitals | 74 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner 🟥 #seoperformance |
+| 12‑27 | Google Trends: Where to Bid? | 128 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #keywordresearch |
+| 12‑27 | Add Service Areas on Google | 110 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #serviceareabusiness |
 | 12‑27 | Post Updates on Google | 154 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleposts |
 | 12‑26 | Submit a Sitemap to Google | 123 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googleseo |
 | 12‑26 | Add Attributes on Google | 187 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner 🟩 #googleattributes |
-| 12‑26 | Google Trends: Compare Terms | 179 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner 🟩 #keywordresearch |
-| 12‑25 | Did Google Index Your Page? | 167 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner 🟩 #googlesearchconsole |
-| 12‑25 | Add Services on Google | 121 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #servicebusiness |
-| 12‑25 | 3 Google Maps Photo Ideas | 134 | ⬜ #aiseo ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #googlemybusiness |
+| 12‑26 | Google Trends: Compare Terms | 179 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #keywordresearch |
+| 12‑25 | Did Google Index Your Page? | 167 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlesearchconsole |
+| 12‑25 | Add Services on Google | 122 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #servicebusiness |
+| 12‑25 | 3 Google Maps Photo Ideas | 134 | ⬜ #seotips ⬜ #websitetips ⬜ #aiseo ⬜ #marketingtips ⬜ #googlemybusiness |
 | 12‑24 | Wrong Hours on Google? | 89 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner 🟥 #localbusiness |
 | 12‑24 | Missing from Google Maps? | 204 | ⬜ #seotips ⬜ #websitetips ⬜ #marketingtips ⬜ #smallbusinessowner ⬜ #googlebusinessprofile |
 | 12‑24 | One page can answer every call you get all day. | 147 | ⬜ #seotips ⬜ #websitetips 🟥 #smallbusinesstips ⬜ #marketingtips |

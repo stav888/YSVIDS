@@ -60,18 +60,18 @@ The six-video cycle starts at 22. Earlier defaults stay unchanged. IDs 16 and 19
 - Tags that bring no results (light red twice, or median below the floor over 2+ posts) are removed from the tags of future videos. Posted and scheduled videos stay unchanged.
 
 ### Tag lists
-Updated 2026-12-28 (15 posts at least 24 h old, channel median = 128 views, floor = 128 views).
-- **Proven tags (🟦, keep in rotation):** none yet (no tag has 2+ qualified posts with median at least 160 and no post below the floor).
-- **Good tags (🟩, keep as core):** #googleattributes (median 187, 1 post), #keywordresearch (median 179, 1 post), #googlesearchconsole (median 167, 1 post).
-- **Tags in between (⬜, keep using, watch):** #smallbusinessowner (median 154, 9 posts), #googleposts (median 154, 1 post), #websitetips (median 140.5, 12 posts), #marketingtips (median 140.5, 12 posts), #googlemybusiness (median 134, 1 post), #aiseo (median 131, 2 posts), #chatgpt (median 128, 1 post), #seotips (median 128, 15 posts), #googleseo (median 123, 1 post), #servicebusiness (median 121, 1 post).
-- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor), #googlebusinessprofile (median 102, 2 posts: 204 and 0, below floor; mixed evidence, worth a later retest). Single-post red tags to watch (need more data, do not drop on one post alone): #localbusiness (89), #searchconsole (2), #googlereviews (0), #localseo (0).
-- **New tags to watch (<24 h):** #googleproducts, #seoperformance, #serviceareabusiness (first seen 27-28 Dec posts), #googleseo (retest on 28 Dec 15:00), #chatgpt (retest on 28 Dec 20:00), #googleads (first seen 29 Dec 01:00).
+Updated 2026-12-29 (20 posts at least 24 h old, channel median = 127.5 views, floor = 127.5 views).
+- **Proven tags (🟦, keep in rotation):** none yet (no tag has 2+ qualified posts with median at least 159.4 and no post below the floor).
+- **Good tags (🟩, keep as core):** #googleattributes (median 187, 1 post).
+- **Tags in between (⬜, keep using, watch):** #googleposts (median 154, 1 post), #keywordresearch (median 153.5, 2 posts), #googlesearchconsole (median 147, 2 posts), #googlemybusiness (median 134, 1 post), #aiseo (median 131, 2 posts), #googleproducts (median 130, 1 post), #seotips (median 128, 18 posts), #marketingtips (median 128, 17 posts), #websitetips (median 128, 17 posts), #chatgpt (median 128, 1 post), #smallbusinessowner (median 127.5, 14 posts), #googleseo (median 123, 1 post), #servicebusiness (median 122, 1 post), #serviceareabusiness (median 110, 1 post).
+- **Tags to drop (🟥 twice, or median below the floor over 2+ posts):** #smallbusinesstips (median 2, 5 posts, below floor), #googlemaps (median 0, 2 posts, below floor), #googlebusinessprofile (median 102, 2 posts: 204 and 0, below floor; mixed evidence, worth a later retest). Single-post red tags to watch (need more data, do not drop on one post alone): #localbusiness (89), #seoperformance (74), #searchconsole (2), #googlereviews (0), #localseo (0).
+- **New tags to watch (<24 h):** #googleads (first seen 28-29 Dec posts), #tiktokmarketing (first seen 28 Dec 22:30), #googleseo (retest on 28 Dec 15:00), #chatgpt (retest on 28 Dec 20:00).
 
-## Notes from the 2026-12-28 check
-- What worked: 26 Dec reached 600 views, the best day so far (1899 over the 20-26 Dec window). #googleattributes (187), #keywordresearch (179) and #googlesearchconsole (167) are 🟩; #smallbusinessowner (154), #websitetips and #marketingtips (140.5 each) sit just below the 🟩 line at 160.
-- What did not: no 🟦 tag at the channel median of 128. #smallbusinesstips (median 2, 5 posts) and #googlemaps (0, 2 posts) stay out; #googlebusinessprofile joins the drop list on 204 and 0 (median 102, 2 posts), with mixed evidence for a later retest. #localbusiness (89), #searchconsole (2), #googlereviews (0) and #localseo (0) are single-post 🟥 to watch.
-- Low reach: the 3 posts strictly under 50 views (2, 0, 0 from 22-23 Dec) stay in place for counter and reach checks; nothing was deleted during this stats run.
-- Analytics lag: the Overview chart goes up to 26 Dec (600 views that day), while the Posts list already shows 27-28 Dec posts, so the chart and the post table cover slightly different windows.
+## Notes from the 2026-12-29 check
+- What worked: 27 Dec reached 655 views, the best day so far (2554 over the 21-27 Dec window, up from 1899 over 20-26 Dec). #googleattributes (187) stays 🟩, the only 🟩 tag.
+- What did not: #keywordresearch (179 then 128, median 153.5) and #googlesearchconsole (167 then 127, median 147) dropped from 🟩 to ⬜ once their second posts qualified. #seoperformance (74) is a new single-post 🟥 to watch. No 🟦 tag at the channel median of 127.5. #smallbusinesstips (2, 5 posts), #googlemaps (0, 2 posts) and #googlebusinessprofile (102, 2 posts) stay on the drop list.
+- Low reach: the 3 posts strictly under 50 views (2, 0, 0 from 22-23 Dec) passed their 72-hour recheck with conflicting counters; the remake review stays open and nothing was deleted.
+- Analytics lag: the Overview chart goes up to 27 Dec (655 views that day), while the Posts list already shows 28-29 Dec posts, so the chart and the post table cover slightly different windows.
 
 ## Tables
 - Every dated table in the repo is sorted newest first, never oldest first. Charts keep time left to right.
