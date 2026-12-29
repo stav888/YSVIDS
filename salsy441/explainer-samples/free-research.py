@@ -114,7 +114,7 @@ def draw(p, i, u, D, t):
     k = back(u / .35)
     if i == 0:
         m = smooth(u / (D * .85))
-        p.counter(540, 500, "EXAMPLE SALES", f"${int(48200 * m ** 1.6):,}")
+        p.counter(540, 390, "EXAMPLE SALES", f"${int(48200 * m ** 1.6):,}")
         n = 1 + int(m * 8)
         for j in range(n):
             x, y = 370 + j * 56, GROUND - j * 62
