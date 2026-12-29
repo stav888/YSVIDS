@@ -466,5 +466,51 @@
   "tagCheck": "Free TikTok search top-10 view median 5,870 for #leadgeneration (new fifth tag); #googleads median 1,909.",
   "scheduled": "2026-12-30 01:00 Asia/Jerusalem",
   "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "35-lead-forms",
+  "topic": "Trim LinkedIn Lead Forms (PPC, paid social, fewer form fields, static opening)",
+  "title": "Trim LinkedIn Lead Forms",
+  "caption": "Trim LinkedIn Lead Forms: ask only what you need. #seotips #websitetips #marketingtips #smallbusinessowner #linkedinads",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#linkedinads"
+  ],
+  "source": "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads/specs",
+  "additionalSources": [],
+  "coverSecond": 0,
+  "coverReason": "Frame 0 kept as cover: full two-line title inside the 3:4 crop, Form fields card with example data, presenter visible. Extra caption row removed from the cover card to fit the renderer limit.",
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural",
+  "testTag": "#linkedinads",
+  "tagCheck": "Not measured. #linkedinads is the untested fifth tag.",
+  "scheduled": "2026-12-29 17:30 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Cover uploaded before scheduling; content list shows Dec 29 5:30 PM Jerusalem, Everyone, 15 s."
+ },
+ {
+  "id": "36-snapchat",
+  "topic": "Show Snapchat Offers Early (paid social, offer in frame one, static opening)",
+  "title": "Show Snapchat Offers Early",
+  "caption": "Show Snapchat Offers Early: put the offer in frame one. #seotips #websitetips #marketingtips #smallbusinessowner #snapchatads",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#snapchatads"
+  ],
+  "source": "https://forbusiness.snapchat.com/blog/creative-best-practices-snapchat-for-business",
+  "additionalSources": [],
+  "coverSecond": 0,
+  "coverReason": "Frame 0 kept as cover: full two-line title inside the 3:4 crop, Bakery ad example card, female presenter visible.",
+  "style": "iris",
+  "voice": "en-US-JennyNeural",
+  "testTag": "#snapchatads",
+  "tagCheck": "Not measured. #snapchatads is the untested fifth tag. The Snap source is dated June 2020.",
+  "scheduled": "2026-12-29 22:30 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Cover uploaded before scheduling; content list shows Dec 29 10:30 PM Jerusalem, Everyone, 15 s."
  }
 ]

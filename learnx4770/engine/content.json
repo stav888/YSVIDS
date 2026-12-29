@@ -4642,5 +4642,270 @@
     }
    }
   ]
+ },
+ {
+  "id": "35-lead-forms",
+  "topic": "Trim LinkedIn Lead Forms (PPC, paid social, fewer form fields, static opening)",
+  "source": [
+   "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads/specs"
+  ],
+  "lines": [
+   {
+    "t": "Trim LinkedIn Lead Forms|Ask only what you need.",
+    "card": {
+     "type": "ui",
+     "app": "LinkedIn form · example",
+     "title": "Form fields",
+     "cover": true,
+     "icon": "graph",
+     "items": [
+      [
+       "row",
+       "First name",
+       "Prefilled",
+       ""
+      ],
+      [
+       "row",
+       "Email address",
+       "Prefilled",
+       ""
+      ],
+      [
+       "row",
+       "Company size",
+       "Question",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "LinkedIn’s spec page says|*3 to 4 fields* is recommended.",
+    "card": {
+     "type": "ui",
+     "app": "LinkedIn spec · official",
+     "title": "Field limits",
+     "items": [
+      [
+       "row",
+       "Recommended",
+       "3 to 4 fields",
+       "hi"
+      ],
+      [
+       "row",
+       "Maximum",
+       "12 fields",
+       ""
+      ],
+      [
+       "text",
+       "Lead gen form specs",
+       "blue"
+      ]
+     ],
+     "foot": "Source: LinkedIn spec page"
+    }
+   },
+   {
+    "t": "Remove *Company size*|if your team never reads it.",
+    "card": {
+     "type": "ui",
+     "app": "LinkedIn form · example",
+     "title": "Form fields",
+     "items": [
+      [
+       "row",
+       "First name",
+       "Keep",
+       ""
+      ],
+      [
+       "row",
+       "Email address",
+       "Keep",
+       ""
+      ],
+      [
+       "row",
+       "Company size",
+       "Removed",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Then compare *qualified replies*|per submission.",
+    "card": {
+     "type": "ui",
+     "app": "Lead log · example",
+     "title": "Per submission",
+     "items": [
+      [
+       "head",
+       "Form",
+       "Qualified ÷ submitted"
+      ],
+      [
+       "row",
+       "Form A",
+       "2 ÷ 10 = 20%",
+       ""
+      ],
+      [
+       "row",
+       "Form B",
+       "3 ÷ 8 = 38%",
+       "hi"
+      ]
+     ],
+     "foot": "Example data, not a result"
+    }
+   },
+   {
+    "t": "Check the spec and *your*|*own numbers* first.",
+    "card": {
+     "type": "big",
+     "a": "Check",
+     "b": "your numbers"
+    }
+   }
+  ]
+ },
+ {
+  "id": "36-snapchat",
+  "topic": "Show Snapchat Offers Early (paid social, offer in frame one, static opening)",
+  "source": [
+   "https://forbusiness.snapchat.com/blog/creative-best-practices-snapchat-for-business"
+  ],
+  "lines": [
+   {
+    "t": "Show Snapchat Offers Early|Put the offer in frame one.",
+    "card": {
+     "type": "ui",
+     "app": "Snap ad · example",
+     "title": "Bakery ad",
+     "cover": true,
+     "icon": "lens",
+     "items": [
+      [
+       "text",
+       "Example bakery, not a real shop",
+       "blue"
+      ],
+      [
+       "row",
+       "Offer",
+       "Birthday cake 10% off",
+       ""
+      ],
+      [
+       "row",
+       "Ad length",
+       "5 to 6 seconds",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Snap’s 2020 guide says|*offer message* within *2 seconds*.",
+    "card": {
+     "type": "ui",
+     "app": "Snap guide · 2020",
+     "title": "Offer timing",
+     "items": [
+      [
+       "row",
+       "Brand and product",
+       "From the start",
+       ""
+      ],
+      [
+       "row",
+       "Offer message",
+       "Within 2 seconds",
+       "hi"
+      ],
+      [
+       "text",
+       "Source dated June 2020",
+       "blue"
+      ]
+     ],
+     "foot": "Source: Snap, June 2020"
+    }
+   },
+   {
+    "t": "Test *frame one* against *late*|offers, then compare watch time.",
+    "card": {
+     "type": "ui",
+     "app": "Two versions · example",
+     "title": "Two versions",
+     "items": [
+      [
+       "row",
+       "Version A",
+       "Offer at 0 s",
+       ""
+      ],
+      [
+       "row",
+       "Version B",
+       "Offer at 6 s",
+       ""
+      ],
+      [
+       "text",
+       "Same bakery, same length",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep the *budget* and *length*|the same for both.",
+    "card": {
+     "type": "ui",
+     "app": "Your checklist",
+     "title": "Fair test",
+     "items": [
+      [
+       "row",
+       "Budget",
+       "Same",
+       ""
+      ],
+      [
+       "row",
+       "Length",
+       "Same",
+       ""
+      ],
+      [
+       "row",
+       "Offer in first 2 s",
+       "Check",
+       "hi"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free tips"
+    }
+   }
+  ]
  }
 ]

@@ -81,3 +81,12 @@ Produced and scheduled on 2026-12-29 from the [29 Dec brief](insights/2026-12-29
 | 32-queries | Find Questions in Search Console | Open Performance > Search results > Queries, sort by Impressions (times shown), click one question, then use the real words on a service page and FAQ. | [Common tasks](https://support.google.com/webmasters/answer/17010961?hl=en), [Dimensions](https://support.google.com/webmasters/answer/17011259?hl=en) |
 | 33-structure | Structure Answers for AI Overviews | Put one self-contained answer with heading, price and conditions on a crawlable page, keep facts current, then check clicks and impressions in the Generative AI performance report. | [Optimizing for generative AI features](https://developers.google.com/search/docs/appearance/ai-features), [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en) |
 | 34-bookings | Which Ad Wins Bookings? | Compare two campaigns at the same $100 spend: 20 leads at 10% booked (2) against 10 leads at 30% booked (3), then open Goals > Conversions > Summary for qualified and converted leads. | [Qualified and converted leads](https://support.google.com/google-ads/answer/11459091?hl=en), [High-quality leads](https://support.google.com/google-ads/answer/13489421?hl=en) |
+
+## Videos 35 and 36
+
+Supplementary production for the 17:30 and 22:30 slots on 2026-12-29 from the [29 Dec brief](insights/2026-12-29.md). See [scripts](engine/content.json), [tags, covers and scheduled times](batch-02.json) and [claims](claims/). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified sources |
+|---|---|---|---|
+| 35-lead-forms | Trim LinkedIn Lead Forms | Open a sample lead form, keep only the prefilled fields and one question, then compare qualified replies per submission for two forms. | [LinkedIn lead gen form specs](https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads/specs) (recommends 3 to 4 fields, maximum 12) |
+| 36-snapchat | Show Snapchat Offers Early | Compare an ad with the offer in frame one against one with a late offer, keeping budget and length the same, then compare watch time. | [Snapchat creative best practices](https://forbusiness.snapchat.com/blog/creative-best-practices-snapchat-for-business) (offer within the first 2 seconds; dated June 2020, may be outdated) |
