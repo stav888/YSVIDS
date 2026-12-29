@@ -67,38 +67,39 @@ Not in the repo: media, passwords, account emails, browser profile data.
 
 ## Views per day: this week vs last week (Salsy, @salsy441)
 
-Source: TikTok Studio analytics, "video views", read 2026-12-28 (data goes up to 26 Dec; 27 Dec is not counted by TikTok yet). This week = Sun 20 - Sat 26 Dec, last week = Sun 13 - Sat 19 Dec. The channel's first views are on 9 Dec. The 13 Dec value (~1.1K) is rounded by TikTok. Update this block when new data is read.
+Source: TikTok Studio analytics, "video views", read 2026-12-29 (data goes up to 27 Dec; 28 Dec is not counted by TikTok yet). This week = Mon 21 - Sun 27 Dec, last week = Mon 14 - Sun 20 Dec. The channel's first views are on 9 Dec. The 13 Dec value (~1.1K) is rounded by TikTok. Update this block when new data is read.
 
 ```mermaid
 xychart-beta
     title "Video views per day (Salsy)"
-    x-axis [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
+    x-axis [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
     y-axis "Views" 0 --> 1200
-    line [369, 593, 623, 680, 278, 592, 610]
-    line [1100, 401, 674, 689, 441, 425, 393]
+    line [593, 623, 680, 278, 592, 610, 478]
+    line [401, 674, 689, 441, 425, 393, 369]
 ```
-Tables list the newest day first (DESC); charts run left to right in time. Line 1 = this week (20-26 Dec), line 2 = last week (13-19 Dec).
+Tables list the newest day first (DESC); charts run left to right in time. Line 1 = this week (21-27 Dec), line 2 = last week (14-20 Dec).
 
 | Day | This week | Last week |
 |---|---|---|
+| Sun | 478 (27 Dec) | 369 (20 Dec) |
 | Sat | 610 (26 Dec) | 393 (19 Dec) |
 | Fri | 592 (25 Dec) | 425 (18 Dec) |
 | Thu | 278 (24 Dec) | 441 (17 Dec) |
 | Wed | 680 (23 Dec) | 689 (16 Dec) |
 | Tue | 623 (22 Dec) | 674 (15 Dec) |
 | Mon | 593 (21 Dec) | 401 (14 Dec) |
-| Sun | 369 (20 Dec) | ~1,100 (13 Dec) |
-| **Total** | **3745** | **4123** |
+| **Total** | **3854** | **3392** |
 
-This week is down about 9% from last week, which still included the ~1,100 spike of 13 Dec. Without that day this week is ahead (3,745 vs about 3,023). The six days 21-26 Dec (593, 623, 680, 278, 592, 610) are steady at about 600 except the 24 Dec dip (278), when no video went out.
+This week is up about 14% from last week (the 13 Dec spike is out of the window now). Mon-Sat sit at about 600 except the 24 Dec dip (278), when no video went out; Sun 27 Dec (478) is the lowest day since. The 28 Dec black-style videos already show 311 and 326 views in under 19 h (see notes).
 
 ## Which hashtags worked, by publish day
 
-Source: `daily-sales/tags-results.csv`, last check per post (latest check 28 Dec). Views per post, by the day the post went live. "Sales" posts use #salestok/#sales/#salestips, "money" posts use #moneytok/#money/#wealth. Caution: older posts have had more time to collect views, so the last days look lower only because they are younger (the 27 Dec posts are under 24 h old). On 10 Dec and 24 Dec no money-only post existed (shown as none). Photo posts are marked (photo).
+Source: `daily-sales/tags-results.csv`, last check per post (latest check 29 Dec). Views per post, by the day the post went live. "Sales" posts use #salestok/#sales/#salestips, "money" posts use #moneytok/#money/#wealth. Caution: older posts have had more time to collect views, so the last days look lower only because they are younger (the 28 Dec posts are under 24 h old). On 10 Dec and 24 Dec no money-only post existed (shown as none). Photo posts are marked (photo).
 
 | Day | Sales posts (views) | Money posts (views) |
 |---|---|---|
-| 27 | 95, 93 | 134 (photo), 71 |
+| 28 | 311, 205 | 326 (photo), 157 |
+| 27 | 124, 113 | 134 (photo), 118 |
 | 26 | 138, 133 | 152 (photo), 127 |
 | 25 | 140, 133 | 149, 140 (photo) |
 | 24 | 143 | none |
@@ -121,25 +122,29 @@ Source: `daily-sales/tags-results.csv`, last check per post (latest check 28 Dec
 ### What the numbers say
 
 - The day still matters more than the 5th tag. On 12 Dec and 15 Dec all posts of the day did well (about 420 and about 200 views), with sales and money tags alike. On 13 Dec all did badly. The 5th tag changed nothing visible.
-- Since 21 Dec the channel holds steady at 115-160 views per post, so the core tags (#entrepreneur, #sales, #salestips, #money) now sit in green. Posts from 27 Dec are under 24 h old and not counted in tag medians yet.
+- Since 21 Dec the channel holds steady at 115-160 views per post, so the core tags (#entrepreneur, #sales, #salestips, #money) now sit in green. Posts from 28 Dec are under 24 h old and not counted in tag medians yet; two of them (black style, with HOOK) already have 311 and 326 views, the best since 15 Dec, so #closing and #mindset may move up after the next check.
 - Highest median views per tag, posts at least 24 h old (single-post tags are a weak signal): #salescoach 419 (1), #passiveincome 418 (1), #referrals 416 (1), #salesmindset 218 (1), #salesprocess 203 (1), #personalfinance 199 (1), #cashflow 178 (1), #closing 164 (3), #moneyhabits 158 (1), #customerservice 154 (1), #income 149 (1), #business 147 (2).
 - Weakest (median 75 or less, red): #10xrule 29, #b2bsales 70, #coldcall 65, #debtfree 71, #financialindependence 72, #motivation 29, #salesadvice 64, #salescoaching 67, #salesman 73, #salesskills 62, #salestraining 62. #salesgoals (76) moved back to grey.
-- New test tags on 27 Dec posts (#highticketsales 93, #financialgoals 71, #salarynegotiation 95): too young to judge, check again after 24 h.
+- Test tags from 27 Dec (#highticketsales 113, #financialgoals 118, #salarynegotiation 124) came out green after 24 h (single posts, weak signal): keep them one more time before judging.
 - Next step: keep proven blue/green tags, drop the red ones from future videos, and test 1-2 fresh 5th tags per new video.
 
 ## Hashtags per post, by day (colour = how much traffic the tag brought)
 
-🟦 light blue = excellent and consistent: used in 2+ posts, median 110+ views and no post below 80 (today: #business, #buyerpsychology, #closing, #coldcalling, #salespsychology, #sidehustle); 🟩 light green = tag median 110+ views; 🟥 light red = tag median 75 or less; ⬜ = in between or no data yet (post younger than 24 h). Tag median = median views of all posts at least 24 h old that used the tag (data as of 28 Dec; single-post tags are a weak signal). Newest day first.
+🟦 light blue = excellent and consistent: used in 2+ posts, median 110+ views and no post below 80 (today: #business, #buyerpsychology, #closing, #coldcalling, #salespsychology, #sidehustle); 🟩 light green = tag median 110+ views; 🟥 light red = tag median 75 or less; ⬜ = in between or no data yet (post younger than 24 h). Tag median = median views of all posts at least 24 h old that used the tag (data as of 29 Dec; single-post tags are a weak signal). Newest day first.
 
 <details open>
 <summary><b>December 2026 (current month)</b>: click to open or close</summary>
 
 | Day | Post | Views | Tags |
 |---|---|---|---|
-| 12‑27 | 1-high-ticket-smaller-first-step | 93 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #highticketsales |
-| 12‑27 | 2-personal-financial-goals-weekly | 71 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #financialgoals |
-| 12‑27 | photo-charge-for-outcome | 134 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #mindset |
-| 12‑27 | 1-ask-for-a-raise-with-proof | 95 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #salarynegotiation |
+| 12‑28 | 3-beginner-savings-one-bill | 157 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #savingmoney |
+| 12‑28 | 2-simple-sales-tactics-for-shops | 205 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #smallbusiness |
+| 12‑28 | photo-sell-certainty | 326 | ⬜ #moneytok ⬜ #money ⬜ #wealth ⬜ #entrepreneur ⬜ #mindset |
+| 12‑28 | 1-sales-closing-techniques-start-date | 311 | ⬜ #salestok ⬜ #sales ⬜ #salestips ⬜ #entrepreneur ⬜ #closing |
+| 12‑27 | 1-high-ticket-smaller-first-step | 113 | 🟩 #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #highticketsales |
+| 12‑27 | 2-personal-financial-goals-weekly | 118 | 🟩 #moneytok 🟩 #money 🟩 #wealth 🟩 #entrepreneur 🟩 #financialgoals |
+| 12‑27 | photo-charge-for-outcome | 134 | 🟩 #moneytok 🟩 #money 🟩 #wealth 🟩 #entrepreneur 🟩 #mindset |
+| 12‑27 | 1-ask-for-a-raise-with-proof | 124 | 🟩 #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #salarynegotiation |
 | 12‑26 | 3-three-budget-numbers | 127 | 🟩 #moneytok 🟩 #money 🟩 #wealth 🟩 #entrepreneur 🟩 #savingmoney |
 | 12‑26 | 2-repeat-three-words | 133 | 🟩 #salestok 🟩 #sales 🟩 #salestips 🟩 #entrepreneur 🟩 #persuasion |
 | 12‑26 | photo-deposit-first | 152 | 🟩 #moneytok 🟩 #money 🟩 #wealth 🟩 #entrepreneur 🟩 #mindset |
