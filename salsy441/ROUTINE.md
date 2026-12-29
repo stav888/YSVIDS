@@ -6,6 +6,7 @@ Notes (added 2026-12-23, not part of the routine text):
 - Since the green/yellow A/B test (23-24 Dec) the A/B video takes the slot of video 1, so those days only 2 new videos + photo are made.
 - The length in the routine (30-45 s) differs from `daily-sales/PLAYBOOK.md` (20-35 s). Open question with the owner; do not change either until they decide.
 - The user posts the story image from the phone (TikTok web cannot post stories).
+- 2026-12-29 (owner): posts that TikTok itself suggests to the account (e.g. "7SecondsVideo: Post photos to get more views") are made and scheduled whenever they appear, outside this routine and in addition to it. The "never post anything other than the 3 videos and the 1 photo" line below does not block them. Details: `RULES.md`, Publishing.
 
 ---
 
