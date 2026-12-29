@@ -125,3 +125,39 @@ CFG["28-3"] = dict(figs="one", names=("YOU",), scenes=[
  (84, "DO IT MONTHLY", ["6 MONTHS,", "NO WILLPOWER"], "", [("bar", "6 MONTHS", 0.3, "T")]),
  (98, "SMALL JOYS", ["ARE FINE.", "SILENT BILLS", "ARE NOT."], "", [("ok", "JOYS", 0.4, "L"), ("x", "SILENT", 1.4, "R")]),
  CTA(107)])
+CFG["29-1"] = dict(figs="two", names=("YOU", "BUYER"), scenes=[
+ (0, "CLOSING TIP", ["ASK WHAT IF", "THEY DO", "NOTHING"], "", [("bub", "WE'LL THINK ABOUT IT", 0, "R"), ("clk", "NEXT QUARTER", 0, "C")]),
+ (7, "BEFORE YOU PITCH", ["MAKE WAITING", "COST", "SOMETHING"], "", [("coin", "COST OF WAITING", 0.4, "C")]),
+ (24, "ASK THIS", ["WHAT IF", "NOTHING", "CHANGES?"], "BY NEXT QUARTER", [("q", "", 0.3, "R"), ("bub", "WHAT IF NOTHING CHANGES?", 0.5, "L")]),
+ (36, "THEN LISTEN", ["THEIR WORDS", "WEIGH MORE", "THAN SLIDES"], "", [("bub", "IT COSTS US...", 0.5, "R")]),
+ (49, "NEXT QUESTION", ["WHAT DOES IT", "COST EACH", "MONTH?"], "", [("num", "$8,000", 0.6, "C")]),
+ (57, "WRITE IT DOWN", ["WHERE THEY", "CAN SEE IT"], "", [("tag", "$8,000 / MONTH", 0.4, "C")]),
+ (67, "NOW YOUR PRICE", ["IS THE", "SMALLER", "COST"], "", [("tag", "WAITING $8,000", 0.3, "L"), ("tag", "PRICE $2,000", 1.5, "R")]),
+ (81, "NOTHING WOULD CHANGE?", ["NOT A", "PROBLEM", "YET"], "THANK THEM AND MOVE ON", [("x", "", 0.4, "C")]),
+ (100, "A BUYER WHO FEELS IT", ["STOPS ASKING", "FOR MORE", "TIME"], "", [("ok", "READY", 0.5, "C")]),
+ CTA(113)])
+CFG["29-2"] = dict(figs="two", names=("YOU", "BUYER"), scenes=[
+ (0, "CUSTOMER DOUBTS", ["AGREE FIRST.", "THEN ONE", "PROOF."], "", [("bub", "I'M NOT SURE...", 0, "R"), ("ok", "FAIR", 0, "L")]),
+ (6, "ANSWER DOUBTS", ["FAST"], "", [("clk", "10 SEC", 0.3, "C")]),
+ (17, "START BY AGREEING", ["THE DOUBT", "IS FAIR"], "", [("ok", "FAIR", 0.4, "C")]),
+ (25, "ARGUING", ["MAKES THEM", "DIG IN"], "", [("x", "ARGUING", 0.4, "C")]),
+ (31, "SAY THIS", ["THAT IS A", "FAIR WORRY"], "THEN GIVE ONE EXAMPLE", [("bub", "FAIR WORRY", 0.3, "L"), ("bub", "A CUSTOMER LIKE YOU", 1.8, "L2")]),
+ (47, "ONE EXAMPLE", ["REAL NUMBER", "REAL", "TIMELINE"], "", [("tag", "42% FASTER", 0.4, "L"), ("tag", "IN 3 WEEKS", 1.6, "R")]),
+ (60, "ONE PROOF", ["BEATS TEN", "CLAIMS"], "", [("ok", "ONE", 0.4, "L"), ("x", "TEN", 1.4, "R")]),
+ (66, "A STORY", ["BEATS A", "PROMISE"], "", [("star", "", 0.4, "C")]),
+ (76, "THEN STOP", ["TALKING"], "LET THE DOUBT BREATHE", [("clk", "SILENCE", 0.4, "C")]),
+ (85, "STILL UNSURE?", ["ASK WHAT", "FEELS SAFE"], "", [("q", "", 0.4, "R")]),
+ (97, "ANSWER", ["ONLY THAT", "ONE THING"], "", [("ok", "SAFE", 0.4, "C")]),
+ CTA(103)])
+CFG["29-3"] = dict(figs="one", names=("YOU",), scenes=[
+ (0, "MONEY MINDSET", ["STOP BUYING", "TO LOOK", "SUCCESSFUL"], "", [("coin", "$500 / MONTH", 0, "C"), ("x", "", 0, "T")]),
+ (6, "FREEDOM", ["OR A PICTURE", "OF FREEDOM?"], "", [("q", "", 0.4, "C")]),
+ (28, "A CAR PAYMENT", ["$500 / MONTH", "= $6,000", "A YEAR"], "", [("num", "$6,000", 0.5, "C")]),
+ (42, "IT ONLY", ["IMPRESSES", "STRANGERS"], "", [("x", "", 0.4, "C")]),
+ (47, "THE SAME $6,000", ["IN AN INDEX", "FUND"], "", [("coin", "$6,000", 0.4, "C")]),
+ (55, "GROWS INTO", ["REAL INCOME", "WHILE YOU", "SLEEP"], "", [("bar", "GROWING", 0.3, "T")]),
+ (67, "BUY ASSETS FIRST", ["APPEARANCES", "LAST"], "", [("tag", "ASSETS", 0.3, "L"), ("tag", "LOOKS", 1.6, "R")]),
+ (74, "BEFORE A BIG BUY", ["WAIT", "THIRTY DAYS"], "", [("cal", "DAY 1|DAY 30", 0.4, "T")]),
+ (82, "ASK YOURSELF", ["WHO AM I", "TRYING TO", "IMPRESS?"], "", [("q", "", 0.4, "R")]),
+ (89, "RICH LOOKS", ["QUIET"], "THE MONEY IS WORKING", [("ok", "WORKING", 0.4, "C")]),
+ (99, "SEE YOU TOMORROW", ["FOLLOW FOR", "MORE MONEY", "RULES"], "", [("star", "", 0.3, "C")])])
