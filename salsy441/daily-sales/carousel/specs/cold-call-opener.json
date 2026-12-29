@@ -1,0 +1,24 @@
+{
+  "slug": "cold-call-opener",
+  "slides": [
+    {"tag": "COLD CALLING", "tag_col": "yellow", "size": 104,
+     "lines": ["Stop opening", "cold calls with", "*this line.*"],
+     "small": ["Gong studied real cold calls.", "One opener ^kills^ meetings. One ^doubles^ them."],
+     "foot": "Swipe →"},
+    {"tag": "✗ WRONG", "tag_col": "red", "size": 92,
+     "lines": ["\"Did I catch you", "at a bad time?\""],
+     "small": ["~40% less likely~ to book a meeting.", "You just handed them an easy exit."],
+     "foot": "Source: Gong cold-call research"},
+    {"tag": "✓ RIGHT", "tag_col": "green", "size": 92,
+     "lines": ["\"The reason", "for my call is...\""],
+     "small": ["_2.1x more successful._", "A clear reason gives them a reason to keep listening."],
+     "foot": "Source: Gong cold-call research"},
+    {"tag": "COPY THIS OPENER", "tag_col": "yellow", "size": 64,
+     "lines": ["\"Hi [Name], it's [You]", "from [Company].", "*The reason for my call is*", "[the problem you solve].", "Worth 30 seconds?\""],
+     "small": ["Say it in under 10 seconds. Then stop talking."]},
+    {"tag": "SAVE THIS", "tag_col": "white", "size": 96,
+     "lines": ["Don't ask", "for permission.", "*Give a reason.*"],
+     "small": ["Save it for your next call.", "Daily sales rules on @salsy441."],
+     "foot": "Data: Gong.io cold-call research (vendor data)"}
+  ]
+}
