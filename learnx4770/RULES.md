@@ -99,3 +99,12 @@ Updated 2026-12-30 (25 posts at least 24 h old, channel median = 127 views, floo
 ## Repo
 - Pull before any work; commit and push every change to code, scripts or procedures in the same run.
 - If something is outdated or conflicting, ask the owner or the other collaborator.
+
+## Visual style from 30 Dec (owner direction, next videos only)
+- **Whiteboard:** redesign the board card for the next videos. Keep one decisive example and at most three short demo rows. Published and scheduled videos are not changed by this rule.
+- **Real logo:** show the real logo of the tool or platform the script names (for example Google Ads or TikTok Ads) on frame 0 and on the thumbnail. A viewer must know the topic from the cover alone, with sound off.
+- **Real screenshots:** where the script shows a product, use a real screenshot of that product's interface. Capture it only from a demo or test account with invented data, or from a screenshot the owner supplies. Never capture a real customer account, real names, emails, IDs or private data.
+- **Numbers:** invented numbers are allowed in screenshots and demo rows. Mark them as example data, as the Example screen label already does.
+- **Rights:** use logos and screenshots only to identify the tool under discussion. Do not imply endorsement or partnership. Check the brand's usage guidelines before each use, and keep the source note in `batch-02.json`.
+- **Thumbnail:** the cover frame must show the logo and the full short title together inside the centre 3:4 crop (y 240-1680).
+- **Sound:** a viral TikTok sound is used only when it is licensed for business accounts (Commercial Music Library or an equivalent licensed source). An unlicensed "original sound" is not used.
