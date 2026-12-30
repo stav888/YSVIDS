@@ -4907,5 +4907,569 @@
     }
    }
   ]
+ },
+ {
+  "id": "37-404",
+  "topic": "Find and fix the 404 URLs you linked to in the Search Console Page indexing report",
+  "source": [
+   "https://support.google.com/webmasters/answer/7440203?hl=en",
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Search Console: 404 Pages|Fix the links you control.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Page indexing",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Not found (404)",
+       "3 URLs",
+       "hi"
+      ],
+      [
+       "row",
+       "/services/old-price",
+       "404",
+       ""
+      ],
+      [
+       "text",
+       "Why pages aren't indexed",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Page indexing,|then *Why pages|aren't indexed*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Navigation",
+     "items": [
+      [
+       "text",
+       "Page indexing  ›  Why pages aren't indexed",
+       "blue"
+      ],
+      [
+       "row",
+       "Source",
+       "Website",
+       "hi"
+      ],
+      [
+       "row",
+       "Status",
+       "Not indexed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click *Not found (404)*|to see the exact|broken URLs.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Not found (404)",
+     "items": [
+      [
+       "head",
+       "Example URL",
+       "Status"
+      ],
+      [
+       "row",
+       "/services/old-price",
+       "404",
+       "hi"
+      ],
+      [
+       "row",
+       "/blog/old-guide",
+       "404",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Fix only the pages|you *linked to*|or put in your *sitemap*.",
+    "card": {
+     "type": "ui",
+     "app": "Your site · example",
+     "title": "Check the source",
+     "items": [
+      [
+       "row",
+       "Linked from your site",
+       "Fix or redirect",
+       "hi"
+      ],
+      [
+       "row",
+       "Old page removed",
+       "No action needed",
+       ""
+      ],
+      [
+       "text",
+       "Use a 301 if the page moved",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "If a page *moved,|send a *301 redirect|to the new address.",
+    "card": {
+     "type": "ui",
+     "app": "Your site · example",
+     "title": "Redirect",
+     "items": [
+      [
+       "row",
+       "/services/old-price",
+       "301",
+       "hi"
+      ],
+      [
+       "row",
+       "New address",
+       "/services/pricing",
+       ""
+      ],
+      [
+       "text",
+       "Keep the link working",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click *Inspect,|then *Test live URL|to check your fix.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "items": [
+      [
+       "text",
+       "Inspect  ›  Test live URL",
+       "blue"
+      ],
+      [
+       "row",
+       "Page fetch",
+       "Successful",
+       "hi"
+      ],
+      [
+       "row",
+       "Indexing",
+       "Check allowed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "A 404 isn't always|an *error*.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "38-author",
+  "topic": "Add a visible byline and Article author markup so Google can identify the author",
+  "source": [
+   "https://developers.google.com/search/docs/appearance/structured-data/article",
+   "https://developers.google.com/search/docs/appearance/publication-dates"
+  ],
+  "lines": [
+   {
+    "t": "Add Author to Google Search|Show who wrote the page.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Repair guide",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Byline",
+       "By Dana Reed",
+       "hi"
+      ],
+      [
+       "row",
+       "author.name",
+       "Dana Reed",
+       ""
+      ],
+      [
+       "text",
+       "Visible name + markup",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Put a real *byline|on the page|readers can see.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Visible byline",
+     "items": [
+      [
+       "text",
+       "By Dana Reed · Plumbing guide",
+       "blue"
+      ],
+      [
+       "row",
+       "About the author",
+       "/team/dana-reed",
+       "hi"
+      ],
+      [
+       "row",
+       "Not just a logo",
+       "Yes",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Then describe the author|in *Article markup|with *author.name*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Article markup",
+     "items": [
+      [
+       "text",
+       "@type: Person",
+       "blue"
+      ],
+      [
+       "row",
+       "author.name",
+       "Dana Reed",
+       "hi"
+      ],
+      [
+       "row",
+       "author.url",
+       "/team/dana-reed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Add a real *author page|and link to it|with *author.url*.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Author page",
+     "items": [
+      [
+       "row",
+       "/team/dana-reed",
+       "Bio and credentials",
+       "hi"
+      ],
+      [
+       "row",
+       "Link from the byline",
+       "Yes",
+       ""
+      ],
+      [
+       "text",
+       "A page that identifies them",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep the *name* clean.|No job title|inside *author.name*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Author best practices",
+     "items": [
+      [
+       "text",
+       "author.name: name only",
+       "blue"
+      ],
+      [
+       "row",
+       "Job title",
+       "Use jobTitle",
+       "hi"
+      ],
+      [
+       "row",
+       "Publisher",
+       "Use publisher",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Markup helps Google|*understand* the page.|It doesn't promise a citation.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "What markup does",
+     "items": [
+      [
+       "text",
+       "Helps Google understand authors",
+       "blue"
+      ],
+      [
+       "row",
+       "Guaranteed mention",
+       "No",
+       "hi"
+      ],
+      [
+       "row",
+       "Visible byline",
+       "Still needed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the facts first.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "39-channels",
+  "topic": "Compare channels by key events in the Google Analytics Traffic acquisition report",
+  "source": [
+   "https://support.google.com/analytics/answer/12923437?hl=en",
+   "https://support.google.com/analytics/answer/12966437?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "GA4 Key Events by Channel|Count real leads, not visits.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics · example",
+     "title": "Traffic acquisition",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "head",
+       "Channel",
+       "Key events"
+      ],
+      [
+       "row",
+       "Organic Search",
+       "6",
+       "hi"
+      ],
+      [
+       "row",
+       "Paid Search",
+       "2",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "First mark one action|as a *key event|in *Admin, Events*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics",
+     "title": "Admin › Data display › Events",
+     "items": [
+      [
+       "text",
+       "Mark as key event",
+       "blue"
+      ],
+      [
+       "row",
+       "Example",
+       "generate_lead",
+       "hi"
+      ],
+      [
+       "row",
+       "Form submission",
+       "Contact form",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Reports,|then *Acquisition,|then *Traffic acquisition*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics",
+     "title": "Menu path",
+     "items": [
+      [
+       "text",
+       "Reports  ›  Acquisition  ›  Traffic acquisition",
+       "blue"
+      ],
+      [
+       "row",
+       "Default dimension",
+       "Session default channel grouping",
+       "hi"
+      ],
+      [
+       "row",
+       "Metric",
+       "Key events",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Compare *Sessions|against *Key events|for each channel.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics · example",
+     "title": "Traffic acquisition",
+     "items": [
+      [
+       "head",
+       "Channel",
+       "Sessions · Key events"
+      ],
+      [
+       "row",
+       "Organic Search",
+       "40 · 6",
+       "hi"
+      ],
+      [
+       "row",
+       "Paid Search",
+       "30 · 2",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Here both brought *visits,|but one brought|more *leads*.",
+    "card": {
+     "type": "ui",
+     "app": "Your notes · example",
+     "title": "Read the result",
+     "items": [
+      [
+       "row",
+       "Organic Search",
+       "6 key events",
+       "hi"
+      ],
+      [
+       "row",
+       "Paid Search",
+       "2 key events",
+       ""
+      ],
+      [
+       "text",
+       "Check lead quality too",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Switch the dimension|to *Session source and medium|to see exact sources.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics",
+     "title": "Primary dimension",
+     "items": [
+      [
+       "text",
+       "Session source / medium",
+       "blue"
+      ],
+      [
+       "row",
+       "google / organic",
+       "6 key events",
+       "hi"
+      ],
+      [
+       "row",
+       "newsletter / email",
+       "1 key event",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Count *qualified* leads|before you spend more.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]

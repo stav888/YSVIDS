@@ -512,5 +512,80 @@
   "tagCheck": "Not measured. #snapchatads is the untested fifth tag. The Snap source is dated June 2020.",
   "scheduled": "2026-12-29 22:30 Asia/Jerusalem",
   "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Cover uploaded before scheduling; content list shows Dec 29 10:30 PM Jerusalem, Everyone, 15 s."
+ },
+ {
+  "id": "37-404",
+  "topic": "Find and fix the 404 URLs you linked to in the Search Console Page indexing report",
+  "title": "Search Console: 404 Pages",
+  "caption": "Search Console: 404 Pages #seotips #websitetips #marketingtips #smallbusinessowner #technicalseo",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#technicalseo"
+  ],
+  "source": "https://support.google.com/webmasters/answer/7440203?hl=en",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Not found (404) 3 URLs row, Example data label and the Midnight presenter with eyes open, open smile and raised hand inside the 3:4 crop; stronger than frames 0 and 0.600 s where the mouth is closed or less expressive.",
+  "style": "midnight",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#technicalseo",
+  "tagCheck": "Free TikTok search top-10 view median 1,575 for #technicalseo; core tags #seotips #websitetips #marketingtips #smallbusinessowner kept from own results.",
+  "scheduled": "2026-12-30 15:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "38-author",
+  "topic": "Add a visible byline and Article author markup so Google can identify the author",
+  "title": "Add Author to Google Search",
+  "caption": "Add Author to Google Search #seotips #websitetips #marketingtips #smallbusinessowner #eeat",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#eeat"
+  ],
+  "source": "https://developers.google.com/search/docs/appearance/structured-data/article",
+  "additionalSources": [
+   "https://developers.google.com/search/docs/appearance/publication-dates"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted By Dana Reed byline row, Example data label and the Mint presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.600 s are weaker with a closed mouth.",
+  "style": "mint",
+  "voice": "en-US-EmmaNeural",
+  "testTag": "#eeat",
+  "tagCheck": "Free TikTok search top-10 view median 325,700 for #eeat; #contentmarketing measured 15,500 as a later alternative. Core tags kept; #aiseo (296.5) not used as fifth tag.",
+  "scheduled": "2026-12-30 20:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "39-channels",
+  "topic": "Compare channels by key events in the Google Analytics Traffic acquisition report",
+  "title": "GA4 Key Events by Channel",
+  "caption": "GA4 Key Events by Channel #seotips #websitetips #marketingtips #smallbusinessowner #googleanalytics",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleanalytics"
+  ],
+  "source": "https://support.google.com/analytics/answer/12923437?hl=en",
+  "additionalSources": [
+   "https://support.google.com/analytics/answer/12966437?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Organic Search 6 row, Example data label and the Apricot presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 1.200 s are weaker.",
+  "style": "apricot",
+  "voice": "en-US-AndrewNeural",
+  "testTag": "#googleanalytics",
+  "tagCheck": "Free TikTok search top-10 view median 992.5 for #googleanalytics; #ga4 measured 729.5 and #marketinganalytics 1,063. Core tags kept; no drop-list tag used.",
+  "scheduled": "2026-12-31 01:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
  }
 ]

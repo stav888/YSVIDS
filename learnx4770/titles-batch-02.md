@@ -90,3 +90,13 @@ Supplementary production for the 17:30 and 22:30 slots on 2026-12-29 from the [2
 |---|---|---|---|
 | 35-lead-forms | Trim LinkedIn Lead Forms | Open a sample lead form, keep only the prefilled fields and one question, then compare qualified replies per submission for two forms. | [LinkedIn lead gen form specs](https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads/specs) (recommends 3 to 4 fields, maximum 12) |
 | 36-snapchat | Show Snapchat Offers Early | Compare an ad with the offer in frame one against one with a late offer, keeping budget and length the same, then compare watch time. | [Snapchat creative best practices](https://forbusiness.snapchat.com/blog/creative-best-practices-snapchat-for-business) (offer within the first 2 seconds; dated June 2020, may be outdated) |
+
+## Videos 37 to 39
+
+Produced and scheduled on 2026-12-30 from the [30 Dec brief](insights/2026-12-30.md). See [scripts](engine/content.json), [tags, HOOK covers and scheduled times](batch-02.json). Check Studio before scheduling anything else for these dates.
+
+| ID | Full opening title | Demonstration | Verified sources |
+|---|---|---|---|
+| 37-404 | Search Console: 404 Pages | Open Page indexing > Why pages aren't indexed, click Not found (404), fix only URLs you linked to or listed in a sitemap, use a 301 redirect when a page moved, then click Inspect > Test live URL. | [Page indexing report](https://support.google.com/webmasters/answer/7440203?hl=en), [URL Inspection](https://support.google.com/webmasters/answer/9012289?hl=en) |
+| 38-author | Add Author to Google Search | Put a visible byline on the page and describe the author in Article markup with `author.name` (name only), `author.url` linking to a real bio page and `@type: Person`; no promised citation. | [Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article), [Byline dates](https://developers.google.com/search/docs/appearance/publication-dates) |
+| 39-channels | GA4 Key Events by Channel | Mark a lead event in Admin > Data display > Events, then open Reports > Acquisition > Traffic acquisition, compare Sessions against Key events by channel and switch to Session source / medium for exact sources. | [Traffic acquisition report](https://support.google.com/analytics/answer/12923437?hl=en), [Tutorial: Set up a key event](https://support.google.com/analytics/answer/12966437?hl=en) |
