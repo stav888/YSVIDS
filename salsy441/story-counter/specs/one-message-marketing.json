@@ -1,0 +1,9 @@
+{
+  "slug": "one-message-marketing",
+  "label": "EXAMPLE SALES",
+  "hook": ["ONE CLEAR MESSAGE", "BEATS TEN CHANNELS."],
+  "voice": ["How to start marketing? One message.", "Say who you help.", "Say what changes for them.", "Week six? People repeat it.", "Then buyers find you.", "They'll say you're everywhere."],
+  "captions": [["Start marketing:", "say who you help."], ["Say what changes", "for them."], ["Week six?", "People repeat it."], ["Then buyers", "find you."], ["They'll say", "you're everywhere."]],
+  "start": 270, "milestone": 300, "final": 39800,
+  "days": [1, 7, 42, 160, 300]
+}

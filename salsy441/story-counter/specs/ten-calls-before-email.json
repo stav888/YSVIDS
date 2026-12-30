@@ -1,0 +1,9 @@
+{
+  "slug": "ten-calls-before-email",
+  "label": "EXAMPLE PIPELINE",
+  "hook": ["THE CALL YOU AVOID", "IS THE DEAL YOU LOSE."],
+  "voice": ["The call you avoid is the deal you lose.", "Calls feel awkward.", "Make ten before email.", "Month three? They call back.", "Then your pipeline fills.", "They'll say you got lucky."],
+  "captions": [["Calls feel", "awkward."], ["Make ten calls", "before email."], ["Month three?", "They call back."], ["Then your pipeline", "fills."], ["They'll say", "you got lucky."]],
+  "start": 2350, "milestone": 2500, "final": 61200,
+  "days": [1, 9, 90, 210, 365]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "buffer-before-last-card",
+  "label": "EXAMPLE SAVINGS",
+  "hook": ["SAVE A BUFFER", "BEFORE THE LAST CARD."],
+  "voice": ["Money goals while paying off debt?", "Save a buffer first.", "Then one bill can't undo you.", "Month eight? The cards shrink.", "Then your savings grow.", "They'll ask how you did it."],
+  "captions": [["Save a small", "buffer first."], ["One surprise bill", "can't undo you."], ["Month eight?", "The cards shrink."], ["Then your savings", "grow."], ["They'll ask", "how you did it."]],
+  "start": 460, "milestone": 500, "final": 14750,
+  "days": [1, 30, 75, 240, 540]
+}
