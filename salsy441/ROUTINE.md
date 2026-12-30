@@ -7,6 +7,7 @@ Notes (added 2026-12-23, not part of the routine text):
 - The length in the routine (30-45 s) differs from `daily-sales/PLAYBOOK.md` (20-35 s). Open question with the owner; do not change either until they decide.
 - The user posts the story image from the phone (TikTok web cannot post stories).
 - 2026-12-29 (owner): posts that TikTok itself suggests to the account (e.g. "7SecondsVideo: Post photos to get more views") are made and scheduled whenever they appear, outside this routine and in addition to it. The "never post anything other than the 3 videos and the 1 photo" line below does not block them. Details: `RULES.md`, Publishing.
+- 2026-12-30 (owner): every video and photo goes up with a sound from TikTok's library, preferably viral (Studio upload, `Sounds` button, voice stays at 100%). And every post that has under 50 views about 24 h after it goes live is re-made with fixes, scheduled again, and only then the weak one is deleted. Both are standing approvals; the re-uploads come in addition to the 3 videos + 1 photo. Steps: `RULES.md`, Publishing.
 
 ---
 

@@ -77,6 +77,7 @@ Own analytics: average watch about 6.6 s of 32 s, and most viewers leave at 0:01
 
 ## Publishing (user-approved: schedule all 3 daily, in creation order)
 - The user approved scheduling each day's 3 videos on TikTok account **Salsy** via TikTok Studio, in the order they were made: video 1 gets the earliest slot, then 2, then 3. Only that day's videos, only with their caption. Nothing else.
+- Owner rules 2026-12-30 (full steps in `../RULES.md`, Publishing): (a) add a TikTok library sound to every video and photo before scheduling, preferably a viral one (`Sounds` button in the upload editor, voice kept at 100%, added sound about 10-20%, copyright check "No issues found"); (b) about 24 h after each post goes live, check its views; under 50 means make a fixed version, schedule it, then delete the weak post.
 - The target audience is English-speaking, mainly the US, but analytics on 2026-12-19 showed 86-98% of viewers in Israel (8 posts checked). The channel is ENGLISH ONLY (user decision 2026-12-19): voice, screen text, titles and hashtags. Do not propose Hebrew again. Pick each slot yourself; there are no fixed hours. Compute US Eastern from Asia/Jerusalem with zoneinfo, because daylight saving time differs.
   - HARD RULE (user): all 3 videos go live on the SAME Israel calendar day as the run, before 23:59 Asia/Jerusalem. Never let a slot roll past midnight Israel time, even if a later US hour is better. Windows below are for a 7-hour gap; recompute when it differs.
   - Video 1: 14:00-16:00 Israel (about 07:00-09:00 ET).
