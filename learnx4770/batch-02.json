@@ -587,5 +587,80 @@
   "tagCheck": "Free TikTok search top-10 view median 992.5 for #googleanalytics; #ga4 measured 729.5 and #marketinganalytics 1,063. Core tags kept; no drop-list tag used.",
   "scheduled": "2026-12-31 01:00 Asia/Jerusalem",
   "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "40-titles",
+  "topic": "Give every page a distinct title tag following Google title-link guidance",
+  "title": "Fix Duplicate Page Titles",
+  "caption": "Fix Duplicate Page Titles #seotips #websitetips #marketingtips #smallbusinessowner #websiteseo",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#websiteseo"
+  ],
+  "source": "https://developers.google.com/search/docs/appearance/title-link",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted /services Drain Repair | Maple row, Example data label and the Coral presenter with eyes open, open smile and raised hand inside the 3:4 crop; stronger than frames 0 and 0.333 s where the mouth is closed.",
+  "style": "coral",
+  "voice": "en-US-AvaNeural",
+  "testTag": "#websiteseo",
+  "tagCheck": "Free TikTok search top-10 view median 9,384 for #websiteseo; #seochecklist measured 1,356.5 and #onpageseo 624. Core tags kept; no drop-list tag used.",
+  "scheduled": "2026-12-31 15:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "41-answer",
+  "topic": "Write a specific first-hand answer for generative AI search instead of generic filler",
+  "title": "Write Clear Answers for AI",
+  "caption": "Write Clear Answers for AI #seotips #websitetips #marketingtips #smallbusinessowner #contentstrategy",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#contentstrategy"
+  ],
+  "source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "additionalSources": [
+   "https://developers.google.com/search/docs/appearance/ai-features"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Question Open on Sunday? row, Example data label and the Cobalt presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural",
+  "testTag": "#contentstrategy",
+  "tagCheck": "Free TikTok search top-10 view median 18,250 for #contentstrategy; #contentmarketing measured 14,900 and #generativeai 1,057.5. Core tags kept; no drop-list tag used.",
+  "scheduled": "2026-12-31 20:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "42-removals",
+  "topic": "Temporarily block one URL in the Search Console Removals tool, then make the removal permanent",
+  "title": "Use Search Console Removals",
+  "caption": "Use Search Console Removals #seotips #websitetips #marketingtips #smallbusinessowner #seotroubleshooting",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#seotroubleshooting"
+  ],
+  "source": "https://support.google.com/webmasters/answer/9689846?hl=en",
+  "additionalSources": [
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Old sale page /summer-sale row, Example data label and the Iris presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s are weaker.",
+  "style": "iris",
+  "voice": "en-US-JennyNeural",
+  "testTag": "#seotroubleshooting",
+  "tagCheck": "Free TikTok search top-10 view median 23,050 for #seotroubleshooting; #technicalseo measured 13,650 and #googlesearchconsole 741.5. Core tags kept; no drop-list tag used.",
+  "scheduled": "2027-01-01 01:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
  }
 ]

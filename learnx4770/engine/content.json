@@ -5471,5 +5471,570 @@
     }
    }
   ]
+ },
+ {
+  "id": "40-titles",
+  "topic": "Give every page a distinct title tag following Google title-link guidance",
+  "source": [
+   "https://developers.google.com/search/docs/appearance/title-link",
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Fix Duplicate Page Titles|Give each page its own name.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Page titles",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "head",
+       "Page",
+       "Title tag"
+      ],
+      [
+       "row",
+       "/services",
+       "Drain Repair | Maple",
+       "hi"
+      ],
+      [
+       "row",
+       "/pricing",
+       "Drain Repair | Maple",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google calls the blue line|in Search a *title link*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Title links",
+     "items": [
+      [
+       "text",
+       "Google builds it automatically",
+       "blue"
+      ],
+      [
+       "row",
+       "Main source",
+       "The title tag",
+       "hi"
+      ],
+      [
+       "row",
+       "Also uses",
+       "Headings and links",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Two pages with the *same title|are hard to tell apart.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Avoid boilerplate",
+     "items": [
+      [
+       "text",
+       "Keep each title distinct",
+       "blue"
+      ],
+      [
+       "row",
+       "Same title, 2 URLs",
+       "Avoid",
+       "hi"
+      ],
+      [
+       "row",
+       "Vague: Home",
+       "Avoid",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Write a *short, specific name|for the actual page.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Rewrite the titles",
+     "items": [
+      [
+       "head",
+       "Page",
+       "New title tag"
+      ],
+      [
+       "row",
+       "/services",
+       "Drain Repair | Maple",
+       "hi"
+      ],
+      [
+       "row",
+       "/pricing",
+       "Tune-Up Prices | Maple",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep the *brand name short|and put the topic first.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Concise branding",
+     "items": [
+      [
+       "text",
+       "Topic first, brief brand",
+       "blue"
+      ],
+      [
+       "row",
+       "Good",
+       "Drain Repair | Maple",
+       "hi"
+      ],
+      [
+       "row",
+       "Avoid",
+       "Long repeated boilerplate",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google still *chooses* what to show.|No title is guaranteed.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Title generation",
+     "items": [
+      [
+       "text",
+       "Automated, can change",
+       "blue"
+      ],
+      [
+       "row",
+       "Guaranteed display",
+       "No",
+       "hi"
+      ],
+      [
+       "row",
+       "Recrawl needed",
+       "Days to weeks",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check your titles today.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "41-answer",
+  "topic": "Write a specific first-hand answer for generative AI search instead of generic filler",
+  "source": [
+   "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "https://developers.google.com/search/docs/appearance/ai-features"
+  ],
+  "lines": [
+   {
+    "t": "Write Clear Answers for AI|One question, one useful answer.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Customer question",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "row",
+       "Question",
+       "Open on Sunday?",
+       "hi"
+      ],
+      [
+       "row",
+       "Answer",
+       "Yes, 8am to 2pm",
+       ""
+      ],
+      [
+       "text",
+       "Specific facts, not filler",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google's AI features|use pages from the *Search index*.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Where answers come from",
+     "items": [
+      [
+       "text",
+       "Public, crawlable pages",
+       "blue"
+      ],
+      [
+       "row",
+       "From",
+       "Google Search index",
+       "hi"
+      ],
+      [
+       "row",
+       "Special AI files",
+       "Not needed",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Skip *generic lines|like quality service.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Compare two answers",
+     "items": [
+      [
+       "row",
+       "Generic",
+       "Quality service",
+       ""
+      ],
+      [
+       "row",
+       "Specific",
+       "$75 Sunday call-out",
+       "hi"
+      ],
+      [
+       "text",
+       "First-hand detail helps",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Give *your own facts:|price, hours|and conditions.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "One direct answer",
+     "items": [
+      [
+       "row",
+       "Sunday call-out",
+       "$75",
+       "hi"
+      ],
+      [
+       "row",
+       "Hours",
+       "8am to 2pm",
+       ""
+      ],
+      [
+       "row",
+       "Parts",
+       "Quoted first",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Keep those facts *up to date|when prices or hours change.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Check the date",
+     "items": [
+      [
+       "text",
+       "Update the visible page",
+       "blue"
+      ],
+      [
+       "row",
+       "Price changed",
+       "Edit the page",
+       "hi"
+      ],
+      [
+       "row",
+       "Old dates",
+       "Fix or remove",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "No special *AI file|guarantees a quote.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "What to avoid",
+     "items": [
+      [
+       "row",
+       "AI text files",
+       "Not required",
+       "hi"
+      ],
+      [
+       "row",
+       "Guaranteed quote",
+       "No",
+       ""
+      ],
+      [
+       "text",
+       "Write for people first",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check facts first.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "42-removals",
+  "topic": "Temporarily block one URL in the Search Console Removals tool, then make the removal permanent",
+  "source": [
+   "https://support.google.com/webmasters/answer/9689846?hl=en",
+   "https://support.google.com/webmasters/answer/9012289?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Use Search Console Removals|Temporarily hide one URL.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Removals",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Temporary Removals › New Request",
+       "blue"
+      ],
+      [
+       "row",
+       "Old sale page",
+       "/summer-sale",
+       "hi"
+      ],
+      [
+       "row",
+       "Duration",
+       "About 6 months",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Removals,|then the *Temporary Removals|tab.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Navigation",
+     "items": [
+      [
+       "text",
+       "Removals  ›  Temporary Removals",
+       "blue"
+      ],
+      [
+       "row",
+       "Click",
+       "New Request",
+       "hi"
+      ],
+      [
+       "row",
+       "Property",
+       "Your own site",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Pick *Temporarily remove URL|and enter the exact address.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "New Request",
+     "items": [
+      [
+       "row",
+       "Option",
+       "Temporarily remove URL",
+       "hi"
+      ],
+      [
+       "row",
+       "Scope",
+       "Remove this URL only",
+       ""
+      ],
+      [
+       "text",
+       "Or all URLs with this prefix",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "This hides it in *Search,|but doesn't *delete* the page.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "What it does",
+     "items": [
+      [
+       "text",
+       "Blocks Search results, not crawling",
+       "blue"
+      ],
+      [
+       "row",
+       "Lasts",
+       "About six months",
+       "hi"
+      ],
+      [
+       "row",
+       "Page still live",
+       "Yes",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Make it *permanent:|delete the content|or return a *404*.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Make removal permanent",
+     "items": [
+      [
+       "row",
+       "Remove content",
+       "404 or 410",
+       "hi"
+      ],
+      [
+       "row",
+       "Or restrict",
+       "Password",
+       ""
+      ],
+      [
+       "text",
+       "Don't rely on robots.txt",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the *history table|and *test the live URL|after the fix.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Confirm",
+     "items": [
+      [
+       "text",
+       "Temporary Removals › history",
+       "blue"
+      ],
+      [
+       "row",
+       "Status",
+       "Temporarily removed",
+       "hi"
+      ],
+      [
+       "row",
+       "After fix",
+       "Test live URL",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use it only when needed.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]
