@@ -7,7 +7,7 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 - Keep videos relevant. Flag mismatches for review without removing existing content.
 - Original content only: our own drawings, wording and voice.
 - Target five videos per Israel calendar day, never more. [Split the five slots](GROWTH.md) between the base and supplementary producers. Recheck the complete queue before each action.
-- Investigate below-median reach. Under 50 views after 24 hours qualifies for [review and a materially improved reissue](GROWTH.md#investigate-weak-reach) after learning from the original. Recheck at 72 hours. Never auto-delete or remove a scheduled post.
+- Weak reach (owner rule, 31 Dec 2026): a published video with 50 views or fewer at the 24-hour check is removed and a new video is uploaded in another style. See [weak reach](GROWTH.md#investigate-weak-reach). Removal happens only under this rule, never automatically in a stats run. Never remove a scheduled post.
 - Read the latest [analyst report](insights/) and [positive outreach rules](OUTREACH.md) before acting.
 - Every fact is verified on the web before use. No promises we cannot keep.
 
@@ -79,6 +79,7 @@ Updated 2026-12-31 (30 posts at least 24 h old, channel median = 124 views, floo
 
 ## Account and safety
 - Nothing is posted, published or changed on the account without the owner's approval.
+- Standing owner approval (31 Dec 2026): a published video with 50 views or fewer at the 24-hour check is removed and reissued in another style, per [weak reach](GROWTH.md#investigate-weak-reach). No other removal or posting needs approval.
 - The owner chooses the display name.
 - The agent works in its own browser profile. Passwords are typed into the browser or the OpenBot Vault, never into chat or this repo.
 - A missing sign-in is completed by the owner in the browser.

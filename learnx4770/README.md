@@ -31,7 +31,7 @@ Studio showed no scheduled posts on 31 Dec. Move each row into the published tab
 ## Publishing
 - Five videos per Israel calendar day from 27 Dec 2026. Base slots 01:00, 15:00 and 20:00. Supplementary slots 17:30 and 22:30. [Ownership and checks](GROWTH.md).
 - Every fact is checked against official pages first.
-- Nothing is posted, replaced or deleted without the owner's approval.
+- Nothing is posted, replaced or deleted without the owner's approval, except the owner's standing 24-hour rule for 50 views or fewer in [weak reach](GROWTH.md#investigate-weak-reach).
 
 ## Layout
 | Path | What it is |
