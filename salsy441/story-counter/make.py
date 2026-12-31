@@ -51,23 +51,13 @@ def main():
     silent = os.path.join(out, "picture.mp4")
     run(sys.executable, os.path.join(HERE, "render.py"), silent, env={**os.environ, "SPEC": spec_path})
 
-    synth = [
-        # bass bed, silent for half a second when the milestone is crossed
-        "(0.5*sin(2*PI*55*t)+0.35*sin(2*PI*110*t)+0.2*sin(2*PI*165*t))*if(between(t,4.9,5.4),0,0.2)*(0.75+0.25*exp(-6*mod(t,0.55)))",
-        # typing clicks, faster after the take-off
-        "0.16*(random(0)-0.5)*exp(-90*if(lt(t,6.4),mod(t,0.4),mod(t,0.15)))*between(t,1.0,12.8)*(1-between(t,4.9,5.4))*3",
-        # chime and thump on each milestone, short riser before the take-off
-        "(0.45*sin(2*PI*1318*t)+0.2*sin(2*PI*1976*t))*(between(t,6.4,7.0)*exp(-8*(t-6.4))+between(t,8.6,9.2)*exp(-8*(t-8.6))+between(t,11.5,12.4)*exp(-5*(t-11.5)))"
-        "+0.9*sin(2*PI*52*t)*(between(t,6.4,6.9)*exp(-9*(t-6.4))+between(t,8.6,9.1)*exp(-9*(t-8.6))+between(t,11.5,12)*exp(-9*(t-11.5)))"
-        "+0.22*between(t,5.6,6.4)*sin(2*PI*(300+600*(t-5.6)/0.8)*(t-5.6))*((t-5.6)/0.8)",
-    ]
-    lavfi = []
-    for e in synth: lavfi += ["-f", "lavfi", "-t", str(DUR), "-i", f"aevalsrc='{e}':s=44100"]
-    graph = ";".join(filters) + (";[a1][a2][a3][a4][a5][a6]amix=inputs=6:normalize=0,volume=1.8[vo];"
-             "[vo][7:a][8:a][9:a]amix=inputs=4:normalize=0:duration=longest,afade=t=in:d=0.1,afade=t=out:st=13.4:d=0.4,"
-             f"loudnorm=I=-14:TP=-1.5:LRA=7,aresample=44100,atrim=0:{DUR}[aout]")
+    # OWNER HARD RULE (2026-12-31): voice only. No music, bed, clicks or chimes made by us.
+    # The music is added after upload, from TikTok's own sound library (see ../RULES.md).
+    graph = ";".join(filters) + (";[a1][a2][a3][a4][a5][a6]amix=inputs=6:normalize=0,volume=1.8,"
+             "afade=t=in:d=0.1,afade=t=out:st=13.4:d=0.4,"
+             f"loudnorm=I=-14:TP=-1.5:LRA=7,aresample=44100,apad,atrim=0:{DUR}[aout]")
     final = os.path.join(out, spec["slug"] + ".mp4")
-    run(FF, "-y", "-v", "error", "-i", silent, *voices, *lavfi, "-filter_complex", graph, "-map", "0:v", "-map", "[aout]",
+    run(FF, "-y", "-v", "error", "-i", silent, *voices, "-filter_complex", graph, "-map", "0:v", "-map", "[aout]",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final)
 
     run(FF, "-v", "error", "-i", final, "-f", "null", "-")  # plays to the end

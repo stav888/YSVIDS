@@ -34,4 +34,4 @@ Hook (nobody sees the hard part), it feels like nothing, keep working, a time ju
 
 ## Files
 - `render.py`: the picture (reads the spec from the `SPEC` environment variable).
-- `make.py`: voice, render, sound effects, mix and checks.
+- `make.py`: voice, render, voice-only mix and checks. No music or sound effects of our own (owner hard rule 2026-12-31): the music is picked from TikTok's sound library after upload.

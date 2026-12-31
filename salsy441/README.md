@@ -11,7 +11,7 @@ Shared rules for all channels: [`../WORKFLOW.md`](../WORKFLOW.md) (cover frame, 
 
 ## Current style (story counter, approved 2026-12-29)
 - How to make it: [story-counter/README.md](story-counter/README.md). 13.8 s, black and white, faceless figure at a desk, big example money counter, hook on screen from frame 0, voice and short captions.
-- One JSON spec per video in `story-counter/specs/`; `make.py` builds voice, picture and sound.
+- One JSON spec per video in `story-counter/specs/`; `make.py` builds voice and picture (voice-only audio). Music is never made by us: after upload, pick a sound from TikTok's library (hard rule, `RULES.md`).
 - Always keep the `EXAMPLE` label and the disclaimer. Log `style: story-counter` in `topics-log.md`.
 - Older styles (stick v2, light vector `engine.py`) are no longer used for daily videos.
 
