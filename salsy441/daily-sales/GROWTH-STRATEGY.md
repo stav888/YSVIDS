@@ -4,6 +4,8 @@ Written 2026-12-21 at the user's request. Owner decision: views first, any count
 stay in the niche (sales: phone, in person AND online/e-commerce), never drop the value.
 Target: at least ONE video per week above 50,000 views. Re-read this file before planning a week.
 
+Owner, 2026-12-31: views come first. Leaving the current template for other directions (formats, looks, characters) is allowed, as long as the channel starts gaining momentum. Every upload day, posts with 50 views or fewer after 24 h are re-made in a different style and re-uploaded, and the weak post is deleted (`../RULES.md`, Publishing). Music only from TikTok's sound library, never our own.
+
 ## 1. Diagnosis from our own data (tags-results.csv, retention.csv)
 - Every video stops between ~60 and ~420 views within 24-48 h and never grows again.
   That is TikTok's first test audience. No video has been pushed to a second, bigger audience.
