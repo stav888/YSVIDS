@@ -1,0 +1,9 @@
+{
+  "slug": "know-your-number",
+  "label": "EXAMPLE CASH LEFT",
+  "hook": ["YOUR BALANCE", "IS LYING TO YOU."],
+  "voice": ["Your balance is lying to you.", "Personal finance?", "Know your fixed monthly number.", "Month two? No surprises.", "Then money stays put.", "They'll say you got a raise."],
+  "captions": [["Personal finance:", "one number."], ["Know your fixed", "monthly costs."], ["Month two?", "No surprises."], ["Then money", "stays put."], ["They'll say you", "got a raise."]],
+  "start": 620, "milestone": 700, "final": 18300,
+  "days": [1, 30, 60, 200, 330]
+}

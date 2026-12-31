@@ -1,0 +1,9 @@
+{
+  "slug": "one-objection-a-week",
+  "label": "EXAMPLE BONUS",
+  "hook": ["ONE \"NO\" KEEPS", "BEATING YOU."],
+  "voice": ["One \"no\" keeps beating you.", "Sales skills pay.", "Learn one objection a week.", "Month four? You stay calm.", "Then buyers say yes.", "They'll say you're a natural."],
+  "captions": [["Sales skills", "that boost income:"], ["Learn one objection", "a week."], ["Month four?", "You stay calm."], ["Then buyers", "say yes."], ["They'll say", "you're a natural."]],
+  "start": 180, "milestone": 200, "final": 27400,
+  "days": [1, 7, 120, 240, 364]
+}
