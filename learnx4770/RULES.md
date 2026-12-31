@@ -19,20 +19,20 @@ The standing rules behind the procedure in [`skill/SKILL.md`](skill/SKILL.md). S
 ## Rotation from video 16
 - **Sync the engine before production.** Copy `presenters.json`, `check-presenter.cjs`, `audio.py`, `content.json`, `anim.html` and `render.js` together. For SVG export also copy `render-svg.cjs`. Rebuild timing and audio before rendering. Do this even when a saved routine lists only three files.
 - Use consecutive numeric IDs. Start with a `ui` card, `cover: true`, 4–5 English words before the first pipe, and at most three short demo rows. Keep the example label. Optional `card.icon` values are `check`, `lens` or `graph` when relevant.
-- The number selects the presenter and score. A top-level `style` override changes the presenter, voice and music together. Check the previous post before choosing it. The music dips under speech.
-- Use a female voice whenever a woman presents. Set the voice and music in [presenters.json](engine/presenters.json). Both exporters reject a mismatch between the script, presenter and voice. If synthesis fails, retry with the same voice.
+- The number selects the presenter. A top-level `style` override changes the presenter and voice together. Check the previous post before choosing it. The TikTok sound (see [Sound](#sound-owner-rule-31-dec-2026)) sits under speech.
+- Use a female voice whenever a woman presents. Set the voice in [presenters.json](engine/presenters.json). Both exporters reject a mismatch between the script, presenter and voice. If synthesis fails, retry with the same voice.
 - After changing the presenter, rerun `python audio.py <id>` to rebuild the mix, captions and mouth timing. Check `style` and `voice` in `build/<id>/timing.json` and listen to the opening of the final MP4 with the presenter on screen. Cover previews have no narration.
 
 The six-video cycle starts at 22. Earlier defaults stay unchanged. IDs 16 and 19 use Mint, 17 and 20 use Midnight, 18 and 21 use Apricot. Earlier videos use Classic with Andrew.
 
-| IDs | Style | Presenter and cover | Voice | Music |
+| IDs | Style | Presenter and cover | Voice | Sound |
 |---|---|---|---|---|
-| 22, 28, … | coral | Copper bob, hair clips, peach cover | Ava | Soft keys, 82 BPM |
-| 23, 29, … | cobalt | Silver hair, beard, square glasses, blue cover | Guy | Wood percussion, 108 BPM |
-| 24, 30, … | iris | Curls, green headband, lavender cover | Jenny | Plucked notes, 122 BPM |
-| 25, 31, … | midnight | Blue cap, left side, dark background | Andrew | Soft keys, 82 BPM |
-| 26, 32, … | mint | High bun, green highlight | Emma | Wood percussion, 108 BPM |
-| 27, 33, … | apricot | Original host, violet banner | Andrew | Plucked notes, 122 BPM |
+| 22, 28, … | coral | Copper bob, hair clips, peach cover | Ava | TikTok sound (see Sound) |
+| 23, 29, … | cobalt | Silver hair, beard, square glasses, blue cover | Guy | TikTok sound (see Sound) |
+| 24, 30, … | iris | Curls, green headband, lavender cover | Jenny | TikTok sound (see Sound) |
+| 25, 31, … | midnight | Blue cap, left side, dark background | Andrew | TikTok sound (see Sound) |
+| 26, 32, … | mint | High bun, green highlight | Emma | TikTok sound (see Sound) |
+| 27, 33, … | apricot | Original host, violet banner | Andrew | TikTok sound (see Sound) |
 
 - Headline starts at 62 px on a 540 px canvas (previously 46). The fit check stops below 52 px. Shorten the title if it fails. Check the centre 3:4 crop and the full 9:16 frame.
 - [Scripts 16–18](titles-batch-02.md#videos-16-to-18) were approved on 2026-12-25. See the [production log](batch-02.json). Check live Studio and the latest repo before producing or claiming a slot. Never duplicate a topic or a time another operator has taken.
@@ -108,4 +108,9 @@ Updated 2026-12-31 (30 posts at least 24 h old, channel median = 124 views, floo
 - **Numbers:** invented numbers are allowed in screenshots and demo rows. Mark them as example data, as the Example screen label already does.
 - **Rights:** use logos and screenshots only to identify the tool under discussion. Do not imply endorsement or partnership. Check the brand's usage guidelines before each use, and keep the source note in `batch-02.json`.
 - **Thumbnail:** the cover frame must show the logo and the full short title together inside the centre 3:4 crop (y 240-1680).
-- **Sound:** a viral TikTok sound is used only when it is licensed for business accounts (Commercial Music Library or an equivalent licensed source). An unlicensed "original sound" is not used.
+
+## Sound (owner rule, 31 Dec 2026)
+- **No prepared background music.** Do not make, generate or mix any background music bed. The engine's generated music is not used for published videos.
+- **Upload first, then add the sound.** Upload the video, then pick a sound from TikTok's existing sound library in the upload editor (`Sounds` button). Choose the one that fits the video best. The voiceover stays as the script requires.
+- **Business licence still applies.** Before scheduling, the Studio copyright check must say "No issues found". If the chosen sound is not licensed for business use (Commercial Music Library or equivalent), pick another sound. Do not publish a video with an unlicensed sound. This keeps the owner's sound rule within the licence rule.
+- **Open point for the owner:** the owner rule says "any TikTok sound", while business accounts may only use licensed sounds. This section applies the owner rule and keeps the licence check. Confirm if the licence check should be dropped.

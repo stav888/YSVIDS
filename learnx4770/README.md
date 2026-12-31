@@ -37,9 +37,9 @@ Studio showed no scheduled posts on 31 Dec. Move each row into the published tab
 | Path | What it is |
 |---|---|
 | `engine/content.json` | each video's spoken lines and screen cards |
-| `engine/presenters.json` | presenter rotation, voices and background music choices |
+| `engine/presenters.json` | presenter rotation and voices (background music is a TikTok sound, see RULES) |
 | `engine/check-presenter.cjs` | checks the script against the chosen presenter and voice before export |
-| `engine/audio.py` | voice (Edge TTS), word timings, generated music and sound effects |
+| `engine/audio.py` | voice (Edge TTS) and word timings. Generated music is not used (see RULES, Sound) |
 | `engine/anim.html` | the drawing and animation |
 | `engine/render.js` | sample frame sheet or full MP4 |
 | `engine/v2.py` | rebuilds batch 01 with demo tool screens |
