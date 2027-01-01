@@ -6668,5 +6668,273 @@
         }
       }
     ]
+  },
+  {
+    "id": "47-meta-ad-library",
+    "topic": "Check competitor ads in the free Meta Ad Library",
+    "source": [
+      "https://transparency.meta.com/researchtools/ad-library-tools",
+      "https://www.facebook.com/ads/library/"
+    ],
+    "lines": [
+      {
+        "card": {
+          "type": "logo",
+          "cover": true,
+          "src": "assets/meta-logo.svg",
+          "b": "Meta Ad Library"
+        },
+        "t": "See Competitor Ads|in the free Meta Ad Library."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Meta Ad Library",
+          "title": "Search",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Type a Page name or keyword",
+              "blue"
+            ],
+            [
+              "row",
+              "Search",
+              "Example Bakery",
+              "hi"
+            ],
+            [
+              "row",
+              "Select the Page",
+              "From the suggestions",
+              ""
+            ]
+          ]
+        },
+        "t": "Search a brand name,|then pick its *Page*|from the suggestions."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Meta Ad Library",
+          "title": "Filter",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Narrow the results",
+              "blue"
+            ],
+            [
+              "row",
+              "Active status",
+              "Active ads",
+              "hi"
+            ],
+            [
+              "row",
+              "Platform",
+              "Facebook, Instagram",
+              ""
+            ],
+            [
+              "row",
+              "Media type",
+              "Image or video",
+              ""
+            ]
+          ]
+        },
+        "t": "Filter by *active status,|platform and media type."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Meta Ad Library",
+          "title": "Ad details",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Click See Ad Details",
+              "blue"
+            ],
+            [
+              "row",
+              "Creative",
+              "Image and headline",
+              "hi"
+            ],
+            [
+              "row",
+              "Message",
+              "Offer and call to action",
+              ""
+            ]
+          ]
+        },
+        "t": "Open *See Ad Details*|to study the message and offer."
+      },
+      {
+        "card": {
+          "type": "big",
+          "a": "Free to use",
+          "b": "public ad data"
+        },
+        "t": "It is free and public.|Use it to see what *competitors* run."
+      },
+      {
+        "card": {
+          "a": "Follow",
+          "b": "free marketing tips",
+          "type": "big"
+        },
+        "t": "Learn from ads people see.|Follow for more *free* tips."
+      }
+    ],
+    "coverSecond": 0,
+    "style": "cobalt"
+  },
+  {
+    "id": "48-bing-sitemap",
+    "topic": "Submit a sitemap in Bing Webmaster Tools",
+    "source": [
+      "https://www.bing.com/webmasters/help/Sitemaps-3b5cf6ed",
+      "https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/"
+    ],
+    "lines": [
+      {
+        "card": {
+          "type": "logo",
+          "cover": true,
+          "src": "assets/bing-logo.svg",
+          "b": "Bing Webmaster Tools"
+        },
+        "t": "Submit Your Sitemap|so Bing finds new pages."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Bing Webmaster Tools",
+          "title": "Sitemaps",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Open Sitemaps for the verified site",
+              "blue"
+            ],
+            [
+              "row",
+              "Submit sitemap",
+              "Top right button",
+              "hi"
+            ],
+            [
+              "row",
+              "Sitemap URL",
+              "https://example.com/sitemap.xml",
+              ""
+            ]
+          ]
+        },
+        "t": "Open *Sitemaps,|then choose *Submit sitemap*|and paste the full URL."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Bing Webmaster Tools",
+          "title": "Accepted formats",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Formats Bing accepts",
+              "blue"
+            ],
+            [
+              "row",
+              "XML",
+              "RSS 2.0",
+              "hi"
+            ],
+            [
+              "row",
+              "Atom",
+              "Plain text, one URL per line",
+              ""
+            ]
+          ]
+        },
+        "t": "Use XML, RSS, Atom|or a text list of URLs."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Bing Webmaster Tools",
+          "title": "Also robots.txt",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Add one line to robots.txt",
+              "blue"
+            ],
+            [
+              "row",
+              "Sitemap line",
+              "Sitemap: full URL",
+              "hi"
+            ],
+            [
+              "row",
+              "Bing reads it",
+              "For discovery",
+              ""
+            ]
+          ]
+        },
+        "t": "Add a *Sitemap* line|to robots.txt too."
+      },
+      {
+        "card": {
+          "type": "ui",
+          "app": "Bing Webmaster Tools",
+          "title": "Check status",
+          "foot": "Example data",
+          "items": [
+            [
+              "text",
+              "Sitemaps page",
+              "blue"
+            ],
+            [
+              "row",
+              "Status",
+              "Submitted and read",
+              "hi"
+            ],
+            [
+              "row",
+              "Errors",
+              "Listed on the page",
+              ""
+            ]
+          ]
+        },
+        "t": "Check the *status* and *errors|on the Sitemaps page."
+      },
+      {
+        "card": {
+          "a": "Follow",
+          "b": "free SEO tips",
+          "type": "big"
+        },
+        "t": "Make your pages easy to find.|Follow for more *free* tips."
+      }
+    ],
+    "coverSecond": 0,
+    "style": "iris"
   }
 ]

@@ -759,5 +759,47 @@
    "sound": "Sunrise (TikTok Studio library, Official Sound Studio, 00:31) added as a track in the editor. The scheduled post preview still shows 'Original sound - learnx101', so the applied sound is NOT yet confirmed in the published post.",
    "testTag": "#whatsappbusiness",
    "status": "Scheduled for Everyone in TikTok Studio (Jan 2, 3:00 PM GMT+2 Jerusalem), verified on the Posts list. Copyright check and content check lite: No issues found. Deleted under-50 post: 'Google will tell you exactly what your customers ask. For free.' (2 views). Still pending: 'Stop asking customers to leave a review. Do this instead.' (0 views) and 'Your Google listing might be hiding you from customers.' (0 views); each needs its own verified replacement before deletion."
- }
+ },
+  {
+    "id": "47-meta-ad-library",
+    "topic": "Check competitor ads in the free Meta Ad Library",
+    "title": "See competitor ads in the free Meta Ad Library.",
+    "caption": "See competitor ads in the free Meta Ad Library. Follow us for more free marketing tips. #marketingtips #smallbusinessowner #tiktokmarketing #seotips #adstips",
+    "tags": [
+      "#marketingtips",
+      "#smallbusinessowner",
+      "#tiktokmarketing",
+      "#seotips",
+      "#adstips"
+    ],
+    "source": "Original content. Sources checked on the web: transparency.meta.com (Ad Library tools) and facebook.com/ads/library. Inspiration channel not named.",
+    "logoSource": "Wikimedia Commons 'Meta Platforms Inc. logo.svg' (public domain per Commons; trademark; used only to identify the tool, no endorsement). Stored as engine/assets/meta-logo.svg.",
+    "coverSecond": 0,
+    "coverReason": "Frame 0 carries the real Meta logo with the title 'See Competitor Ads'. The custom cover learnx-47-cover.png (copy of frame 0) was uploaded and saved; the thumbnail shows the Meta logo.",
+    "scheduled": "2027-01-02 17:30 Asia/Jerusalem",
+    "sound": "Sunrise (TikTok Studio library, Official Sound Studio, 00:31) added at -18 dB. The post preview and caption still show 'Original sound - learnx101', so the applied sound is NOT confirmed in the published post.",
+    "testTag": "#marketingtips",
+    "status": "Scheduled for Everyone in TikTok Studio (Jan 2, 5:30 PM GMT+2 Jerusalem), verified on the Posts list. Music copyright check and content check lite: No issues found. Replacement for the under-50 post 'Your Google listing might be hiding you from customers.' (0 views)."
+  },
+  {
+    "id": "48-bing-sitemap",
+    "topic": "Submit a sitemap in Bing Webmaster Tools",
+    "title": "Submit Your Sitemap so Bing finds new pages.",
+    "caption": "Submit your sitemap to Bing so new pages get found. Follow us for more free SEO tips. #seotips #websitetips #marketingtips #smallbusinessowner #technicalseo",
+    "tags": [
+      "#seotips",
+      "#websitetips",
+      "#marketingtips",
+      "#smallbusinessowner",
+      "#technicalseo"
+    ],
+    "source": "Original content. Sources checked on the web: bing.com/webmasters sitemaps help and blogs.bing.com (2025/7). Inspiration channel not named.",
+    "logoSource": "Wikimedia Commons 'Bing logo (2016).svg' (public domain per Commons; trademark; used only to identify the tool, no endorsement). Stored as engine/assets/bing-logo.svg.",
+    "coverSecond": 0,
+    "coverReason": "Frame 0 carries the real Bing logo with the title 'Submit Your Sitemap'. The custom cover learnx-48-cover.png (copy of frame 0) was uploaded and saved; the thumbnail shows the Bing logo.",
+    "scheduled": "2027-01-02 22:30 Asia/Jerusalem",
+    "sound": "Sunrise (TikTok Studio library, Official Sound Studio, 00:31) added at -18 dB. The post preview and caption still show 'Original sound - learnx101', so the applied sound is NOT confirmed in the published post.",
+    "testTag": "#seotips",
+    "status": "Scheduled for Everyone in TikTok Studio (Jan 2, 10:30 PM GMT+2 Jerusalem), verified on the Posts list. Copyright check and content check lite: No issues found. Replacement for the under-50 post 'Stop asking customers to leave a review. Do this instead.' (0 views)."
+  }
 ]
