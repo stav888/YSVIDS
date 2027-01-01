@@ -1,0 +1,11 @@
+﻿{
+  "slug": "buffer-before-last-card", "style": "typer", "voice": "en-US-EmmaNeural",
+  "hook": "Don't pay off your last card yet.",
+  "label": "DEBT PAYOFF ORDER", "disclaimer": "Not financial advice. General example.",
+  "beats": [
+    {"voice": "Don't pay off your last credit card yet.", "type": "Don't pay off your [last credit card] yet."},
+    {"voice": "First, save a small buffer. Even five hundred dollars.", "type": "First save a small [buffer.]"},
+    {"voice": "Because without it, one flat tire puts you right back on the card.", "type": "Or one flat tire puts you [back on the card.]"},
+    {"voice": "Buffer first. Then kill the last card. Save this.", "type": "[Buffer] first. Then the last card."}
+  ]
+}

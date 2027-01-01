@@ -1,0 +1,11 @@
+{
+  "slug": "invoice-wrong-right", "style": "split", "voice": "en-US-BrianNeural",
+  "hook": "Why clients pay you [late]",
+  "beats": [
+    {"voice": "Your clients pay late because of how you send the invoice.", "wrong": "Invoice at the [end of the month]"},
+    {"voice": "Right: send it the same day the job is done.", "cap": "Send it the [same day.]", "right": "Send it the [same day] the job is done"},
+    {"voice": "Wrong: payment due in thirty days. Right: a real date, like Friday, January fifteenth.", "cap": "A real [due date.]", "wrong": "\"Net 30\"", "right": "Due [Friday, Jan 15]"},
+    {"voice": "Wrong: make them log in to pay. Right: one pay link they can tap.", "cap": "One [pay link.]", "wrong": "\"Log in to our portal\"", "right": "[One pay link]"},
+    {"voice": "Late invoices become late money. Send yours today, and save this.", "cap": "Late invoices = [late money.]", "wrong": "Late invoice = [late money]", "right": "Same day. [Real date.] One link."}
+  ]
+}

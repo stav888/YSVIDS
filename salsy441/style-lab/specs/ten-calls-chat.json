@@ -1,0 +1,13 @@
+﻿{
+  "slug": "ten-calls-chat", "style": "chat", "voice": "en-US-AndrewNeural",
+  "hook": "I emailed him 6 times. Then I [called.]",
+  "chat": {"name": "Dan (prospect)", "sub": "last seen 9 days ago"},
+  "beats": [
+    {"voice": "I emailed this prospect six times.", "msgs": [{"who": "me", "text": "Hi Dan, following up on my proposal."}, {"who": "note", "text": "Seen - no reply"}]},
+    {"voice": "Just checking in. Any update? Nothing.", "msgs": [{"who": "me", "text": "Just checking in!"}, {"who": "me", "text": "Any update on this?"}, {"who": "note", "text": "Seen - no reply - 9 days"}]},
+    {"voice": "So I did the thing I was avoiding. I called.", "msgs": [{"who": "call", "text": "CALLING DAN..."}]},
+    {"voice": "Oh hey, sorry, I never read email. Does Thursday work?", "voice_name": "en-US-ChristopherNeural", "cap": "\"Sorry, I never read email. Thursday?\"", "msgs": [{"who": "call", "text": "CALL  2:41"}, {"who": "them", "text": "Sorry, I never read email. Thursday works?"}]},
+    {"voice": "Two minutes on the phone beat nine days of email.", "msgs": [{"who": "me", "text": "Booked. Thursday 10am."}]},
+    {"voice": "The call you avoid is the deal you lose. Call before you email.", "cap": "The call you avoid is the [deal you lose.]", "msgs": [{"who": "note", "text": "Save this before your next follow-up"}]}
+  ]
+}

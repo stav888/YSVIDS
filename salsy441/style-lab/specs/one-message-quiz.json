@@ -1,0 +1,13 @@
+﻿{
+  "slug": "one-message-quiz", "style": "quiz", "voice": "en-US-AvaNeural",
+  "hook": "$500 to get your first customers. [Pick one.]",
+  "quiz": {"options": ["Post on [10 channels]", "[One clear message,] one channel", "A new logo and website"], "answer": 1},
+  "beats": [
+    {"voice": "You have five hundred dollars to get your first customers. Which one wins?", "cap": "Which one [wins?]", "phase": "q"},
+    {"voice": "A, ten channels. B, one clear message on one channel. C, a brand new logo.", "phase": "q", "point": [0.0, 1.4, 3.6]},
+    {"voice": "Lock in your answer. Three. Two. One.", "phase": "count"},
+    {"voice": "It's B. Ten channels with a fuzzy message is ten places nobody gets you.", "cap": "It's [B.]", "phase": "reveal"},
+    {"voice": "Say who you help and what changes for them, in one sentence. Then repeat it everywhere.", "phase": "explain", "note": "Who you help + [what changes.] One sentence."},
+    {"voice": "Did you pick B? Comment your letter.", "cap": "Comment your [letter.]", "phase": "explain", "note": "Who you help + [what changes.] One sentence."}
+  ]
+}

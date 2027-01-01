@@ -1,0 +1,12 @@
+﻿{
+  "slug": "follow-up-tier-list", "style": "tier", "voice": "en-US-AndrewNeural",
+  "hook": "Ranking sales [follow-up] habits",
+  "beats": [
+    {"voice": "Ranking sales follow-up habits, from worst to best.", "cap": "Worst to [best.]"},
+    {"voice": "Quitting after one try? F tier.", "cap": "Quit after one try: [F]", "place": {"tier": "F", "text": "Quit after [one try]"}},
+    {"voice": "Just checking in emails? C tier. They add nothing.", "cap": "\"Just checking in\": [C]", "place": {"tier": "C", "text": "\"Just checking in\" emails"}},
+    {"voice": "Calling back within the week? B tier.", "cap": "Call back within a week: [B]", "place": {"tier": "B", "text": "Call back [within a week]"}},
+    {"voice": "Every follow-up brings something new. A tier.", "cap": "Something new each time: [A]", "place": {"tier": "A", "text": "Every follow-up adds [something new]"}},
+    {"voice": "S tier: book the next step before you hang up. Which tier are you?", "cap": "Next step booked: [S]", "place": {"tier": "S", "text": "Next step [booked] before you hang up"}}
+  ]
+}
