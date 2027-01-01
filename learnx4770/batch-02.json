@@ -738,5 +738,26 @@
   "tagCheck": "Free TikTok search top-10 view median 6,899 for #landingpage; #websiteanalytics measured 2,796.5 and #conversionrate 1,727. Core tags kept; no drop-list tag used.",
   "scheduled": "2027-01-02 01:00 Asia/Jerusalem",
   "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview."
+ },
+ {
+   "id": "46-whatsapp-button",
+   "topic": "WhatsApp Business button",
+   "title": "Add a WhatsApp button to your website.",
+   "caption": "Add a WhatsApp button to your website. Follow us for more free marketing tips. #whatsappbusiness #smallbusinessowner #websitetips #marketingtips #seotips",
+   "tags": [
+     "#whatsappbusiness",
+     "#smallbusinessowner",
+     "#websitetips",
+     "#marketingtips",
+     "#seotips"
+   ],
+   "source": "Replacement for the under-50-view post 'Google will tell you exactly what your customers ask. For free.' (deleted 01.01 after this replacement was verified). Content is original; no inspiration channel named.",
+   "logoSource": "https://upload.wikimedia.org/wikipedia/commons/f/f7/WhatsApp_logo.svg (Wikimedia Commons; the file page lists PD-textlogo and trademark. Used only to identify the tool, no endorsement). Stored as engine/assets/whatsapp-logo.svg.",
+   "coverSecond": 0,
+   "coverReason": "Frame 0 carries the real WhatsApp logo in a white box with the title. learnx-46-cover.png (1080x1920) was prepared but NOT set as the custom cover; TikTok's auto cover was kept because the Edit cover control did not open in the editor.",
+   "scheduled": "2027-01-02 15:00 Asia/Jerusalem",
+   "sound": "Sunrise (TikTok Studio library, Official Sound Studio, 00:31) added as a track in the editor. The scheduled post preview still shows 'Original sound - learnx101', so the applied sound is NOT yet confirmed in the published post.",
+   "testTag": "#whatsappbusiness",
+   "status": "Scheduled for Everyone in TikTok Studio (Jan 2, 3:00 PM GMT+2 Jerusalem), verified on the Posts list. Copyright check and content check lite: No issues found. Deleted under-50 post: 'Google will tell you exactly what your customers ask. For free.' (2 views). Still pending: 'Stop asking customers to leave a review. Do this instead.' (0 views) and 'Your Google listing might be hiding you from customers.' (0 views); each needs its own verified replacement before deletion."
  }
 ]

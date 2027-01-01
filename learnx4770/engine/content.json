@@ -6599,5 +6599,74 @@
     }
    }
   ]
- }
+ },
+  {
+    "id": "46-whatsapp-button",
+    "topic": "WhatsApp Business button",
+    "tags": [
+      "#whatsappbusiness",
+      "#smallbusinessowner",
+      "#websitetips",
+      "#marketingtips"
+    ],
+    "lines": [
+      {
+        "t": "Add a WhatsApp button|to your website.",
+        "card": {
+          "type": "logo",
+          "src": "assets/whatsapp-logo.svg",
+          "b": "WhatsApp Business",
+          "cover": true
+        }
+      },
+      {
+        "t": "Visitors tap it|and start a chat|with you in one step.",
+        "card": {
+          "type": "big",
+          "a": "1 tap",
+          "b": "to start a chat"
+        }
+      },
+      {
+        "t": "Start with the free|WhatsApp Business app.|Add your business details.",
+        "card": {
+          "type": "list",
+          "title": "Business profile",
+          "items": [
+            "Free app",
+            "Business name",
+            "Opening hours"
+          ]
+        }
+      },
+      {
+        "t": "Then place the button|where customers look:|contact and product pages.",
+        "card": {
+          "type": "list",
+          "title": "Where it goes",
+          "items": [
+            "Contact page",
+            "Product pages",
+            "Header"
+          ]
+        }
+      },
+      {
+        "t": "Keep the first message|short and clear.|One question is enough.",
+        "card": {
+          "type": "big",
+          "a": "1 question",
+          "b": "in the first message"
+        }
+      },
+      {
+        "t": "Follow us|for more free|marketing tips.",
+        "card": {
+          "type": "big",
+          "a": "Follow us",
+          "b": "for free tips"
+        }
+      }
+    ]
+  }
 ]
