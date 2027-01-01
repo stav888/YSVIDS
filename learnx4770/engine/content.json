@@ -6036,5 +6036,568 @@
     }
    }
   ]
+ },
+ {
+  "id": "43-canonical",
+  "topic": "Check Google-selected canonical against user-declared canonical in Search Console URL Inspection",
+  "source": [
+   "https://support.google.com/webmasters/answer/9012289?hl=en",
+   "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+  ],
+  "lines": [
+   {
+    "t": "Search Console: Canonical URL|Inspect the indexed page, not the live test.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "URL Inspection",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Page indexing › indexed version",
+       "blue"
+      ],
+      [
+       "row",
+       "Google-selected canonical",
+       "/drain-repair",
+       "hi"
+      ],
+      [
+       "row",
+       "User-declared canonical",
+       "None",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *URL Inspection|and paste the exact page address.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Inspect any URL",
+     "items": [
+      [
+       "text",
+       "URL Inspection › search bar",
+       "blue"
+      ],
+      [
+       "row",
+       "Page URL",
+       "/drain-repair?src=fb",
+       "hi"
+      ],
+      [
+       "row",
+       "Click",
+       "Inspect URL",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "The *live test cannot predict|which page Google picks.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Two views",
+     "items": [
+      [
+       "row",
+       "Live test",
+       "Can't predict canonical",
+       ""
+      ],
+      [
+       "row",
+       "Indexed data",
+       "Shows the choice",
+       "hi"
+      ],
+      [
+       "text",
+       "Use indexed data for canonical",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Look under *Page indexing|for *Google-selected canonical.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Page indexing",
+     "items": [
+      [
+       "text",
+       "Page indexing › Google-selected canonical",
+       "blue"
+      ],
+      [
+       "row",
+       "Google-selected",
+       "/drain-repair",
+       "hi"
+      ],
+      [
+       "row",
+       "User-declared",
+       "None",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "If two URLs look alike,|declare *one canonical version.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Duplicate URLs",
+     "items": [
+      [
+       "row",
+       "Two URLs",
+       "/drain-repair?src=fb",
+       ""
+      ],
+      [
+       "row",
+       "Canonical",
+       "/drain-repair",
+       "hi"
+      ],
+      [
+       "text",
+       "Use a rel=canonical link",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google recommends *that same link|on the canonical page itself.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Self-referential link",
+     "items": [
+      [
+       "text",
+       "Absolute path, not relative",
+       "blue"
+      ],
+      [
+       "row",
+       "Tag",
+       "rel=canonical",
+       "hi"
+      ],
+      [
+       "row",
+       "Href",
+       "The preferred page",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Compare both fields after recrawl.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "44-budget",
+  "topic": "Understand average daily budget, daily spending limit and monthly spending limit in Google Ads",
+  "source": [
+   "https://support.google.com/google-ads/answer/10486536?hl=en",
+   "https://support.google.com/google-ads/answer/9962086?hl=En"
+  ],
+  "lines": [
+   {
+    "t": "Google Ads: Budget Limit|Know your daily and monthly cap.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Campaign budget",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Campaigns › Settings › Budget",
+       "blue"
+      ],
+      [
+       "row",
+       "Average daily budget",
+       "$20",
+       "hi"
+      ],
+      [
+       "row",
+       "Daily spending limit",
+       "$40 (2x)",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Your *average daily budget|is a pace, not a daily switch.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "How it paces",
+     "items": [
+      [
+       "row",
+       "Set budget",
+       "$20 per day",
+       "hi"
+      ],
+      [
+       "row",
+       "Average over",
+       "30.4 days",
+       ""
+      ],
+      [
+       "text",
+       "Daily spend can vary",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "On busy days, spend can reach|*twice your average daily budget.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Daily spending limit",
+     "items": [
+      [
+       "row",
+       "Average daily",
+       "$20",
+       ""
+      ],
+      [
+       "row",
+       "Daily spending limit",
+       "$40 (2x)",
+       "hi"
+      ],
+      [
+       "text",
+       "For most campaigns",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "For the month, billing is capped|at about *30.4 times that amount.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Monthly spending limit",
+     "items": [
+      [
+       "row",
+       "Average daily",
+       "$20",
+       ""
+      ],
+      [
+       "row",
+       "Monthly spending limit",
+       "$608",
+       "hi"
+      ],
+      [
+       "text",
+       "30.4 × $20 = $608",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *View budget report|from the Budget column.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Budget report",
+     "items": [
+      [
+       "text",
+       "Campaigns › hover Budget › View budget report",
+       "blue"
+      ],
+      [
+       "row",
+       "Monthly forecast",
+       "Projected spend",
+       "hi"
+      ],
+      [
+       "row",
+       "Cost to date",
+       "Actual spend",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the forecast before you change|the number you can afford.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Before you edit",
+     "items": [
+      [
+       "row",
+       "Monthly limit",
+       "$608",
+       "hi"
+      ],
+      [
+       "row",
+       "Past changes",
+       "Shown with arrows",
+       ""
+      ],
+      [
+       "text",
+       "Set a budget you can keep",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Set the cap you can really afford.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
+ },
+ {
+  "id": "45-landing",
+  "topic": "Compare first landing pages in the GA4 Landing page report using active users, engagement time and key events",
+  "source": [
+   "https://support.google.com/analytics/answer/12931766?co=GENIE.Platform%3DDesktop&hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Check GA4 Landing Pages|Compare first pages, not total views.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Landing page",
+     "icon": "graph",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Reports › Engagement › Landing page",
+       "blue"
+      ],
+      [
+       "row",
+       "/pricing",
+       "240 active users",
+       "hi"
+      ],
+      [
+       "row",
+       "/emergency",
+       "85 active users",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Reports,|then *Engagement,|then *Landing page.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Navigation",
+     "items": [
+      [
+       "text",
+       "Reports › Engagement › Landing page",
+       "blue"
+      ],
+      [
+       "row",
+       "Pre-made report",
+       "Landing page",
+       "hi"
+      ],
+      [
+       "row",
+       "Editors",
+       "Can add it back",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "It counts the *first page|of each visit, session by session.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Session-scoped",
+     "items": [
+      [
+       "text",
+       "One visit = one landing page",
+       "blue"
+      ],
+      [
+       "row",
+       "Visit 1",
+       "/pricing",
+       "hi"
+      ],
+      [
+       "row",
+       "Visit 2",
+       "/emergency",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Compare *Active users|and *Average engagement time per session.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Compare two rows",
+     "items": [
+      [
+       "head",
+       "Landing page",
+       "Active users"
+      ],
+      [
+       "row",
+       "/pricing",
+       "240 · 42s",
+       "hi"
+      ],
+      [
+       "row",
+       "/emergency",
+       "85 · 18s",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Add *Key events|to see which first page leads to action.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Add a metric",
+     "items": [
+      [
+       "text",
+       "Editor or Admin can add metrics",
+       "blue"
+      ],
+      [
+       "row",
+       "Key events",
+       "Calls from /pricing",
+       "hi"
+      ],
+      [
+       "row",
+       "Before",
+       "Mark a lead event",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use the *search bar|to inspect one page path like pricing.",
+    "card": {
+     "type": "ui",
+     "app": "Google Analytics 4",
+     "title": "Narrow the table",
+     "items": [
+      [
+       "text",
+       "Search bar above the report table",
+       "blue"
+      ],
+      [
+       "row",
+       "Filter by",
+       "/pricing",
+       "hi"
+      ],
+      [
+       "row",
+       "Secondary dimension",
+       "Session source / medium",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Fix the page people land on first.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ]
  }
 ]

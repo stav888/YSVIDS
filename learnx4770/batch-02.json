@@ -662,5 +662,81 @@
   "tagCheck": "Free TikTok search top-10 view median 23,050 for #seotroubleshooting; #technicalseo measured 13,650 and #googlesearchconsole 741.5. Core tags kept; no drop-list tag used.",
   "scheduled": "2027-01-01 01:00 Asia/Jerusalem",
   "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list."
+ },
+ {
+  "id": "43-canonical",
+  "topic": "Check Google-selected canonical against user-declared canonical in Search Console URL Inspection",
+  "title": "Search Console: Canonical URL",
+  "caption": "Search Console: Canonical URL #seotips #websitetips #marketingtips #smallbusinessowner #canonicalurl",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#canonicalurl"
+  ],
+  "source": "https://support.google.com/webmasters/answer/9012289?hl=en",
+  "additionalSources": [
+   "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Google-selected canonical /drain-repair row, Example data label and the Midnight presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "midnight",
+  "voice": "en-US-AndrewNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Sunrise by Official Sound Studio, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#canonicalurl",
+  "tagCheck": "Free TikTok search top-10 view median 160 for #canonicalurl; #seoaudit measured 171 and #technicalseo 941.5. Core tags kept; no drop-list tag used.",
+  "scheduled": "2027-01-01 15:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview."
+ },
+ {
+  "id": "44-budget",
+  "topic": "Understand average daily budget, daily spending limit and monthly spending limit in Google Ads",
+  "title": "Google Ads: Budget Limit",
+  "caption": "Google Ads: Budget Limit #seotips #websitetips #marketingtips #smallbusinessowner #googleadstips",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#googleadstips"
+  ],
+  "source": "https://support.google.com/google-ads/answer/10486536?hl=en",
+  "additionalSources": [
+   "https://support.google.com/google-ads/answer/9962086?hl=En"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted Average daily budget $20 row, Example data label and the Mint presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "mint",
+  "voice": "en-US-EmmaNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Countless by Official Sound Studio, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#googleadstips",
+  "tagCheck": "Free TikTok search top-10 view median 1,989 for #googleadstips; #paidads measured 1,789 and #ppc 304. #googleads is on the drop list and was not used. Core tags kept.",
+  "scheduled": "2027-01-01 20:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview."
+ },
+ {
+  "id": "45-landing",
+  "topic": "Compare first landing pages in the GA4 Landing page report using active users, engagement time and key events",
+  "title": "Check GA4 Landing Pages",
+  "caption": "Check GA4 Landing Pages #seotips #websitetips #marketingtips #smallbusinessowner #landingpage",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#landingpage"
+  ],
+  "source": "https://support.google.com/analytics/answer/12931766?co=GENIE.Platform%3DDesktop&hl=en",
+  "additionalSources": [],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted /pricing 240 active users row, Example data label and the Apricot presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "apricot",
+  "voice": "en-US-AndrewNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Digital Horizon by Blinking Frog, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#landingpage",
+  "tagCheck": "Free TikTok search top-10 view median 6,899 for #landingpage; #websiteanalytics measured 2,796.5 and #conversionrate 1,727. Core tags kept; no drop-list tag used.",
+  "scheduled": "2027-01-02 01:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview."
  }
 ]

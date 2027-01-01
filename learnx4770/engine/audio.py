@@ -1,4 +1,4 @@
-"""Voiceover with word timings, plus a light synthetic music bed and sound effects."""
+"""Voiceover with word timings. No prepared music bed (owner sound rule, 31 Dec 2026)."""
 import asyncio, json, re, subprocess, sys
 from pathlib import Path
 import numpy as np
@@ -166,13 +166,9 @@ async def main():
     hop = SR//100
     env = np.sqrt(np.array([np.mean(v[i:i+hop*3]**2) for i in range(0, n, hop)]))
     env = np.clip(env/np.percentile(env[env>.01], 88), 0, 1)
-    m = music(n, SCORE)
-    duck = np.convolve(np.repeat(env, hop)[:n] if len(env)*hop>=n else np.pad(np.repeat(env,hop),(0,n-len(env)*hop)), np.ones(4800)/4800, "same")
-    mix = v + m*(1-.45*np.clip(duck,0,1))
-    def pop(at, f=620, g=.16):
-        s = int(at*SR); tt = np.arange(int(.09*SR))/SR
-        if s+len(tt) < n: mix[s:s+len(tt)] += np.sin(2*np.pi*(f*tt+900*tt**2))*np.exp(-tt*48)*g
-    for i, l in enumerate(lines): pop(max(0,l["s"]-.05))
+    # Voice only: no synthetic music bed or sound effects. The licensed TikTok
+    # library sound is added in the Studio upload editor after upload.
+    mix = v.copy()
     mix = np.clip(mix/np.abs(mix).max()*.93, -1, 1).astype(np.float32)
     subprocess.run(["ffmpeg","-y","-v","error","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-af","loudnorm=I=-15:TP=-1.5:LRA=9","-ar","48000",str(OUT/"mix.wav")],input=mix.tobytes(),check=True)
     # Only label the mix after FFmpeg has finished successfully.
@@ -199,6 +195,6 @@ if __name__ == "__main__":
         import wave
         with wave.open(str(target/"bed.wav"), "wb") as wav:
             wav.setparams((1, 2, SR, 0, "NONE", ""))
-            wav.writeframes((music(4*SR, SCORE)*32767).clip(-32767,32767).astype("<i2").tobytes())
+            wav.writeframes(np.zeros(4*SR, dtype="<i2").tobytes())
     else:
         asyncio.run(main())
