@@ -1,0 +1,9 @@
+{
+  "slug": "charge-for-the-free-favor",
+  "label": "EXAMPLE EXTRA INCOME",
+  "hook": ["YOUR FREE FAVOR", "IS A PAID SKILL."],
+  "voice": ["Your free favor is a skill.", "Extra income?", "Put a price on one task.", "First yes? Small money.", "Then they tell friends.", "They'll say you got lucky."],
+  "captions": [["Extra", "income?"], ["Put a price", "on one task."], ["First yes?", "Small money."], ["Then they", "tell friends."], ["They'll say you", "got lucky."]],
+  "start": 25, "milestone": 40, "final": 6900,
+  "days": [1, 20, 75, 190, 340]
+}

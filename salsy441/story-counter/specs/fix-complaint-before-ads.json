@@ -1,0 +1,9 @@
+{
+  "slug": "fix-complaint-before-ads",
+  "label": "EXAMPLE REPEAT SALES",
+  "hook": ["SAME COMPLAINT.", "NEW AD BUDGET?"],
+  "voice": ["Same complaint, more ads?", "Business advice?", "Fix the complaint first.", "Next month? They return.", "Then repeat orders grow.", "They'll say the ads worked."],
+  "captions": [["Business", "advice?"], ["Fix the", "complaint first."], ["Next month?", "They return."], ["Then repeat", "orders grow."], ["They'll say the", "ads worked."]],
+  "start": 410, "milestone": 500, "final": 21600,
+  "days": [1, 30, 90, 210, 360]
+}

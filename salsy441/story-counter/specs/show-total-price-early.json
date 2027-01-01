@@ -1,0 +1,9 @@
+{
+  "slug": "show-total-price-early",
+  "label": "EXAMPLE STORE SALES",
+  "hook": ["THEY ADDED IT.", "THEN THEY LEFT."],
+  "voice": ["They added it. Then left.", "E-commerce business?", "Show the total price early.", "Week two? Fewer exits.", "Then orders add up.", "They'll say you bought traffic."],
+  "captions": [["E-commerce", "business?"], ["Show the total", "price early."], ["Week two?", "Fewer exits."], ["Then orders", "add up."], ["They'll say you", "bought traffic."]],
+  "start": 240, "milestone": 300, "final": 14200,
+  "days": [1, 14, 45, 150, 300]
+}
