@@ -43,8 +43,8 @@ What follows from that:
 | 3 | Wrong vs right split | `lab.py` `split` | first run 2027-01-02 13:05 |
 | 4 | Tier list F to S | `lab.py` `tier` | first run 2027-01-02 18:15 |
 | 5 | Single-line typer loop (7-15 s) | `lab.py` `typer` | first run 2027-01-02 21:05 |
-| 6 | Photo carousel 5-7 slides (save-worthy list) | `daily-sales/carousel/` | to test |
-| 7 | Myth vs fact fast cuts | extend `lab.py` | to test |
+| 6 | Photo carousel 5-7 slides (save-worthy list) | `daily-sales/carousel/` | already ran 2026-12-29 (cold-call opener, 425 views, below 1K); repeat later on a new topic |
+| 7 | Myth vs fact fast cuts | `lab.py` `myth` | first run 2027-01-03 00:20 |
 | 8 | Sales call roleplay (two voices, transcript on screen) | extend `chat` | to test |
 | 9 | Countdown "3 things" with number pops | extend `lab.py` | to test |
 | 10 | POV skit text ("POV: the client says send me an email") | extend `lab.py` | to test |
@@ -55,11 +55,12 @@ What follows from that:
 
 | Date (Israel) | Style | Topic | Length | TikTok sound | Views 24 h | 1K? |
 |---|---|---|---|---|---|---|
-| 2027-01-01 18:15 | chat | Ten calls before email (remake) | 22 s | MAFIA (Soothewave) -16 dB | | |
-| 2027-01-01 21:05 | quiz | One clear message, $500 first customers (remake) | 30 s | Montagem da Chupeta (Lthiago) -16 dB | | |
+| 2027-01-01 18:15 | chat | Ten calls before email (remake) | 22 s | MAFIA (Soothewave) -16 dB | pending (131 at 17 h) | |
+| 2027-01-01 21:05 | quiz | One clear message, $500 first customers (remake) | 30 s | Montagem da Chupeta (Lthiago) -16 dB | pending (80 at 14.5 h) | |
 | 2027-01-02 13:05 | split | Why clients pay late (remake) | 21 s | Breaking News (Voxie) -16 dB | | |
 | 2027-01-02 18:15 | tier | Follow-up habits tier list (remake of 10X rule) | 21 s | Boss Battle Trap (Alden Ross) -16 dB | | |
 | 2027-01-02 21:05 | typer | Buffer before the last card (remake) | 15 s | Marimba Loop Circuit (Marion Holt) -16 dB | | |
+| 2027-01-03 00:20 | myth | Credit score myths: 3 that cost you money (new topic) | 33 s | Finance (ZydSounds) -16 dB | | |
 
 ## Tools and repos checked
 - **In use: `salsy441/style-lab/lab.py`.** Our own free renderer, using Python, PIL, ffmpeg and edge-tts.

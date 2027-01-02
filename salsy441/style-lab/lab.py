@@ -1,4 +1,4 @@
-"""Style lab: one renderer, many video styles (chat, quiz, split, typer, tier).
+"""Style lab: one renderer, many video styles (chat, quiz, split, typer, tier, myth).
 
 Usage:  python -B lab.py specs/<name>.json <output-folder-outside-the-repo>
 Needs:  Python 3.13 with pillow + edge-tts, ffmpeg/ffprobe on PATH.
@@ -326,7 +326,64 @@ def draw_tier(img, d, spec, beats, i, lt):
         y += rh
 
 
-STYLES = {"chat": draw_chat, "quiz": draw_quiz, "split": draw_split, "typer": draw_typer, "tier": draw_tier}
+MYTH_BG = {"intro": BG, "myth": (46, 12, 12), "fact": (8, 36, 18), "outro": BG}
+MYTH_COL = {"myth": RED, "fact": GRN}
+
+
+def stamp(img, word, col, cx, cy, scale, angle):
+    """Rubber-stamp label (MYTH / FACT), rotated and scaled for the pop-in."""
+    f = font(120, "black")
+    tw = int(f.getlength(word)) + 90
+    s = Image.new("RGBA", (tw, 190), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(s)
+    sd.rounded_rectangle((6, 6, tw - 6, 184), 26, outline=col, width=12)
+    sd.text((tw // 2, 95), word, font=f, fill=col, anchor="mm")
+    s = s.rotate(angle, expand=True, resample=Image.BICUBIC)
+    if abs(scale - 1) > 0.01:
+        s = s.resize((max(1, int(s.width * scale)), max(1, int(s.height * scale))), Image.BICUBIC)
+    img.paste(s, (int(cx - s.width / 2), int(cy - s.height / 2)), s)
+
+
+def draw_myth(img, d, spec, beats, i, lt):
+    """Myth vs fact fast cuts: one full-screen card per beat, hard cut + flash + stamp pop."""
+    card = beats[i].get("card", {"type": "intro", "text": spec["hook"]})
+    kind = card["type"]
+    d.rectangle((0, 0, W, H), fill=MYTH_BG[kind])
+    cx = (SAFE_L + SAFE_R) // 2
+    label = spec.get("label", "")
+    if label:
+        d.text((cx, 200), label, font=font(46, "black"), fill=YEL, anchor="mm")
+    if card.get("num"):
+        d.text((cx, 262), card["num"], font=font(36), fill=GREY, anchor="mm")
+    if kind in ("myth", "fact"):
+        pop = ease(lt / 0.18) if i > 0 else 1.0
+        stamp(img, kind.upper(), MYTH_COL[kind], cx, 520, 1.6 - 0.6 * pop, 7 if kind == "myth" else -5)
+        d = ImageDraw.Draw(img)
+        f = font(80, "black")
+        th = text_h(card["text"], f, SAFE_R - SAFE_L)
+        rich(d, card["text"], f, cx, 930 - th // 2, SAFE_R - SAFE_L,
+             hl=RED if kind == "myth" else GRN)
+        if kind == "myth" and lt > 0.35:
+            # strike-through once the myth is read
+            a = ease((lt - 0.35) / 0.3)
+            d.line((SAFE_L, 930 + th // 2 + 40, SAFE_L + int((SAFE_R - SAFE_L) * a), 930 + th // 2 + 40),
+                   fill=RED, width=10)
+    else:
+        f = font(104 if kind == "intro" else 86, "black")
+        th = text_h(card["text"], f, SAFE_R - SAFE_L)
+        rich(d, card["text"], f, cx, 820 - th // 2, SAFE_R - SAFE_L)
+        if card.get("sub"):
+            d.text((cx, 820 + th // 2 + 70), card["sub"], font=font(44), fill=GREY, anchor="mm")
+    if spec.get("disclaimer"):
+        d.text((cx, 1315), spec["disclaimer"], font=font(28, "reg"), fill=GREY, anchor="mm")
+    if i > 0 and lt < 0.1:
+        # white flash on every cut
+        a = int(150 * (1 - lt / 0.1))
+        img.paste(Image.new("RGB", (W, H), WHITE), (0, 0), Image.new("L", (W, H), a))
+
+
+STYLES = {"chat": draw_chat, "quiz": draw_quiz, "split": draw_split, "typer": draw_typer, "tier": draw_tier,
+          "myth": draw_myth}
 
 
 def main():

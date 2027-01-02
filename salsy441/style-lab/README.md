@@ -32,5 +32,6 @@ Extra fields per style:
 | `split` | beat `wrong`, `right` |
 | `typer` | top `label`, `disclaimer`; beat `type`, `typing` |
 | `tier` | beat `place{tier: S/A/B/C/F, text}` |
+| `myth` | top `label`, `disclaimer`; beat `card{type: intro/myth/fact/outro, text, num, sub}` (one full-screen card per beat, flash cut, MYTH/FACT stamp) |
 
 Look at the files in `specs/` for working examples.

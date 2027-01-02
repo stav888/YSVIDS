@@ -1,0 +1,24 @@
+﻿{
+  "slug": "credit-score-myths", "style": "myth", "voice": "en-US-AndrewNeural", "rate": "+8%",
+  "hook": "Credit score [myths]",
+  "label": "CREDIT SCORE MYTHS",
+  "disclaimer": "General info, not financial advice. US credit scores.",
+  "beats": [
+    {"voice": "Credit score myths that cost you money. Number two fools almost everyone.", "cap": "Credit score [myths] that cost you money",
+     "card": {"type": "intro", "text": "3 credit score [myths] that cost you money", "sub": "#2 fools almost everyone"}},
+    {"voice": "Myth one: checking your own credit score lowers it.", "cap": "Checking your own score [lowers it?]",
+     "card": {"type": "myth", "num": "1/3", "text": "Checking your own score [lowers it]"}},
+    {"voice": "Fact: checking your own score is a soft inquiry. It never lowers it.", "cap": "A [soft inquiry.] Zero effect.",
+     "card": {"type": "fact", "num": "1/3", "text": "Your own check is a [soft inquiry.] Zero effect."}},
+    {"voice": "Myth two: you need to carry a balance to build credit.", "cap": "Carry a balance to [build credit?]",
+     "card": {"type": "myth", "num": "2/3", "text": "Carry a balance to [build credit]"}},
+    {"voice": "Fact: pay the full balance every month. You build the same history and pay zero interest.", "cap": "Pay in full. [Zero interest.]",
+     "card": {"type": "fact", "num": "2/3", "text": "Pay in full. Same history, [zero interest.]"}},
+    {"voice": "Myth three: closing old cards boosts your score.", "cap": "Closing old cards [boosts] your score?",
+     "card": {"type": "myth", "num": "3/3", "text": "Close old cards to [boost] your score"}},
+    {"voice": "Fact: it can raise your usage and hurt your score. Keep old no-fee cards open.", "cap": "Keep old [no-fee cards] open.",
+     "card": {"type": "fact", "num": "3/3", "text": "Closing can [hurt] it. Keep old no-fee cards open."}},
+    {"voice": "Save this before your next card application. Which one did you believe?", "cap": "[Save this.] Which one did you believe?",
+     "card": {"type": "outro", "text": "[Save this] before your next card application", "sub": "Which one? Comment 1, 2 or 3"}}
+  ]
+}
