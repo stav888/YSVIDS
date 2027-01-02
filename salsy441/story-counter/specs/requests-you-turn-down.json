@@ -1,0 +1,4 @@
+{"slug":"requests-you-turn-down","label":"EXAMPLE NEW OFFER SALES","hook":["YOU SAID:","WE DON'T DO THAT?"],
+ "voice":["Business opportunities? Listen.","Log every no.","Same ask, ten times?","Test it as an offer.","Small price, first buyers.","Your next offer was asking."],
+ "captions":[["Log every","no."],["Same ask,","ten times?"],["Test it as","an offer."],["Small price,","first buyers."],["Your next offer","was asking."]],
+ "start":180,"milestone":500,"final":14300,"days":[1,30,90,210,360]}

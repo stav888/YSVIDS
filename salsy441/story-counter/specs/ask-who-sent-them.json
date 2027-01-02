@@ -1,0 +1,4 @@
+{"slug":"ask-who-sent-them","label":"EXAMPLE TRACKED SALES","hook":["FIVE CHANNELS.","WHO SENT THEM?"],
+ "voice":["Digital marketing? Ask this.","How'd you find us?","Write down each answer.","One channel keeps showing.","Put more time there.","Stop guessing. Start asking."],
+ "captions":[["How'd you","find us?"],["Write down","each answer."],["One channel","keeps showing."],["Put more","time there."],["Stop guessing.","Start asking."]],
+ "start":350,"milestone":500,"final":17800,"days":[1,30,90,210,360]}
