@@ -801,5 +801,81 @@
     "sound": "Sunrise (TikTok Studio library, Official Sound Studio, 00:31) added at -18 dB. The post preview and caption still show 'Original sound - learnx101', so the applied sound is NOT confirmed in the published post.",
     "testTag": "#seotips",
     "status": "Scheduled for Everyone in TikTok Studio (Jan 2, 10:30 PM GMT+2 Jerusalem), verified on the Posts list. Copyright check and content check lite: No issues found. Replacement for the under-50 post 'Stop asking customers to leave a review. Do this instead.' (0 views)."
-  }
+  },
+ {
+  "id": "49-internal-links",
+  "topic": "Check top internally-linked pages and linking pages in the Search Console Links report",
+  "title": "Check Your Internal Links",
+  "caption": "Check Your Internal Links #seotips #websitetips #marketingtips #smallbusinessowner #internallinks",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#internallinks"
+  ],
+  "source": "https://support.google.com/webmasters/answer/9049606?hl=en",
+  "additionalSources": [],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted /services 32 internal links row, Example data label and the Coral presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "coral",
+  "voice": "en-US-AvaNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Echo Vector by Bass Buddy Midnight Tambourine, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#internallinks",
+  "tagCheck": "Free TikTok search top-10 view median 211 for #internallinks; #linkbuilding measured 305 and #seoaudit 124.5. Core tags kept; no drop-list tag used.",
+  "scheduled": "2027-01-02 20:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview. ID 49 continues after the supplementary producer's 46-48; style/voice overrides reproduce the rendered Coral presenter."
+ },
+ {
+  "id": "50-negative-lists",
+  "topic": "Create a shared negative keyword list in Google Ads and apply it to multiple campaigns",
+  "title": "Google Ads: Negative Lists",
+  "caption": "Google Ads: Negative Lists #seotips #websitetips #marketingtips #smallbusinessowner #ppc",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#ppc"
+  ],
+  "source": "https://support.google.com/google-ads/answer/7449003?hl=en",
+  "additionalSources": [
+   "https://support.google.com/google-ads/answer/2453983?hl=en"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted List: Irrelevant jobs free job boards row, Example data label and the Cobalt presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Future by Official Sound Studio, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#ppc",
+  "tagCheck": "Free TikTok search top-10 view median 2,916 for #ppc; #paidads measured 1,802 and #sem 14,474 but #sem suggestions were dominated by unrelated Indonesian prefixes, so #ppc was chosen. #googleads is on the drop list and was not used. Core tags kept.",
+  "scheduled": "2027-01-03 01:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview. ID 50 continues after the supplementary producer's 46-48; style/voice overrides reproduce the rendered Cobalt presenter."
+ },
+ {
+  "id": "51-breadcrumbs",
+  "topic": "Add a visible breadcrumb trail with BreadcrumbList structured data and test it before expecting rich results",
+  "title": "Add Breadcrumb Markup",
+  "caption": "Add Breadcrumb Markup #seotips #websitetips #marketingtips #smallbusinessowner #seoschema",
+  "tags": [
+   "#seotips",
+   "#websitetips",
+   "#marketingtips",
+   "#smallbusinessowner",
+   "#seoschema"
+  ],
+  "source": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+  "additionalSources": [
+   "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+  ],
+  "coverSecond": 0.9,
+  "coverReason": "Opening HOOK frame 00027.jpg at 0.900 s from an 8-frame sheet viewed at profile-grid 3:4 with sound off: full two-line title, highlighted @type BreadcrumbList row, Example data label and the Iris presenter with eyes open, open smile and raised hand inside the 3:4 crop; frames 0 and 0.333 s have a closed mouth.",
+  "style": "iris",
+  "voice": "en-US-JennyNeural",
+  "sound": "TikTok Unlimited (Commercial Music Library) track Jingle Bells by Official Sound Studio, added in the Studio Sounds editor at -18 dB under the voiceover; no prepared music bed in audio.py",
+  "testTag": "#seoschema",
+  "tagCheck": "Free TikTok search top-10 view median 2,744.5 for #seoschema; #structureddata measured 29,050 and #schema 1,314.5. Core tags kept; no drop-list tag used.",
+  "scheduled": "2027-01-03 15:00 Asia/Jerusalem",
+  "status": "Scheduled for Everyone in TikTok Studio; Content check lite and music copyright check: No issues found. Custom HOOK cover uploaded before scheduling; verified in the content list and profile 4:3 preview. ID 51 continues after the supplementary producer's 46-48; style/voice overrides reproduce the rendered Iris presenter."
+ }
 ]

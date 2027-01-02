@@ -6936,5 +6936,574 @@
     ],
     "coverSecond": 0,
     "style": "iris"
-  }
+  },
+ {
+  "id": "49-internal-links",
+  "topic": "Check top internally-linked pages and linking pages in the Search Console Links report",
+  "source": [
+   "https://support.google.com/webmasters/answer/9049606?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Check Your Internal Links|See which pages your own site links to.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Links",
+     "icon": "lens",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Links report › Top internally-linked pages",
+       "blue"
+      ],
+      [
+       "row",
+       "/services",
+       "32 internal links",
+       "hi"
+      ],
+      [
+       "row",
+       "/contact",
+       "18 internal links",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Links|and the *Top internally-linked pages|table.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Internal links",
+     "items": [
+      [
+       "text",
+       "Links report › Top internally-linked pages table",
+       "blue"
+      ],
+      [
+       "row",
+       "Click a URL",
+       "See linking pages",
+       "hi"
+      ],
+      [
+       "row",
+       "MORE",
+       "Full list",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google shows a *sample,|not every link on your site.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "What the report covers",
+     "items": [
+      [
+       "row",
+       "Report",
+       "Sample of links",
+       "hi"
+      ],
+      [
+       "row",
+       "May omit",
+       "Non-indexed pages",
+       ""
+      ],
+      [
+       "text",
+       "Includes links found over time",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Click one URL to see|*which pages link to it.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "Links to a page",
+     "items": [
+      [
+       "text",
+       "Links report › Internal links › Top linked pages",
+       "blue"
+      ],
+      [
+       "row",
+       "/pricing",
+       "Linked from 4 pages",
+       "hi"
+      ],
+      [
+       "row",
+       "Examples",
+       "/services, /home",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check that your *core pages|are linked from the menu.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Core pages",
+     "items": [
+      [
+       "row",
+       "Home",
+       "In menu",
+       "hi"
+      ],
+      [
+       "row",
+       "Contact",
+       "In menu",
+       ""
+      ],
+      [
+       "text",
+       "Confirm core pages are linked",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Fix missing links,|then let Google *recrawl the page.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "After the fix",
+     "items": [
+      [
+       "text",
+       "URL Inspection › Request indexing",
+       "blue"
+      ],
+      [
+       "row",
+       "Add link",
+       "From service page",
+       "hi"
+      ],
+      [
+       "row",
+       "Recrawl",
+       "Takes time",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Audit your links today.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ],
+  "style": "coral",
+  "voice": "en-US-AvaNeural"
+ },
+ {
+  "id": "50-negative-lists",
+  "topic": "Create a shared negative keyword list in Google Ads and apply it to multiple campaigns",
+  "source": [
+   "https://support.google.com/google-ads/answer/7449003?hl=en",
+   "https://support.google.com/google-ads/answer/2453983?hl=en"
+  ],
+  "lines": [
+   {
+    "t": "Google Ads: Negative Lists|Block bad terms across campaigns.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Negative keyword lists",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Campaigns › Keywords › Negative keywords",
+       "blue"
+      ],
+      [
+       "row",
+       "List: Irrelevant jobs",
+       "free job boards",
+       "hi"
+      ],
+      [
+       "row",
+       "Applied to",
+       "3 campaigns",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Open *Campaigns,|then the *Negative keywords|tab.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Navigation",
+     "items": [
+      [
+       "text",
+       "Campaigns › Keywords › Negative keywords",
+       "blue"
+      ],
+      [
+       "row",
+       "Click",
+       "Plus button",
+       "hi"
+      ],
+      [
+       "row",
+       "Add",
+       "One term per line",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Add one term per line|and *save to a new list.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "New list",
+     "items": [
+      [
+       "text",
+       "Save to new or existing list",
+       "blue"
+      ],
+      [
+       "row",
+       "Terms",
+       "free, job boards",
+       "hi"
+      ],
+      [
+       "row",
+       "List name",
+       "Irrelevant jobs",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Go to *Tools,|then *Exclusion lists|to apply it to campaigns.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Exclusion lists",
+     "items": [
+      [
+       "text",
+       "Tools › Exclusion lists › Negative keywords lists",
+       "blue"
+      ],
+      [
+       "row",
+       "Select list",
+       "Irrelevant jobs",
+       "hi"
+      ],
+      [
+       "row",
+       "Click",
+       "Apply to campaigns",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "One list update then *reaches|every campaign that shares it.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Shared list",
+     "items": [
+      [
+       "row",
+       "Campaigns using list",
+       "3",
+       "hi"
+      ],
+      [
+       "row",
+       "Edit once",
+       "All 3 update",
+       ""
+      ],
+      [
+       "text",
+       "Up to 5,000 terms per list",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Check the *search terms report|for new bad queries.",
+    "card": {
+     "type": "ui",
+     "app": "Google Ads · example",
+     "title": "Keep it current",
+     "items": [
+      [
+       "text",
+       "Campaigns › Insights and reports › Search terms",
+       "blue"
+      ],
+      [
+       "row",
+       "Add new term",
+       "To the shared list",
+       "hi"
+      ],
+      [
+       "row",
+       "Account limit",
+       "Up to 20 lists",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Review your search terms today.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ],
+  "style": "cobalt",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "id": "51-breadcrumbs",
+  "topic": "Add a visible breadcrumb trail with BreadcrumbList structured data and test it before expecting rich results",
+  "source": [
+   "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+   "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+  ],
+  "lines": [
+   {
+    "t": "Add Breadcrumb Markup|Show the same trail on the page.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "BreadcrumbList",
+     "icon": "check",
+     "cover": true,
+     "items": [
+      [
+       "text",
+       "Home › Services › Drain repair",
+       "blue"
+      ],
+      [
+       "row",
+       "@type",
+       "BreadcrumbList",
+       "hi"
+      ],
+      [
+       "row",
+       "itemListElement",
+       "3 ListItem rows",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Show the *same breadcrumb trail|on the page for real visitors.",
+    "card": {
+     "type": "ui",
+     "app": "Your website · example",
+     "title": "Visible trail",
+     "items": [
+      [
+       "row",
+       "On-page trail",
+       "Home › Services › Repair",
+       "hi"
+      ],
+      [
+       "row",
+       "Markup",
+       "Must match page",
+       ""
+      ],
+      [
+       "text",
+       "Don't mark up hidden text",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Use *BreadcrumbList markup|with ordered ListItem steps.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Required fields",
+     "items": [
+      [
+       "text",
+       "@type: BreadcrumbList",
+       "blue"
+      ],
+      [
+       "row",
+       "position",
+       "1, 2, 3",
+       "hi"
+      ],
+      [
+       "row",
+       "name + item",
+       "Label and URL",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Test the page in the|*Rich Results Test.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "Validate",
+     "items": [
+      [
+       "text",
+       "Rich Results Test › test a URL",
+       "blue"
+      ],
+      [
+       "row",
+       "Critical errors",
+       "Fix them",
+       "hi"
+      ],
+      [
+       "row",
+       "Page access",
+       "Not blocked",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Deploy, then inspect the URL|in *Search Console.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Console",
+     "title": "After deploy",
+     "items": [
+      [
+       "text",
+       "URL Inspection › Test live URL",
+       "blue"
+      ],
+      [
+       "row",
+       "Check",
+       "Page is crawlable",
+       "hi"
+      ],
+      [
+       "row",
+       "Allow",
+       "Time to recrawl",
+       ""
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Google *does not guarantee|breadcrumbs will appear.",
+    "card": {
+     "type": "ui",
+     "app": "Google Search Central",
+     "title": "No guarantee",
+     "items": [
+      [
+       "row",
+       "Rich result",
+       "Not guaranteed",
+       "hi"
+      ],
+      [
+       "row",
+       "Monitor",
+       "Rich result status report",
+       ""
+      ],
+      [
+       "text",
+       "Follow the general guidelines",
+       "blue"
+      ]
+     ],
+     "foot": "Example data"
+    }
+   },
+   {
+    "t": "Make your site easy to trace.|Follow for more *free* tips.",
+    "card": {
+     "type": "big",
+     "a": "Follow",
+     "b": "free local tips"
+    }
+   }
+  ],
+  "style": "iris",
+  "voice": "en-US-JennyNeural"
+ }
 ]
